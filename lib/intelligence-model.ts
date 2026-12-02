@@ -1,3 +1,4 @@
+import {careerLocationAllowed} from './career-policy.ts';
 const patterns:Record<string,RegExp>={
  agents:/agent|에이전트|self.evol|자기진화|coding|코딩|memory|기억|reasoning|추론 능력/i,
  foundation:/llm|language model|foundation|multimodal|multi.modal|generative|diffusion|생성|멀티모달|파운데이션|언어모델/i,
@@ -31,6 +32,7 @@ function programFilter(value:any){
  return {specified:entries.length>0,programs:new Set(programs)};
 }
 export function studentCandidates(o:any,papers:any[],students:any[]){
+ if(!careerLocationAllowed(o))return [];
  const d=domains([o.title,o.summary,o.topics]);const related=relatedPapers(o,papers);const candidateThreshold=['internship','job'].includes(opportunityType(o))?28:34;const bsmsOnly=/BS\/MS|BSMS|Bachelor.s.*Master|학사.*석사/i.test(asText([o.title,o.degree_requirements]))&&!/PhD|doctoral|박사/i.test(o.title);const phdOnly=/phd|doctoral|박사/i.test(asText(o.degree_requirements))&&!/bachelor|master|bs\/ms|학사|석사/i.test(asText(o.degree_requirements));
  const allowed=programFilter(o.allowed_student_programs),excluded=programFilter(o.excluded_student_programs);
  return students.filter(s=>{const program=normalizedProgram(s.program);return s.status==='current'&&s.assignment_eligible===true&&(!allowed.specified||(program!==null&&allowed.programs.has(program)))&&!(program!==null&&excluded.programs.has(program))&&(!bsmsOnly||program==='BS'||program==='MS')&&(!phdOnly||program==='PhD');}).map(s=>{
@@ -42,6 +44,7 @@ export function studentCandidates(o:any,papers:any[],students:any[]){
 }
 export function curate(o:any){
  const type=opportunityType(o);let visibility='main';const signals:string[]=[];let score=Number(o.relevance_score)||0;
+ if(!careerLocationAllowed(o)){visibility='archive';signals.push('학생 인턴·취업 지역 정책: 미국 근무 포지션만 표시');}
  const text=asText([o.title,o.summary,o.category]);
  if(/개인기초|개인연구.*핵심연구|개인기초연구|핵심연구 유형[ABC]/.test(text)){visibility='archive';signals.push('사용자 제외 정책: 개인기초연구는 추진 대상에서 제외');}
  if(o.eligibility_status==='ineligible'){visibility='archive';signals.push('공식 지원 제한 확인');}
@@ -65,6 +68,7 @@ export function curate(o:any){
  if(visibility==='main')signals.push(type==='internship'||type==='job'?'연구 주제와 맞는 구체 직무·공식 지원 경로 확인':'연구 접점과 지원 효용을 갖춘 현재 검토 대상');
  if(visibility!=='main')score=Math.max(0,score-20);
  const messages:Record<string,string>={
+ '학생 인턴·취업 지역 정책: 미국 근무 포지션만 표시':'Career location policy: only US employment and internship positions are displayed.',
  '사용자 제외 정책: 개인기초연구는 추진 대상에서 제외':'Excluded by the lab: individual basic-research grants are outside the target scope.',
  '공식 지원 제한 확인':'An official eligibility restriction has been identified.',
  '접수 종료':'Applications have closed.',
