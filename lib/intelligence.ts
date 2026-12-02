@@ -1,4 +1,4 @@
-import {isExpired} from "./radar-model";
+import {isExpired,assertPreparationAvailable} from "./radar-model";
 import {safeMaterialUrl,cleanText,extractMaterialLinks,materialResponseIssue,prioritizeMaterialLinks} from "./material-model";
 import {env} from 'cloudflare:workers';
 import intelligenceSeed from './intelligence-seed.json';
@@ -82,16 +82,24 @@ async function savePreparation(expected:any,next:any){
  return next;
 }
 export async function requestPreparation(id:string,force=false){
- await initializeIntelligence();const o=await get('opportunities',id);if(!o)throw new Error('공고 없음');
+ await initializeIntelligence();const o=await get('opportunities',id);if(!o)throw new Error('공고 없음');assertPreparationAvailable(o);
  for(let attempt=0;attempt<3;attempt++){
   const previous=await get('preparations',id);
   if(externalPreparationInFlight(previous))return {preparation:localizePreparation(previous),already_running:true};
   if(preparationLeaseActive(previous))return {preparation:localizePreparation(previous),already_running:true};
   if(!force&&previous&&(previous.agent_queue&&previous.job_request_id||previous.status==='draft_ready'))return {preparation:localizePreparation(previous),already_queued:!!previous.agent_queue};
-  const at=now();const prep={...previous,id,opportunity_id:id,title:o.title,status:'queued',materials:previous?.materials||[],format:previous?.format||{status:'not_found',source_url:o.official_url,sections:[],notes:'공식 제안서 양식과 문항 확인 대기'},related_papers:previous?.related_papers||[],student_candidates:previous?.student_candidates||[],created_at:previous?.created_at||at,updated_at:at,requested_at:at,job_request_id:crypto.randomUUID(),provider_job:null,attempts:0,retry_after:null,worker_id:null,lease_token:null,worker_lease_expires_at:null,agent_queue:true,summary:'준비 요청을 저장했습니다. 에이전트 실행을 기다립니다.',summary_en:'Preparation request saved; waiting for an agent.',progress:createPreparationProgress(at)};
+  const at=now();const prep={...previous,id,opportunity_id:id,title:o.title,status:'queued',materials:previous?.materials||[],format:previous?.format||{status:'not_found',source_url:o.official_url,sections:[],notes:'공식 제안서 양식과 문항 확인 대기'},related_papers:previous?.related_papers||[],student_candidates:previous?.student_candidates||[],created_at:previous?.created_at||at,updated_at:at,requested_at:at,job_request_id:crypto.randomUUID(),provider_job:null,paused_at:null,pause_reason:null,pause_reason_en:null,attempts:0,retry_after:null,worker_id:null,lease_token:null,worker_lease_expires_at:null,agent_queue:true,summary:'준비 요청을 저장했습니다. 에이전트 실행을 기다립니다.',summary_en:'Preparation request saved; waiting for an agent.',progress:createPreparationProgress(at)};
   try{await savePreparation(previous,prep);return {preparation:localizePreparation(prep),queued:true};}catch(error){if(attempt===2)throw error;}
  }
  throw new Error('준비 요청 저장 실패');
+}
+// Owner pause revokes pending work without claiming an execution lease or starting a worker.
+export async function pausePreparation(body:any){
+ await initializeIntelligence();const prep=await get('preparations',body.opportunity_id);if(!prep)throw new Error('준비 요청 없음');
+ if(externalPreparationInFlight(prep))throw new Error('이미 접수된 외부 작업은 제공자에서 먼저 확인하세요. 이 작업을 취소했다고 표시하지 않습니다. / Check the already-submitted external job with the provider first.');
+ const reason=String(body.reason_ko||'관리자가 준비 작업을 중지했습니다.').slice(0,2000),reason_en=String(body.reason_en||'The owner paused preparation.').slice(0,2000);const at=now();
+ const next={...prep,status:'awaiting_input',agent_queue:false,retry_after:null,paused_at:at,pause_reason:reason,pause_reason_en:reason_en,review_required:true,worker_id:null,lease_token:null,worker_lease_expires_at:null,summary:reason,summary_en:reason_en,format:{...prep.format,status:'needs_review',notes:reason},progress:advancePreparationProgress(prep.progress||createPreparationProgress(at),'format','blocked',reason,reason_en,at,'awaiting_input'),updated_at:at};
+ await savePreparation(prep,next);return {preparation:localizePreparation(next),paused:true};
 }
 export async function getPreparationQueue(){
  await initializeIntelligence();const preparations=await all('preparations');
@@ -114,7 +122,7 @@ export async function updatePreparationProgress(body:any){
  const next={...prep,progress,updated_at:at,worker_lease_expires_at:new Date(Date.now()+10*60*1000).toISOString()};await savePreparation(prep,next);return {preparation:localizePreparation(next)};
 }
 export async function prepareOpportunity(id:string,force=false,worker?:any){
- await initializeIntelligence();const o=await get('opportunities',id);if(!o)throw new Error('공고 없음');
+ await initializeIntelligence();const o=await get('opportunities',id);if(!o)throw new Error('공고 없음');assertPreparationAvailable(o);
  let prep=await get('preparations',id);
  if(!force&&!worker?.worker_id&&prep?.status==='draft_ready'&&!prep.agent_queue)return {preparation:localizePreparation(prep)};
  if(!prep||force){const requested=await requestPreparation(id,force);prep=requested.preparation;if(requested.already_running)return {preparation:localizePreparation(prep)};}
