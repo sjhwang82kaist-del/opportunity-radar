@@ -1,4 +1,5 @@
 import {env} from 'cloudflare:workers';
+import {preparationBlocker} from './radar-model';
 import {all,get,put,db} from './radar';
 import {initializeIntelligence,claimPreparation,prepareOpportunity,completePreparation} from './intelligence';
 import {localizePreparation} from './preparation-i18n';
@@ -39,14 +40,14 @@ async function casPreparation(expected:any,next:any){const result=await db().pre
 async function patchOwned(id:string,credentials:any,patch:any){const current=await get('preparations',id);assertPreparationLease(current,credentials);return casPreparation(current,{...current,...patch,updated_at:now()});}
 async function failProvider(id:string,jobId:string,message:string,providerStatus:string){const prep=await get('preparations',id);if(!prep||prep.job_request_id!==jobId)return prep;const at=now();return casPreparation(prep,{...prep,status:'needs_format',agent_queue:false,worker_id:null,lease_token:null,worker_lease_expires_at:null,summary:'외부 API 실행을 확인해야 합니다. 연결과 원문을 확인한 후 다시 요청하세요.',summary_en:message,provider_job:{...prep.provider_job,status:providerStatus,last_error:message,updated_at:at,poll_claim_expires_at:null},progress:advancePreparationProgress(prep.progress,prep.progress?.phase||'draft','blocked','외부 API 실행 확인이 필요합니다. 연결 상태와 원문을 확인해 주세요.',message,at,'awaiting_input'),updated_at:at});}
 export async function startExternalPreparation(id:string){
- await initializeIntelligence();const {record,key}=await configuredProvider();let prep=await get('preparations',id);if(!prep)throw new ExternalAIError('Queue a preparation request first.','preparation_missing',404);
+ await initializeIntelligence();const opportunityBefore=await get('opportunities',id);const blockerBefore=preparationBlocker(opportunityBefore);if(blockerBefore)throw new ExternalAIError(blockerBefore.ko+' / '+blockerBefore.en,'opportunity_unavailable',409);const {record,key}=await configuredProvider();let prep=await get('preparations',id);if(!prep)throw new ExternalAIError('Queue a preparation request first.','preparation_missing',404);
  if(prep.provider_job?.job_request_id===prep.job_request_id){return {preparation:localizePreparation(prep),provider_status:prep.provider_job.status};}
  if(!prep.agent_queue)return {preparation:localizePreparation(prep),provider_status:'not_queued'};
  const worker_id='openai-'+crypto.randomUUID();const credentials=await claimPreparation({opportunity_id:id,worker_id,job_request_id:prep.job_request_id});const jobId=credentials.job_request_id;
  try{
   const collected=await prepareOpportunity(id,false,credentials);prep=await get('preparations',id);
   if(collected.preparation.status==='failed')return {preparation:collected.preparation,provider_status:'collection_failed'};
-  const opportunity=await get('opportunities',id);const at=now();
+  const opportunity=await get('opportunities',id);const blocker=preparationBlocker(opportunity);if(blocker)throw new ExternalAIError(blocker.ko+' / '+blocker.en,'opportunity_unavailable',409);const at=now();
   // Persist before the paid call. An uncertain submission must never be automatically resubmitted.
   prep=await patchOwned(id,credentials,{agent_queue:false,provider_job:{provider:'openai',model:record.model,job_request_id:jobId,worker_id,status:'submitting',submitted_at:at},progress:advancePreparationProgress(prep.progress,prep.format?.status==='verified'?'draft':'format','running','외부 API 백그라운드 작업을 요청합니다.','Submitting a background preparation request to OpenAI.',at,'running')});
   const payload:any=preparationResponsePayload(record.model,opportunity,prep);payload.metadata={preparation_id:id,job_request_id:jobId};
@@ -83,7 +84,7 @@ export async function pollExternalPreparation(id:string){
    return casPreparation(latest,{...latest,provider_job:{...latest.provider_job,status,last_polled_at:now(),poll_claim_expires_at:null},...(changed?{progress:advancePreparationProgress(latest.progress,latest.format?.status==='verified'?'draft':'format','running',`OpenAI 백그라운드 상태: ${status}.`,`OpenAI background status: ${status}.`,now(),'running')}:{}),updated_at:now()});
   }
   if(status!=='completed')return failProvider(id,job.job_request_id,`OpenAI background processing ended with status: ${status}. Review the connection and retry manually.`,'failed');
-  const opportunity=await get('opportunities',id);let result:any;try{result=parsePreparationResponse(response,opportunity,latest);}catch{return failProvider(id,job.job_request_id,'The provider result could not be validated. Review the official form and request a fresh preparation.','invalid_result');}
+  const opportunity=await get('opportunities',id);const blocker=preparationBlocker(opportunity);if(blocker)return failProvider(id,job.job_request_id,blocker.en,'invalid_result');let result:any;try{result=parsePreparationResponse(response,opportunity,latest);}catch{return failProvider(id,job.job_request_id,'The provider result could not be validated. Review the official form and request a fresh preparation.','invalid_result');}
   const applying=await casPreparation(latest,{...latest,provider_job:{...latest.provider_job,status:'applying',applying_at:now(),last_polled_at:now(),poll_claim_expires_at:null},updated_at:now()});
   const credentials={worker_id:applying.worker_id,job_request_id:applying.job_request_id,lease_token:applying.lease_token};
   const markdown=result.markdown+(result.blockers.length?'\n\n## 확인 필요 / Items requiring confirmation\n'+result.blockers.map((b:string)=>'- '+b).join('\n'):'');
