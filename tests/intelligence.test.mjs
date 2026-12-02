@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {curate,relatedPapers,studentCandidates} from '../lib/intelligence-model.ts';
+import {curate,enrichOpportunity,relatedPapers,studentCandidates} from '../lib/intelligence-model.ts';
 import {safeMaterialUrl,extractMaterialLinks,materialResponseIssue,prioritizeMaterialLinks} from '../lib/material-model.ts';
 const base={id:'grant',title:'Efficient LLM inference research',summary:'Sparse speculative decoding and distributed inference',topics:['LLM','inference'],category:'기업 산학',status:'open',eligibility_status:'verify',relevance_score:90,amount:'기관별 검토'};
 test('personal basic-research tracks stay out of the main recommendations',()=>{assert.equal(curate({...base,title:'2027 개인기초연구 핵심연구 유형C'}).visibility,'archive');});
@@ -16,6 +16,18 @@ test('explicit review and main-feed exclusions remain outside the default feed',
  assert.equal(curate({...base,status:'closed',curation_override:'review'}).visibility,'archive');
 });
 const paper={id:'paper-1',title:'Speculative sparse LLM inference',topics:['Efficient AI'],student_ids:['student-verified'],year:2026,authors:['Verified Student'],url:'https://www.mlai-kaist.com/publication'};
+test('reviewed bilingual RFP fit survives enrichment and public display despite broad paper keywords',()=>{
+ const fit={ko:['에이전트 메모리 논문의 문맥 격리 기법을 해당 RFP에서 검증합니다.','한국 기관의 계약 및 IP 조건 확인이 필요합니다.'],en:['Evaluate context isolation from the agent-memory paper against this RFP.','Confirm contracting and IP conditions for a Korean institution.']};
+ const result=enrichOpportunity({...base,fit_reasons:fit},[paper],[],[]);
+ assert.deepEqual(result.match_reasons,fit.ko);assert.deepEqual(result.public_match_reasons,fit.ko);assert.deepEqual(result.translations.ko.match_reasons,fit.ko);assert.deepEqual(result.translations.en.match_reasons,fit.en);
+ assert.equal(result.related_papers[0].id,paper.id);assert.equal(result.curation.visibility,'main');
+});
+test('incomplete or malformed fit translations use coherent generated explanations in both languages',()=>{
+ const fallback=enrichOpportunity(base,[paper],[],[]);
+ for(const fit_reasons of [{ko:['한국어만 있음']},{ko:['검증된 설명'],en:[null]},{ko:[],en:['English only']},{ko:'not an array',en:['English']}]){
+  const result=enrichOpportunity({...base,fit_reasons},[paper],[],[]);assert.deepEqual(result.match_reasons,fallback.match_reasons);assert.deepEqual(result.translations.en.match_reasons,fallback.translations.en.match_reasons);
+ }
+});
 test('paper and student links follow verified author IDs instead of matching same names',()=>{const papers=relatedPapers(base,[paper]);assert.equal(papers[0].id,'paper-1');const students=[{id:'student-verified',name:'Same Name',status:'current',assignment_eligible:true,program:'PhD',research_topics:['Efficient inference']},{id:'different-same-name',name:'Same Name',status:'current',assignment_eligible:false,program:'MS',research_topics:['Efficient inference']},{id:'alumni',name:'Other',status:'alumni',assignment_eligible:true,research_topics:['Efficient inference']}];const candidates=studentCandidates(base,[paper],students);assert.deepEqual(candidates.map(x=>x.student_id),['student-verified']);assert.equal(candidates[0].availability,'unverified');});
 test('a broad BS/MS research internship can recommend a verified master’s author without selecting PhD students',()=>{
  const o={...base,title:'Student Researcher BS/MS',opportunity_type:'internship',summary:'Multimodal projects',topics:['multimodal']};
