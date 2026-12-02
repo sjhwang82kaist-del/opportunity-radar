@@ -1654,10 +1654,11 @@
       "amount": "학생 최대 USD 5,000; 교수·연구직 상한 없음(승인액은 심사)",
       "eligibility": "공인 연구기관 정규 교원·연구직·대학원생. 신청계정과 지역/서비스 약관 확인 필요.",
       "requirements": [
-        "사용 AWS 서비스·일정·마일스톤·예산 산출",
-        "연구 성과 공유 계획",
-        "프로모션 크레딧 조건 확인",
-        "Free Tier 계정 제한 확인"
+        "AWS 계정 ID·기관 이메일·요청 크레딧 금액",
+        "AWS Pricing Calculator URL과 서비스별 비용·기간 산출",
+        "프로젝트 제안서·일정·마일스톤·공개 산출물",
+        "2026-02-16부터 Free Tier 계정은 프로모션 크레딧 대상 아님",
+        "크레딧 유효 12개월·소진 또는 만료 후 요금 발생·Billing Alerts 조건 검토"
       ],
       "eligibility_status": "verify",
       "evidence": [
@@ -1670,10 +1671,17 @@
           "url": "https://pages.awscloud.com/aws-cloud-credit-for-research.html",
           "label": "공식 신청서·계정 제한·제안 내용",
           "checked_at": "2026-12-02"
+        },
+        {
+          "url": "https://pages.awscloud.com/aws-cloud-credit-for-research.html",
+          "label": "2026 계정 제한·수시 심사·교원 상한 없음·12개월·실제 활성 양식과 한국 국가 선택",
+          "checked_at": "2026-12-03",
+          "method": "normal_chrome_navigation",
+          "verified_at": "2026-12-03T00:46:08+09:00"
         }
       ],
-      "next_action": "클라우드 활용 연구의 서비스별 비용 견적과 공개 산출물을 준비. 심사기간은 공식 본문(90–120일)과 신청서(30–60일)가 달라 재확인.",
-      "checked_at": "2026-12-02",
+      "next_action": "실제 신청 양식과 한국 국가 선택지를 확인했다. 서비스별 견적 URL·공개 성과계획을 준비하고 Free Tier 계정 제외·크레딧 만료 후 과금 조건을 검토한다. 심사기간은 신청 페이지 30–60일과 프로그램 본문 90–120일이 달라 일정에 여유를 둔다.",
+      "checked_at": "2026-12-03",
       "translations": {
         "ko": {
           "title": "AWS Cloud Credit for Research",
@@ -1682,12 +1690,13 @@
           "amount": "학생 최대 USD 5,000; 교수·연구직 상한 없음(승인액은 심사)",
           "duration": "",
           "requirements": [
-            "사용 AWS 서비스·일정·마일스톤·예산 산출",
-            "연구 성과 공유 계획",
-            "프로모션 크레딧 조건 확인",
-            "Free Tier 계정 제한 확인"
+            "AWS 계정 ID·기관 이메일·요청 크레딧 금액",
+            "AWS Pricing Calculator URL과 서비스별 비용·기간 산출",
+            "프로젝트 제안서·일정·마일스톤·공개 산출물",
+            "2026-02-16부터 Free Tier 계정은 프로모션 크레딧 대상 아님",
+            "크레딧 유효 12개월·소진 또는 만료 후 요금 발생·Billing Alerts 조건 검토"
           ],
-          "next_action": "클라우드 활용 연구의 서비스별 비용 견적과 공개 산출물을 준비. 심사기간은 공식 본문(90–120일)과 신청서(30–60일)가 달라 재확인.",
+          "next_action": "실제 신청 양식과 한국 국가 선택지를 확인했다. 서비스별 견적 URL·공개 성과계획을 준비하고 Free Tier 계정 제외·크레딧 만료 후 과금 조건을 검토한다. 심사기간은 신청 페이지 30–60일과 프로그램 본문 90–120일이 달라 일정에 여유를 둔다.",
           "deadline_note": "",
           "government_funding": "",
           "private_contribution": "",
@@ -1709,12 +1718,13 @@
           "amount": "Students: up to USD 5,000. Faculty/research staff: no stated ceiling; the approved amount is reviewed.",
           "duration": "",
           "requirements": [
-            "Estimate AWS service usage, schedule, milestones, and costs.",
-            "Prepare a research-results sharing plan.",
-            "Review promotional-credit conditions.",
-            "Check Free Tier account restrictions."
+            "AWS account ID, institutional email and requested amount.",
+            "AWS Pricing Calculator URL, service costs and duration.",
+            "Proposal, milestones and public outcomes.",
+            "Free Tier accounts are ineligible for promotional credits from February 16, 2026.",
+            "Review 12-month validity, billing after exhaustion/expiry, and Billing Alerts."
           ],
-          "next_action": "Prepare service-level cloud cost estimates and public deliverables. Reconfirm review timing: the official text says 90–120 days, while the application says 30–60 days.",
+          "next_action": "Live form and South Korea option verified. Prepare service estimates and public deliverables; review account restrictions and billing. Allow for the conflicting 30–60/90–120-day review guidance.",
           "deadline_note": "",
           "government_funding": "",
           "private_contribution": "",
@@ -1729,6 +1739,21 @@
           ],
           "sponsor": "Amazon Web Services"
         }
+      },
+      "official_application_url": "https://pages.awscloud.com/aws-cloud-credit-for-research.html",
+      "last_seen": "2026-12-03",
+      "application_verification": {
+        "normal_browser_verified": true,
+        "current_application_verified": true,
+        "form_inputs_enabled": true,
+        "textbox_count": 12,
+        "enabled_textbox_sample": 4,
+        "country_option_korea_present": true,
+        "submitted": false,
+        "checked_at": "2026-12-03",
+        "verified_at": "2026-12-03T00:46:08+09:00",
+        "final_url": "https://pages.awscloud.com/aws-cloud-credit-for-research.html",
+        "limitation": "No application, account eligibility or awarded credit was tested."
       }
     },
     {
@@ -4998,11 +5023,11 @@
       "official_url": "https://aistudio.google.com/docs/gemini-for-research",
       "official_application_url": "https://docs.google.com/forms/d/e/1FAIpQLSd5QWrIjXf5Pupmsl_zzWZeGvHtXSpVbcvOlxdkbUIuj6AWEA/viewform?usp=send_form",
       "source_id": "google-gemini-academic",
-      "status": "monitoring",
+      "status": "rolling",
       "deadline": null,
       "deadline_precision": "rolling",
       "deadline_timezone": null,
-      "summary": "공식 현행 문서가 학술기관 소속 연구자의 Gemini API 크레딧·높은 사용량 한도 신청과 월별 심사를 안내한다. 한국은 지원국 목록에 포함된다. 실제 공식 Google Form 제목과 신청 항목까지 확인했으나 IAB에서 모든 입력란·제출 버튼이 disabled로 표시되어 현재 제출 가능 여부는 확정하지 못했다.",
+      "summary": "학술기관 소속 연구자의 Gemini API 크레딧·높은 사용량 한도를 월별 심사한다. 한국은 공식 지원국 목록에 포함된다. 일반 Chrome에서 전용 양식의 텍스트 입력란이 활성 상태임을 확인했으며, 지원 규모는 미공개이므로 검토 대상으로 유지한다.",
       "amount": "공식 현행 안내 및 공개 신청폼에 정액 지원 한도 미공개. USD50,000 등 외부 사례를 일반 지원액으로 표시하면 안 됨. 현금·GPU 장비 지원이 아닌 Gemini API 크레딧.",
       "eligibility": "유효한 학술기관 또는 학술연구기관 소속 교수·연구원·박사과정 학생 등. 지원국에 대한민국 포함. 지급·회수는 Google 재량이며 월별 심사.",
       "requirements": [
@@ -5018,7 +5043,7 @@
         "평가·벤치마크",
         "로보틱스"
       ],
-      "next_action": "일반 브라우저에서 양식 입력이 활성화되는지 먼저 확인한다. 활성 접수와 지원 규모가 확인되기 전에는 전체 추천 목록에 올리지 않고 검토함에 둔다.",
+      "next_action": "300단어 연구초록·예상 성과와 일/분당 요청량, 사용기간을 준비한다. API key가 아닌 AI Studio Project Number를 요구한다. 크레딧 규모·계약 조건 확인 후 전체 추천 여부를 결정한다.",
       "eligibility_status": "verify",
       "support_type": "api_credits",
       "amount_verified": false,
@@ -5036,31 +5061,42 @@
           "method": "official_web_read"
         },
         {
+          "url": "https://aistudio.google.com/docs/gemini-for-research",
+          "label": "현재 공식 문서의 월별 심사·학술 자격·지원 주제",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        },
+        {
           "url": "https://docs.google.com/forms/d/e/1FAIpQLSd5QWrIjXf5Pupmsl_zzWZeGvHtXSpVbcvOlxdkbUIuj6AWEA/viewform?usp=send_form",
-          "label": "공식 단축링크에서 실제 Google Form 도달; 필드 disabled로 제출 가능 여부 보류",
-          "checked_at": "2026-12-02",
-          "method": "normal_browser_navigation"
+          "label": "일반 Chrome에서 13개 텍스트 필드 확인, 앞 4개 isEnabled=true; 이전 IAB disabled 표시는 현재 상태 근거로 사용하지 않음",
+          "checked_at": "2026-12-03",
+          "method": "normal_chrome_navigation",
+          "verified_at": "2026-12-03T00:46:08+09:00"
         }
       ],
       "application_verification": {
         "normal_browser_verified": true,
+        "current_application_verified": true,
         "landing_type": "dedicated_application_form",
         "final_url": "https://docs.google.com/forms/d/e/1FAIpQLSd5QWrIjXf5Pupmsl_zzWZeGvHtXSpVbcvOlxdkbUIuj6AWEA/viewform?usp=send_form",
-        "all_controls_reported_disabled": true,
-        "submission_available_verified": false,
+        "form_inputs_enabled": true,
+        "textbox_count": 13,
+        "enabled_textbox_sample": 4,
+        "submission_available_verified": true,
         "submitted": false,
-        "checked_at": "2026-12-02",
-        "current_application_verified": false
+        "checked_at": "2026-12-03",
+        "verified_at": "2026-12-03T00:46:08+09:00",
+        "limitation": "Read-only inspection of blank live form; no submission or award was tested."
       },
-      "recommendation": "review_application_availability_and_amount",
+      "recommendation": "review_amount_and_institutional_terms",
       "main_feed_eligible": false,
       "translations": {
         "ko": {
           "title": "Google Gemini Academic Program · 연구용 API 지원",
-          "summary": "월별 심사의 학술 연구용 Gemini API 크레딧·사용량 지원. 한국 소속 연구자 자격은 확인했으나 실제 폼 입력이 비활성 상태로 표시되어 제출 가능 여부와 금액은 검토가 필요하다.",
+          "summary": "학술기관 소속 연구자의 Gemini API 크레딧·높은 사용량 한도를 월별 심사한다. 한국은 공식 지원국 목록에 포함된다. 일반 Chrome에서 전용 양식의 텍스트 입력란이 활성 상태임을 확인했으며, 지원 규모는 미공개이므로 검토 대상으로 유지한다.",
           "amount": "API 크레딧, 정액 한도 미공개",
           "eligibility": "학술기관/연구기관 소속 교수·연구원·박사과정 등; 한국 지원국 포함",
-          "next_action": "일반 브라우저에서 양식 입력이 활성화되는지 먼저 확인한다. 활성 접수와 지원 규모가 확인되기 전에는 전체 추천 목록에 올리지 않고 검토함에 둔다.",
+          "next_action": "300단어 연구초록·예상 성과와 일/분당 요청량, 사용기간을 준비한다. API key가 아닌 AI Studio Project Number를 요구한다. 크레딧 규모·계약 조건 확인 후 전체 추천 여부를 결정한다.",
           "requirements": [
             "프로필(Scholar/DBLP/웹사이트), 소속·직위·국가",
             "300단어 이내 연구초록과 예상 산출물",
@@ -5077,7 +5113,7 @@
         },
         "en": {
           "title": "Google Gemini Academic Program · Research API Support",
-          "summary": "Official documentation offers monthly-reviewed Gemini API credits and higher rate limits to academic researchers in supported countries, including South Korea. The linked form loads, but controls were disabled in IAB; submission availability and award size remain unverified.",
+          "summary": "Academic Gemini API credits and higher rate limits are reviewed monthly; South Korea is supported. The dedicated form now has enabled text inputs in Chrome. Award size remains unpublished, so retain in review.",
           "amount": "API credits; no standard amount published",
           "eligibility": "Faculty, researchers, and PhD students affiliated with valid academic or academic research institutions in supported countries, including South Korea",
           "requirements": [
@@ -5086,7 +5122,7 @@
             "Expected daily/minute request volume and duration of requested credits.",
             "Google AI Studio project number and billing plan, never an API key."
           ],
-          "next_action": "Recheck that the official form accepts input and submissions. Keep in review until availability and resource terms are verified.",
+          "next_action": "Prepare a 300-word abstract, outcomes, daily/minute request volume, duration and AI Studio Project Number rather than an API key. Verify allocation and terms before promotion.",
           "topics": [
             "Agents",
             "Reasoning and Planning",
@@ -5099,8 +5135,11 @@
       "curation_override": "review",
       "automatic_assignment_allowed": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
-      "support_kind": "api_credits"
+      "last_seen": "2026-12-03",
+      "support_kind": "api_credits",
+      "checked_at": "2026-12-03",
+      "recommendation_status": "review",
+      "display_policy": "review"
     },
     {
       "id": "lgdisplay-new-equipment-proposals-monitor",
@@ -6336,6 +6375,1808 @@
         "final_url": null,
         "limitation": "종료 회차; 신규 신청 불가."
       }
+    },
+    {
+      "id": "alibaba-air-ai-2026-round2",
+      "title": "Alibaba AIR-AI Research Fund · 2026 2차 · 에이전트·효율적 학습 9개 RFP",
+      "summary": "글로벌 대학·비영리 연구기관을 대상으로 9개 AI 산학 연구주제를 모집합니다. 코드리뷰·장기 에이전트, 효율적 후학습, 시각 탐색, 실시간 피드백 강화학습, 궤적 데이터, 3D 모델링, 보상모델, 클라우드 에이전트 데이터, AI 데이터센터 자원 최적화가 포함됩니다. 과제당 60만 위안·1년이며, 세부 기술목표와 제출 화면은 로그인 뒤에서 확인해야 합니다.",
+      "eligibility": "전 세계 대학·비영리 연구기관의 재직 중인 전임 학자·연구자. 해당 주제의 연구 이력과 학생팀 참여가 필요합니다. 기관은 R&D 협력계약, PI는 비밀유지 등 약정 체결이 가능해야 합니다. KAIST의 실제 계약 승인·계약법인·IP·연구보안/수출통제 검토는 별도 확인해야 합니다.",
+      "amount": "선정 개별 과제당 CNY 600,000 / 연구기간 1년. 9개 주제 합산 총액이나 랩 수령액 보장이 아닙니다.",
+      "duration": "협력계약 발효 후 1년",
+      "requirements": [
+        "공식 제안서 템플릿을 사용해 온라인 신청",
+        "해당 연구주제의 가치·혁신성·실현가능성·수요 적합성 설명",
+        "실행계획·인도물 및 PI의 연구역량 제시",
+        "기관 R&D 협력계약 및 PI 비밀유지 약정 가능 여부 확인",
+        "논문·특허·단계별 보고서·프로토타입·소스코드·시연 등 인도물은 계약에서 확정",
+        "지원 전 실제 계약 법인과 적용 가능한 연구보안·수출통제·기존 연구비 의무를 KAIST에서 검토"
+      ],
+      "next_action": "9개 주제 중 장기 에이전트·후학습, 코드리뷰 에이전트, 보상모델을 우선 검토합니다. 포털 로그인 후 세부 RFP·제출 필드를 확인하고 KAIST 계약 검토를 거쳐 제안서를 준비합니다.",
+      "deadline_note": "공식 PDF는 2026-12-10 24:00 전, 베이징 시간으로 명시. 한국시간으로 12월 11일 01:00 전이며, 제출은 여유 있게 앞당겨야 합니다.",
+      "topics": [
+        "AI agents",
+        "efficient post-training",
+        "multimodal foundation models",
+        "reinforcement learning",
+        "reward modeling",
+        "AI infrastructure"
+      ],
+      "sponsor": "Alibaba Group · AIR-AI Research",
+      "country": "해외",
+      "category": "기업 산학 연구기금",
+      "opportunity_type": "grant",
+      "official_url": "https://tech.alibabagroup.com/",
+      "official_application_url": "https://tech.alibabagroup.com/",
+      "source_id": "alibaba-air-ai-current",
+      "status": "open",
+      "deadline": "2026-12-11T01:00:00+09:00",
+      "deadline_timezone": "Asia/Shanghai",
+      "deadline_precision": "datetime",
+      "source_deadline": "2026-12-10 24:00 Beijing",
+      "family_id": "alibaba-air-ai-2026-round2",
+      "eligibility_status": "verify",
+      "application_verification": {
+        "current_application_verified": true,
+        "status": "current_round_and_dedicated_login_verified",
+        "method": "normal_browser_navigation",
+        "checked_at": "2026-12-03",
+        "final_url": "https://tech.alibabagroup.com/login",
+        "limitation": "Current round and topic entry verified; technical detail and actual application fields are gated."
+      },
+      "proposal_format": {
+        "status": "needs_review",
+        "source_url": "https://tech.alibabagroup.com/router/file/redirect?key=img/2026/11/aee442da-e49d-4a1a-8ede-407cd2c66f2d.docx",
+        "notes": "Official English/CN templates are linked; field structure must be inspected before drafting in the submission format."
+      },
+      "funding": {
+        "currency": "CNY",
+        "per_project": 600000,
+        "duration_months": 12,
+        "not_cash_equivalent_usd": true
+      },
+      "tracks": [
+        {
+          "ko": "정밀 궤적 데이터 생산",
+          "en": "Fine-grained trajectory data"
+        },
+        {
+          "ko": "업무 문맥·지속 진화 코드리뷰 에이전트",
+          "en": "Context-aware continually evolving code-review agents"
+        },
+        {
+          "ko": "장기 에이전트·멀티모달 확산모델의 효율적 후학습",
+          "en": "Efficient post-training for long-horizon agents and multimodal diffusion"
+        },
+        {
+          "ko": "복잡한 시각 장면의 Agentic Search 강화학습",
+          "en": "RL systems for visual agentic search"
+        },
+        {
+          "ko": "실시간 사용자 피드백 온라인 강화학습",
+          "en": "Online RL from real-time user feedback"
+        },
+        {
+          "ko": "스포츠 시설 AI·PCG·3DGS 모델링",
+          "en": "AI/PCG/3DGS sports-venue modeling"
+        },
+        {
+          "ko": "개방형 과제 Rubrics·보상모델",
+          "en": "Open-task rubrics and reward modeling"
+        },
+        {
+          "ko": "파운데이션 모델용 클라우드 에이전트 데이터·연습 플랫폼",
+          "en": "Cloud-agent data synthesis and rehearsal"
+        },
+        {
+          "ko": "AI 데이터센터 전력·수자원·컴퓨팅 공동 최적화",
+          "en": "Power/water/compute coordination for AI data centers"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Official AIR-AI application guide",
+          "url": "https://tech.alibabagroup.com/router/file/redirect?key=img/2026/11/22ea810e-6146-4b3f-b9e3-793ae36c2548.pdf",
+          "kind": "official_guideline"
+        },
+        {
+          "title": "Official English proposal template",
+          "url": "https://tech.alibabagroup.com/router/file/redirect?key=img/2026/11/aee442da-e49d-4a1a-8ede-407cd2c66f2d.docx",
+          "kind": "official_form"
+        }
+      ],
+      "fit_reasons": {
+        "ko": [
+          "공개 에이전트·메모리·코딩 연구를 장기 과제 및 코드리뷰 에이전트 주제에 연결할 수 있습니다.",
+          "효율적 학습·추론 연구와 효율적 후학습·AI 인프라 주제의 접점이 직접적입니다.",
+          "세부 기술 요구와 인도물은 로그인 후 확인해야 하며, 관련성이 선정이나 계약 가능성을 보장하지 않습니다."
+        ],
+        "en": [
+          "Public work on agents, memory and coding provides direct methods to examine for long-horizon and code-review agents.",
+          "Efficient learning/inference connects to post-training and AI-infrastructure topics.",
+          "Gated technical requirements and deliverables remain uninspected; relevance does not establish selection or legal clearance."
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://tech.alibabagroup.com/",
+          "label": "정상 브라우저에서 현재 Ongoing 회차·9개 주제·글로벌 자격 확인",
+          "checked_at": "2026-12-03"
+        },
+        {
+          "url": "https://tech.alibabagroup.com/router/file/redirect?key=img/2026/11/22ea810e-6146-4b3f-b9e3-793ae36c2548.pdf",
+          "label": "공식 PDF p1 마감/자격, p2 60만 위안·1년 지원을 추출 및 렌더링 확인",
+          "checked_at": "2026-12-03"
+        },
+        {
+          "url": "https://www.trade.gov/consolidated-screening-list",
+          "label": "실제 계약 법인별 제한 및 적용 범위 검토 경로",
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "translations": {
+        "ko": {
+          "title": "Alibaba AIR-AI Research Fund · 2026 2차 · 에이전트·효율적 학습 9개 RFP",
+          "summary": "글로벌 대학·비영리 연구기관을 대상으로 9개 AI 산학 연구주제를 모집합니다. 코드리뷰·장기 에이전트, 효율적 후학습, 시각 탐색, 실시간 피드백 강화학습, 궤적 데이터, 3D 모델링, 보상모델, 클라우드 에이전트 데이터, AI 데이터센터 자원 최적화가 포함됩니다. 과제당 60만 위안·1년이며, 세부 기술목표와 제출 화면은 로그인 뒤에서 확인해야 합니다.",
+          "eligibility": "전 세계 대학·비영리 연구기관의 재직 중인 전임 학자·연구자. 해당 주제의 연구 이력과 학생팀 참여가 필요합니다. 기관은 R&D 협력계약, PI는 비밀유지 등 약정 체결이 가능해야 합니다. KAIST의 실제 계약 승인·계약법인·IP·연구보안/수출통제 검토는 별도 확인해야 합니다.",
+          "amount": "선정 개별 과제당 CNY 600,000 / 연구기간 1년. 9개 주제 합산 총액이나 랩 수령액 보장이 아닙니다.",
+          "duration": "협력계약 발효 후 1년",
+          "requirements": [
+            "공식 제안서 템플릿을 사용해 온라인 신청",
+            "해당 연구주제의 가치·혁신성·실현가능성·수요 적합성 설명",
+            "실행계획·인도물 및 PI의 연구역량 제시",
+            "기관 R&D 협력계약 및 PI 비밀유지 약정 가능 여부 확인",
+            "논문·특허·단계별 보고서·프로토타입·소스코드·시연 등 인도물은 계약에서 확정",
+            "지원 전 실제 계약 법인과 적용 가능한 연구보안·수출통제·기존 연구비 의무를 KAIST에서 검토"
+          ],
+          "next_action": "9개 주제 중 장기 에이전트·후학습, 코드리뷰 에이전트, 보상모델을 우선 검토합니다. 포털 로그인 후 세부 RFP·제출 필드를 확인하고 KAIST 계약 검토를 거쳐 제안서를 준비합니다.",
+          "deadline_note": "공식 PDF는 2026-12-10 24:00 전, 베이징 시간으로 명시. 한국시간으로 12월 11일 01:00 전이며, 제출은 여유 있게 앞당겨야 합니다.",
+          "topics": [
+            "AI agents",
+            "efficient post-training",
+            "multimodal foundation models",
+            "reinforcement learning",
+            "reward modeling",
+            "AI infrastructure"
+          ]
+        },
+        "en": {
+          "title": "Alibaba AIR-AI Research Fund · 2026 second round · nine agent and efficient-learning RFPs",
+          "summary": "A worldwide academic call covering nine AI research topics: code-review and long-horizon agents, efficient post-training, visual search, online-feedback RL, trajectory data, 3D modeling, reward models, cloud-agent training data, and AI data-center resource coordination. Each selected project receives CNY600,000 for one year. Detailed technical targets and submission fields require portal login.",
+          "eligibility": "Full-time scholars/researchers at universities or nonprofit research institutes worldwide, with relevant research experience and student-team participation. The institution must be able to sign an R&D collaboration agreement and the PI relevant confidentiality commitments. KAIST must separately review the actual contracting entity, IP, research-security/export-control requirements and contract approval.",
+          "amount": "CNY600,000 per selected project for one year; neither an aggregate nine-topic budget nor guaranteed lab funding.",
+          "duration": "One year from the effective collaboration agreement",
+          "requirements": [
+            "Submit online using the official proposal template.",
+            "Explain value, innovation, feasibility and fit to the requested topic.",
+            "Provide the execution plan, deliverables and PI research credentials.",
+            "Confirm institutional collaboration and PI confidentiality commitments.",
+            "Agree publications, patents, stage reports, prototypes, source code and demonstrations in the contract.",
+            "Have KAIST review the actual legal entity and applicable research-security/export-control and existing funding obligations before submission."
+          ],
+          "next_action": "Prioritize long-horizon/post-training, code-review agents and reward modeling. Inspect gated RFPs and form fields, then prepare the proposal after institutional contract review.",
+          "deadline_note": "The official PDF specifies before 24:00 Beijing time on 10 December 2026, equivalent to before 01:00 KST on 11 December. Submit well ahead of that boundary.",
+          "topics": [
+            "AI agents",
+            "efficient post-training",
+            "multimodal foundation models",
+            "reinforcement learning",
+            "reward modeling",
+            "AI infrastructure"
+          ]
+        }
+      }
+    },
+    {
+      "id": "tencent-cie-roboticsx-2026",
+      "title": "Tencent Robotics X–CIE 2026 · 멀티모달 인지·장기계획·로봇 일반화 연구",
+      "summary": "텐센트 Robotics X와 중국전자학회가 멀티모달 인지·장기 과제계획, 실제 장면 로봇 조작의 일반화, AI-native 에이전트 구조, 촉각·힘 감각 융합의 4개 연구방향을 모집합니다. 최대 8개 프로젝트에 각 40만~70만 위안을 2년간 지원하며 두 번째 지급액은 중간 평가에 따릅니다. 실제 연결된 접수 페이지는 CAPTCHA로 세부 양식을 확인하지 못했습니다.",
+      "eligibility": "관련 연구를 수행하는 대학·공공 연구기관의 전임 연구자이며 PI는 CIE 회원이어야 합니다. 기관 협력계약·PI 비밀유지 약정이 요구됩니다. 한국/KAIST 기관의 회원·수혜·협약 가능 여부는 공식 공고에서 확인되지 않아 기관 확인이 필요합니다.",
+      "amount": "개별 과제 CNY 400,000–700,000 / 2년, 최초 CNY400,000 지급·추가액은 중간 평가 조건부",
+      "duration": "2년",
+      "requirements": [
+        "CIE 회원 자격 및 기관의 실제 수혜·협약 가능 여부 확인",
+        "공식 연구방향 문서와 신청서 양식 검토",
+        "PI 연구역량·실행계획과 재학생 참여 정보 준비",
+        "기관 협력계약·비밀유지·방문 및 학생 현장 참여 조건 검토"
+      ],
+      "next_action": "한국 기관 지원 가능 여부와 CIE 회원 요건부터 확인합니다. 공식 모집 기한은 확인했으나 CAPTCHA 뒤 폼은 미확인이므로 지원 준비 자동 실행 대상에서는 제외합니다.",
+      "deadline_note": "2026-12-10 17:00 베이징 = 한국시간 18:00",
+      "topics": [
+        "embodied AI",
+        "multimodal agents",
+        "long-horizon planning",
+        "generalization",
+        "robotics"
+      ],
+      "sponsor": "Tencent Robotics X · Chinese Institute of Electronics",
+      "country": "해외",
+      "category": "기업 산학 연구기금",
+      "opportunity_type": "grant",
+      "official_url": "https://www.cie.org.cn/list_43/17057.html",
+      "official_application_url": "https://www.wizsci.com/project/detail/5753",
+      "source_id": "tencent-roboticsx-cie",
+      "status": "open",
+      "deadline": "2026-12-10T18:00:00+09:00",
+      "deadline_timezone": "Asia/Shanghai",
+      "deadline_precision": "datetime",
+      "eligibility_status": "verify",
+      "main_feed_eligible": false,
+      "curation_override": "review",
+      "application_verification": {
+        "status": "captcha_blocked",
+        "current_application_verified": false,
+        "method": "normal_browser_navigation",
+        "checked_at": "2026-12-03",
+        "route": "CIE official application system → Tencent robotics → Wizsci project 5753"
+      },
+      "evidence": [
+        {
+          "url": "https://www.cie.org.cn/list_43/17057.html",
+          "label": "공동 주관기관 공식 2026 공고: 금액·마감·주제·회원 요건",
+          "checked_at": "2026-12-03"
+        },
+        {
+          "url": "http://etst.cie.org.cn",
+          "label": "정상 브라우저 Tencent 전용 경로 및 CAPTCHA 차단 확인",
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "translations": {
+        "ko": {
+          "title": "Tencent Robotics X–CIE 2026 · 멀티모달 인지·장기계획·로봇 일반화 연구",
+          "summary": "텐센트 Robotics X와 중국전자학회가 멀티모달 인지·장기 과제계획, 실제 장면 로봇 조작의 일반화, AI-native 에이전트 구조, 촉각·힘 감각 융합의 4개 연구방향을 모집합니다. 최대 8개 프로젝트에 각 40만~70만 위안을 2년간 지원하며 두 번째 지급액은 중간 평가에 따릅니다. 실제 연결된 접수 페이지는 CAPTCHA로 세부 양식을 확인하지 못했습니다.",
+          "eligibility": "관련 연구를 수행하는 대학·공공 연구기관의 전임 연구자이며 PI는 CIE 회원이어야 합니다. 기관 협력계약·PI 비밀유지 약정이 요구됩니다. 한국/KAIST 기관의 회원·수혜·협약 가능 여부는 공식 공고에서 확인되지 않아 기관 확인이 필요합니다.",
+          "amount": "개별 과제 CNY 400,000–700,000 / 2년, 최초 CNY400,000 지급·추가액은 중간 평가 조건부",
+          "duration": "2년",
+          "requirements": [
+            "CIE 회원 자격 및 기관의 실제 수혜·협약 가능 여부 확인",
+            "공식 연구방향 문서와 신청서 양식 검토",
+            "PI 연구역량·실행계획과 재학생 참여 정보 준비",
+            "기관 협력계약·비밀유지·방문 및 학생 현장 참여 조건 검토"
+          ],
+          "next_action": "한국 기관 지원 가능 여부와 CIE 회원 요건부터 확인합니다. 공식 모집 기한은 확인했으나 CAPTCHA 뒤 폼은 미확인이므로 지원 준비 자동 실행 대상에서는 제외합니다.",
+          "deadline_note": "2026-12-10 17:00 베이징 = 한국시간 18:00",
+          "topics": [
+            "embodied AI",
+            "multimodal agents",
+            "long-horizon planning",
+            "generalization",
+            "robotics"
+          ]
+        },
+        "en": {
+          "title": "Tencent Robotics X–CIE 2026 · multimodal cognition, long-horizon planning and robot generalization",
+          "summary": "A four-theme academic call for multimodal cognition/planning, generalizable real-world manipulation, AI-native robot agents and tactile/force fusion. Up to eight projects receive CNY400,000–700,000 over two years, with the second payment dependent on midterm review. The live application route reached a CAPTCHA, so detailed fields could not be inspected.",
+          "eligibility": "Full-time university/public research staff with relevant experience; the PI must be a CIE member. Institutional cooperation and PI confidentiality agreements are required. Korean/KAIST institutional eligibility, membership and receipt of funding remain unconfirmed.",
+          "amount": "CNY400,000–700,000 per project over two years; initial CNY400,000, additional payment subject to midterm review.",
+          "duration": "Two years",
+          "requirements": [
+            "Confirm CIE membership and institutional eligibility/contracting.",
+            "Inspect official research themes and application template.",
+            "Prepare PI credentials, execution plan and current-student participation details.",
+            "Review cooperation, confidentiality, visits and student on-site participation requirements."
+          ],
+          "next_action": "Confirm Korean eligibility and CIE membership first. The official window is verified, but CAPTCHA-gated fields are not; keep outside automatic preparation.",
+          "deadline_note": "10 December 2026, 17:00 Beijing = 18:00 KST",
+          "topics": [
+            "embodied AI",
+            "multimodal agents",
+            "long-horizon planning",
+            "generalization",
+            "robotics"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ant-ccf-token-efficiency-2026-round3",
+      "title": "Ant Group–CCF Token Efficiency · 투기적 디코딩·KV 캐시·에이전트 효율 8개 RFP",
+      "summary": "전 세계 대학·연구기관의 전임 연구자를 대상으로 효율적인 LLM·에이전트 시스템의 8개 주제를 모집합니다. Flash 모델 추론, 멀티모달 투기적 디코딩, 에이전트 성능·비용, 이종 하드웨어 P/D 스케줄링, KV 캐시 메모리 풀, 다중 에이전트 문맥·메모리, 장문맥 비디오, 오디오 인코딩을 다룹니다. 과제당 최대 30만 위안·통상 1년입니다. 일부 하드웨어 주제는 Ascend 950 포함 시험과 기업 측 특허 출원 협조를 요구하므로 주제 선택과 IP 조건을 따로 검토해야 합니다.",
+      "eligibility": "글로벌 대학·연구기관에 재직 중인 전임 교수·연구자이며 박사후연구자는 제외합니다. 독립 연구와 학생팀 참여가 필요합니다. CCF 회원은 동등 조건에서 우선하며 필수라고 명시하지 않습니다. 기관 연구협약과 PI 비밀유지 약정 체결, KAIST 계약·연구보안 검토가 필요합니다.",
+      "amount": "개별 선정 과제당 최대 CNY 300,000 / 통상 1년. 자원·방문·학생 인턴은 별도 협의·선발 조건이며 보장 현금에 합산하지 않습니다.",
+      "duration": "통상 1년, 우수 성과는 후속 지원 가능성만 명시",
+      "requirements": [
+        "공식 Proposal 템플릿 작성 후 전용 학자 포털에 업로드",
+        "Token Efficiency 백서와 선택한 세부 주제의 목표·평가 기준에 맞춘 실행계획",
+        "필요 모델·계산자원·테스트 환경의 제공 주체와 예산 범위 명시",
+        "소스·재현 평가·보고서·논문·특허 등 선택 주제별 인도물 및 IP 조건 확인",
+        "이종 P/D·KV 캐시 주제는 최소 두 종류 중국산 플랫폼과 Ascend 950 포함 시험 조건 확인",
+        "공식 가이드 본문은 5개 엔지니어링+3개 탐색 주제를 열거하지만 설명의 개수 표기가 일부 불일치하므로 제목·원문 기준으로 확인"
+      ],
+      "next_action": "8개 중 하나의 주제를 먼저 선택합니다. 투기적 디코딩·에이전트 성능/비용·메모리 최적화를 우선 검토하고, 하드웨어 2개 주제는 플랫폼·기관 조건부터 확인합니다. 기업 측 특허 출원 요구와 기존 연구 IP의 경계를 KAIST에서 검토한 후 준비합니다.",
+      "deadline_note": "공식 2026-12-23 24:00 Beijing 전 = 한국시간 12월24일 01:00 전. 2027-01-22 결과 발표, 2027-03 계약 완료 예정.",
+      "topics": [
+        "speculative decoding",
+        "efficient LLM inference",
+        "agent memory",
+        "KV cache",
+        "heterogeneous scheduling",
+        "multimodal models"
+      ],
+      "sponsor": "Ant Group · China Computer Federation",
+      "country": "해외",
+      "category": "기업 산학 연구기금",
+      "opportunity_type": "grant",
+      "official_url": "https://www.antresearch.com/cooperation/Funds/FundsDetails/20261123001",
+      "official_application_url": "https://ur-anttech-antresearch.alipay.com/home?defultUrl=funds",
+      "source_id": "ant-ccf-token-efficiency",
+      "status": "open",
+      "deadline": "2026-12-24T01:00:00+09:00",
+      "deadline_timezone": "Asia/Shanghai",
+      "deadline_precision": "datetime",
+      "eligibility_status": "verify",
+      "family_id": "ant-ccf-2026-round3",
+      "application_verification": {
+        "status": "current_call_and_scholar_portal_login_verified",
+        "current_application_verified": true,
+        "method": "normal_browser_navigation",
+        "checked_at": "2026-12-03",
+        "final_url": "https://ur-anttech-antresearch.alipay.com/home?defultUrl=funds",
+        "limitation": "Official current call and dedicated scholar login inspected; authenticated submission fields not inspected."
+      },
+      "proposal_format": {
+        "status": "needs_review",
+        "source_url": "https://mdn.alipayobjects.com/huamei_jgxbub/afts/file/A*K9yuS73csSoAAAAAQeAAAAgAet6wAQ/%E3%80%90%E9%99%84%E4%BB%B63%E3%80%912026%E5%B9%B4%E5%BA%A6CCF-%E8%9A%82%E8%9A%81%E7%A7%91%E7%A0%94%E5%9F%BA%E9%87%91%EF%BC%88%E7%AC%AC%E4%B8%89%E6%89%B9%E6%AC%A1%EF%BC%89Token%20Efficiency%E4%B8%93%E9%A1%B9-%E7%94%B3%E6%8A%A5%E4%B9%A6%E6%A8%A1%E6%9D%BF.docx",
+        "notes": "Official template linked; exact field structure needs inspection before a form-matched draft."
+      },
+      "funding": {
+        "currency": "CNY",
+        "maximum_per_project": 300000,
+        "duration_months": 12
+      },
+      "materials": [
+        {
+          "title": "Official application guide",
+          "url": "https://mdn.alipayobjects.com/huamei_jgxbub/afts/file/A*FL7XQaPs8c4AAAAAUTAAAAgAet6wAQ/%E3%80%90%E9%99%84%E4%BB%B61%E3%80%912026%E5%B9%B4%E5%BA%A6%20CCF-%E8%9A%82%E8%9A%81%E7%A7%91%E7%A0%94%E5%9F%BA%E9%87%91%EF%BC%88%E7%AC%AC%E4%B8%89%E6%89%B9%E6%AC%A1%EF%BC%89Token%20Efficiency%E4%B8%93%E9%A1%B9-%E9%A1%B9%E7%9B%AE%E7%94%B3%E6%8A%A5%E6%8C%87%E5%8D%97.pdf",
+          "kind": "official_guideline"
+        },
+        {
+          "title": "Eight detailed RFPs",
+          "url": "https://mdn.alipayobjects.com/huamei_jgxbub/afts/file/A*TxL5Qr0tXPsAAAAAWxAAAAgAet6wAQ/%E3%80%90%E9%99%84%E4%BB%B62%E3%80%912026%E5%B9%B4%E5%BA%A6%20CCF-%E8%9A%82%E8%9A%81%E7%A7%91%E7%A0%94%E5%9F%BA%E9%87%91%EF%BC%88%E7%AC%AC%E4%B8%89%E6%89%B9%E6%AC%A1%EF%BC%89Token%20Efficiency%E4%B8%93%E9%A1%B9-%E7%94%B3%E6%8A%A5%E8%AF%BE%E9%A2%98%E4%BB%8B%E7%BB%8D.pdf",
+          "kind": "official_rfp"
+        },
+        {
+          "title": "Official proposal template",
+          "url": "https://mdn.alipayobjects.com/huamei_jgxbub/afts/file/A*K9yuS73csSoAAAAAQeAAAAgAet6wAQ/%E3%80%90%E9%99%84%E4%BB%B63%E3%80%912026%E5%B9%B4%E5%BA%A6CCF-%E8%9A%82%E8%9A%81%E7%A7%91%E7%A0%94%E5%9F%BA%E9%87%91%EF%BC%88%E7%AC%AC%E4%B8%89%E6%89%B9%E6%AC%A1%EF%BC%89Token%20Efficiency%E4%B8%93%E9%A1%B9-%E7%94%B3%E6%8A%A5%E4%B9%A6%E6%A8%A1%E6%9D%BF.docx",
+          "kind": "official_form"
+        }
+      ],
+      "fit_reasons": {
+        "ko": [
+          "공개 효율적 추론·증류 연구와 투기적 디코딩·Flash 추론 주제의 방법론 접점이 직접적입니다.",
+          "공개 에이전트 메모리·코딩 연구를 문맥/메모리 및 성능-비용 평가 계획에 연결할 수 있습니다.",
+          "특정 모델·하드웨어·특허 의무를 충족할 수 있는지는 별도 확인해야 하며 기존 성과나 자원 보유를 가정하지 않습니다."
+        ],
+        "en": [
+          "Public efficient-inference/distillation methods directly connect to the speculative-decoding and Flash-inference topics.",
+          "Public work on agent memory/coding provides relevant context/memory and quality-cost evaluation methods.",
+          "Required models, hardware and patent obligations need separate confirmation; no existing results or resource commitments are assumed."
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://www.antresearch.com/cooperation/Funds/FundsDetails/20261123001",
+          "label": "정상 브라우저에서 현재 공고·글로벌 자격·12/23 마감·전용 접수 경로 확인",
+          "checked_at": "2026-12-03"
+        },
+        {
+          "url": "https://mdn.alipayobjects.com/huamei_jgxbub/afts/file/A*FL7XQaPs8c4AAAAAUTAAAAgAet6wAQ/%E3%80%90%E9%99%84%E4%BB%B61%E3%80%912026%E5%B9%B4%E5%BA%A6%20CCF-%E8%9A%82%E8%9A%81%E7%A7%91%E7%A0%94%E5%9F%BA%E9%87%91%EF%BC%88%E7%AC%AC%E4%B8%89%E6%89%B9%E6%AC%A1%EF%BC%89Token%20Efficiency%E4%B8%93%E9%A1%B9-%E9%A1%B9%E7%9B%AE%E7%94%B3%E6%8A%A5%E6%8C%87%E5%8D%97.pdf",
+          "label": "공식 PDF p7 개별 최대30만 위안·8개 주제 목록 확인",
+          "checked_at": "2026-12-03"
+        },
+        {
+          "url": "https://mdn.alipayobjects.com/huamei_jgxbub/afts/file/A*TxL5Qr0tXPsAAAAAWxAAAAgAet6wAQ/%E3%80%90%E9%99%84%E4%BB%B62%E3%80%912026%E5%B9%B4%E5%BA%A6%20CCF-%E8%9A%82%E8%9A%81%E7%A7%91%E7%A0%94%E5%9F%BA%E9%87%91%EF%BC%88%E7%AC%AC%E4%B8%89%E6%89%B9%E6%AC%A1%EF%BC%89Token%20Efficiency%E4%B8%93%E9%A1%B9-%E7%94%B3%E6%8A%A5%E8%AF%BE%E9%A2%98%E4%BB%8B%E7%BB%8D.pdf",
+          "label": "공식 세부 RFP p10/p13 Ascend950·플랫폼·인도물 확인",
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "translations": {
+        "ko": {
+          "title": "Ant Group–CCF Token Efficiency · 투기적 디코딩·KV 캐시·에이전트 효율 8개 RFP",
+          "summary": "전 세계 대학·연구기관의 전임 연구자를 대상으로 효율적인 LLM·에이전트 시스템의 8개 주제를 모집합니다. Flash 모델 추론, 멀티모달 투기적 디코딩, 에이전트 성능·비용, 이종 하드웨어 P/D 스케줄링, KV 캐시 메모리 풀, 다중 에이전트 문맥·메모리, 장문맥 비디오, 오디오 인코딩을 다룹니다. 과제당 최대 30만 위안·통상 1년입니다. 일부 하드웨어 주제는 Ascend 950 포함 시험과 기업 측 특허 출원 협조를 요구하므로 주제 선택과 IP 조건을 따로 검토해야 합니다.",
+          "eligibility": "글로벌 대학·연구기관에 재직 중인 전임 교수·연구자이며 박사후연구자는 제외합니다. 독립 연구와 학생팀 참여가 필요합니다. CCF 회원은 동등 조건에서 우선하며 필수라고 명시하지 않습니다. 기관 연구협약과 PI 비밀유지 약정 체결, KAIST 계약·연구보안 검토가 필요합니다.",
+          "amount": "개별 선정 과제당 최대 CNY 300,000 / 통상 1년. 자원·방문·학생 인턴은 별도 협의·선발 조건이며 보장 현금에 합산하지 않습니다.",
+          "duration": "통상 1년, 우수 성과는 후속 지원 가능성만 명시",
+          "requirements": [
+            "공식 Proposal 템플릿 작성 후 전용 학자 포털에 업로드",
+            "Token Efficiency 백서와 선택한 세부 주제의 목표·평가 기준에 맞춘 실행계획",
+            "필요 모델·계산자원·테스트 환경의 제공 주체와 예산 범위 명시",
+            "소스·재현 평가·보고서·논문·특허 등 선택 주제별 인도물 및 IP 조건 확인",
+            "이종 P/D·KV 캐시 주제는 최소 두 종류 중국산 플랫폼과 Ascend 950 포함 시험 조건 확인",
+            "공식 가이드 본문은 5개 엔지니어링+3개 탐색 주제를 열거하지만 설명의 개수 표기가 일부 불일치하므로 제목·원문 기준으로 확인"
+          ],
+          "next_action": "8개 중 하나의 주제를 먼저 선택합니다. 투기적 디코딩·에이전트 성능/비용·메모리 최적화를 우선 검토하고, 하드웨어 2개 주제는 플랫폼·기관 조건부터 확인합니다. 기업 측 특허 출원 요구와 기존 연구 IP의 경계를 KAIST에서 검토한 후 준비합니다.",
+          "deadline_note": "공식 2026-12-23 24:00 Beijing 전 = 한국시간 12월24일 01:00 전. 2027-01-22 결과 발표, 2027-03 계약 완료 예정.",
+          "topics": [
+            "speculative decoding",
+            "efficient LLM inference",
+            "agent memory",
+            "KV cache",
+            "heterogeneous scheduling",
+            "multimodal models"
+          ]
+        },
+        "en": {
+          "title": "Ant Group–CCF Token Efficiency · eight RFPs on speculative decoding, KV cache and agent efficiency",
+          "summary": "A worldwide call for eight efficient LLM/agent topics: Flash inference, multimodal speculative decoding, agent quality/cost, heterogeneous prefill/decode scheduling, pooled KV memory, multi-agent context/memory, long-video reasoning and audio encoding. Each selected project receives up to CNY300,000 for approximately one year. Some hardware tracks explicitly require Ascend950-inclusive testing and patent-application assistance for the sponsor; track selection and IP need separate review.",
+          "eligibility": "Full-time faculty/researchers at universities or research institutes worldwide; postdoctoral researchers excluded. Independent research and student-team participation required. CCF membership is a preference under equal conditions, not a stated prerequisite. Institutional cooperation, PI confidentiality commitments and KAIST contract/research-security review are needed.",
+          "amount": "Up to CNY300,000 per selected project, generally one year. Resources, visits and student internships have separate conditions and are not guaranteed additional cash.",
+          "duration": "Generally one year; subsequent support is a possibility, not a commitment.",
+          "requirements": [
+            "Upload the official Proposal template through the dedicated scholar portal.",
+            "Align the selected topic’s execution plan and evaluation with the Token Efficiency white paper.",
+            "Identify models, compute, testing-resource providers and budget coverage.",
+            "Check track-specific source-code, reproducibility, reporting, publication, patent and IP deliverables.",
+            "Heterogeneous P/D and KV-memory tracks require at least two Chinese accelerator platforms, including Ascend950.",
+            "The guide enumerates five engineering and three exploratory topics, but prose counts conflict; verify by the actual named topics."
+          ],
+          "next_action": "Choose one topic first. Prioritize speculative decoding, agent quality/cost or memory optimization; review platform requirements for the two hardware tracks. Confirm sponsor patent obligations and existing-IP boundaries with KAIST before preparation.",
+          "deadline_note": "Before 24:00 Beijing on23December2026 = before01:00KST on24December. Results planned22January2027; contracting plannedMarch2027.",
+          "topics": [
+            "speculative decoding",
+            "efficient LLM inference",
+            "agent memory",
+            "KV cache",
+            "heterogeneous scheduling",
+            "multimodal models"
+          ]
+        }
+      }
+    },
+    {
+      "id": "openai-cybersecurity-grants-rolling",
+      "title": "OpenAI Cybersecurity Grant Program · 방어 AI 연구비·API 지원",
+      "sponsor": "OpenAI",
+      "country": "해외",
+      "category": "기업 산학",
+      "opportunity_type": "research_grant",
+      "official_url": "https://openai.com/index/openai-cybersecurity-grant-program/",
+      "official_application_url": "https://openai.com/form/cybersecurity-grant-program/",
+      "source_id": "openai-cybersecurity-grants",
+      "status": "rolling",
+      "deadline": null,
+      "deadline_timezone": null,
+      "deadline_precision": "rolling",
+      "eligibility_status": "verify",
+      "support_kind": "research_support",
+      "amount_verified": false,
+      "main_feed_eligible": false,
+      "curation_override": "review",
+      "recommendation_status": "review",
+      "display_policy": "review",
+      "automatic_assignment_allowed": false,
+      "checked_at": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "translations": {
+        "ko": {
+          "title": "OpenAI Cybersecurity Grant Program · 방어 AI 연구비·API 지원",
+          "summary": "방어 목적의 AI 보안 연구를 상시 접수한다. 2026년 업데이트는 모델의 대규모 사이버 방어 활용에 집중하며, 실제 신청 양식이 현재 활성 상태다. 지원 규모는 요청·심사에 따라 달라 연구비와 API 크레딧을 구분해 제안해야 한다.",
+          "eligibility": "학술·기업 연구팀 또는 연구자 신청 경로가 있다. 기관 이메일 사용을 요구하며 한국 기관 수령 가능 여부와 지원 형태는 선정 전 확인이 필요하다. 공격 목적의 보안 프로젝트는 제외된다.",
+          "amount": "개별 과제의 현행 정액·상한 미공개. 2026년 발표의 USD 10M은 프로그램 전체 API 크레딧 약정이며 개별 과제 지원액이 아니다. 2023년 USD 1M 기금·USD 10,000 단위 지원 설명은 과거 제도 문구다.",
+          "requirements": [
+            "전체 제안서: 링크·이미지 없는 일반 텍스트 3,000단어 이내",
+            "해결할 문제: 200단어 이내; 프로젝트 일정·마일스톤",
+            "팀 구성·역할·관련 저자 논문과 연관성 설명",
+            "대상 모델·데이터셋 생성 계획·공개 배포 또는 라이선스 계획",
+            "요청 연구비·API 크레딧·자원과 금액별 가능한 성과를 구분하여 정당화"
+          ],
+          "topics": [
+            "방어 AI 에이전트",
+            "안전성·보안 평가",
+            "코드 보안",
+            "취약점 대응",
+            "공개 벤치마크"
+          ],
+          "next_action": "공격 연구를 제외한 방어 에이전트의 실패·신뢰성 평가 주제를 정하고, 현금과 API 크레딧을 분리한 예산 및 공개 결과물 계획을 검토한다. 현재 지원 규모·기관 수령 조건을 확인한 후 추천 여부를 결정한다."
+        },
+        "en": {
+          "title": "OpenAI Cybersecurity Grant Program · Defensive AI Research and API Support",
+          "summary": "Rolling proposals for defensive AI security research. The 2026 update focuses on large-scale model deployment for cyber defense, and the dedicated application form is currently active. Requested research funding and API resources must be distinguished.",
+          "eligibility": "The form accommodates academic/corporate teams and researchers, with institutional email requested. Confirm Korean institutional award acceptance and support terms; offensive-security projects are excluded.",
+          "amount": "Current per-project amount and cap are not published. The 2026 USD 10M commitment is program-wide API credits, not an individual award. The USD 1M fund and USD 10,000 increments are historical 2023 descriptions.",
+          "requirements": [
+            "Plain-text proposal of at most 3,000 words, without links or images.",
+            "Problem statement of at most 200 words; timeline and milestones.",
+            "Team roles and relevant authored papers with their relevance.",
+            "Models, new datasets, and public distribution/licensing plan.",
+            "Separate and justify requested funding, API credits and other resources; explain budget scenarios."
+          ],
+          "topics": [
+            "Defensive AI Agents",
+            "Security Evaluation",
+            "Code Security",
+            "Vulnerability Response",
+            "Open Benchmarks"
+          ],
+          "next_action": "Scope a defensive agent reliability/evaluation project, separate cash and API needs, and verify award size and institutional terms before promotion to the main recommendations."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://openai.com/index/openai-cybersecurity-grant-program/",
+          "label": "공식 2026 업데이트·롤링 지원·공격 목적 제외·역사적 예산 문구",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        },
+        {
+          "url": "https://openai.com/form/cybersecurity-grant-program/",
+          "label": "현재 공식 양식·3,000/200단어 제한·신청 항목",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        },
+        {
+          "url": "https://openai.com/form/cybersecurity-grant-program/",
+          "label": "일반 Chrome에서 settable 입력란과 전용 신청 양식 확인; 입력·제출 없음",
+          "checked_at": "2026-12-03",
+          "method": "normal_chrome_navigation",
+          "verified_at": "2026-12-03T00:46:08+09:00"
+        }
+      ],
+      "summary": "방어 목적의 AI 보안 연구를 상시 접수한다. 2026년 업데이트는 모델의 대규모 사이버 방어 활용에 집중하며, 실제 신청 양식이 현재 활성 상태다. 지원 규모는 요청·심사에 따라 달라 연구비와 API 크레딧을 구분해 제안해야 한다.",
+      "eligibility": "학술·기업 연구팀 또는 연구자 신청 경로가 있다. 기관 이메일 사용을 요구하며 한국 기관 수령 가능 여부와 지원 형태는 선정 전 확인이 필요하다. 공격 목적의 보안 프로젝트는 제외된다.",
+      "amount": "개별 과제의 현행 정액·상한 미공개. 2026년 발표의 USD 10M은 프로그램 전체 API 크레딧 약정이며 개별 과제 지원액이 아니다. 2023년 USD 1M 기금·USD 10,000 단위 지원 설명은 과거 제도 문구다.",
+      "requirements": [
+        "전체 제안서: 링크·이미지 없는 일반 텍스트 3,000단어 이내",
+        "해결할 문제: 200단어 이내; 프로젝트 일정·마일스톤",
+        "팀 구성·역할·관련 저자 논문과 연관성 설명",
+        "대상 모델·데이터셋 생성 계획·공개 배포 또는 라이선스 계획",
+        "요청 연구비·API 크레딧·자원과 금액별 가능한 성과를 구분하여 정당화"
+      ],
+      "topics": [
+        "방어 AI 에이전트",
+        "안전성·보안 평가",
+        "코드 보안",
+        "취약점 대응",
+        "공개 벤치마크"
+      ],
+      "next_action": "공격 연구를 제외한 방어 에이전트의 실패·신뢰성 평가 주제를 정하고, 현금과 API 크레딧을 분리한 예산 및 공개 결과물 계획을 검토한다. 현재 지원 규모·기관 수령 조건을 확인한 후 추천 여부를 결정한다.",
+      "application_verification": {
+        "normal_browser_verified": true,
+        "current_application_verified": true,
+        "landing_type": "dedicated_application_form",
+        "form_inputs_enabled": true,
+        "submission_completed": false,
+        "submitted": false,
+        "final_url": "https://openai.com/form/cybersecurity-grant-program/",
+        "checked_at": "2026-12-03",
+        "verified_at": "2026-12-03T00:46:08+09:00",
+        "limitation": "Blank form only; successful submission, award amount and eligibility acceptance were not tested."
+      }
+    },
+    {
+      "id": "google-tpu-builders-2026-rolling",
+      "title": "Google TPU Builders Program 2026 · TPU·Cloud 크레딧·기술지원",
+      "sponsor": "Google",
+      "country": "해외",
+      "category": "GPU·컴퓨팅",
+      "opportunity_type": "gpu_compute",
+      "official_url": "https://docs.google.com/forms/d/e/1FAIpQLScll-hW9u_cjnmNu02Bk_Ja2sQGOMuTijNrN3TMZgH5iVSJAA/viewform",
+      "official_application_url": "https://docs.google.com/forms/d/e/1FAIpQLScll-hW9u_cjnmNu02Bk_Ja2sQGOMuTijNrN3TMZgH5iVSJAA/viewform",
+      "source_id": "google-tpu-builders",
+      "status": "rolling",
+      "deadline": null,
+      "deadline_timezone": null,
+      "deadline_precision": "rolling",
+      "eligibility_status": "verify",
+      "support_kind": "compute_and_cloud_credits",
+      "amount_verified": false,
+      "main_feed_eligible": false,
+      "curation_override": "review",
+      "recommendation_status": "review",
+      "display_policy": "review",
+      "automatic_assignment_allowed": false,
+      "checked_at": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "translations": {
+        "ko": {
+          "title": "Google TPU Builders Program 2026 · TPU·Cloud 크레딧·기술지원",
+          "summary": "Google.com 소유의 현재 신청 양식에서 연구자·대학원생의 TPU 실험과 공개 프로젝트를 위한 무료 연산자원, Cloud 크레딧, 제품·엔지니어링 지원을 안내한다. 분기마다 기술 콘텐츠 1개를 공개하는 기여 조건이 있으며 정액·지원기간은 미공개다.",
+          "eligibility": "TPU를 활용하려는 연구자·대학원생, 개발자·엔지니어, 커뮤니티 운영자. 기존 TPU 경험이 없어도 지원 의사를 표시할 수 있다. Gmail 주소가 필수이며 국가별 최종 자격은 별도 확인한다.",
+          "amount": "Google Cloud 크레딧·최신 TPU 이용·기술지원. 정액·상한·사용기간 미공개. 현금 연구비나 GPU 장비 기증이 아니다.",
+          "requirements": [
+            "Gmail·소속·직위와 사용 프레임워크",
+            "TPU 사용 경험, 연구·코드·모델 또는 프로젝트 링크",
+            "최근 12개월 기술 콘텐츠·오픈소스 기여 및 공개 링크",
+            "분기별 기술 콘텐츠 1개와 커뮤니티 지식 공유에 기여",
+            "한정된 정원·선발 조건과 메일링 동의 항목 검토"
+          ],
+          "topics": [
+            "TPU",
+            "효율적 학습·추론",
+            "JAX",
+            "PyTorch/XLA",
+            "vLLM",
+            "오픈소스"
+          ],
+          "next_action": "TPU에서 수행 가능한 공개 효율성·추론 프로젝트와 분기별 공개 산출물 계획을 검토하고, 필요한 TPU 종류·할당량·기간·한국 지원 가능 여부를 확인한다."
+        },
+        "en": {
+          "title": "Google TPU Builders Program 2026 · Compute, Cloud Credits and Technical Support",
+          "summary": "The live Google.com-owned form offers TPU compute, Cloud credits and engineering support for researchers, graduate students and public projects. Participants are asked to share one technical artifact per quarter; amount and duration are not published.",
+          "eligibility": "Researchers/graduate students, developers/engineers and community leaders interested in TPU projects. Prior TPU experience is not required in the form. Gmail is mandatory; confirm final country eligibility.",
+          "amount": "Cloud credits, latest-generation TPU access and technical support; no published amount, cap or duration. Not cash or a GPU-hardware donation.",
+          "requirements": [
+            "Gmail, affiliation, role and active frameworks.",
+            "TPU experience and a research/code/model/project link.",
+            "Technical content or open-source contributions from the last 12 months.",
+            "One quality technical artifact per quarter and community knowledge sharing.",
+            "Review capacity limits, selection conditions and mailing-list consent."
+          ],
+          "topics": [
+            "TPU",
+            "Efficient Training and Inference",
+            "JAX",
+            "PyTorch/XLA",
+            "vLLM",
+            "Open Source"
+          ],
+          "next_action": "Select a public TPU-compatible efficiency/inference project and quarterly outputs, then verify hardware, quota, duration and Korean access before recommending."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.med.kyoto-u.ac.jp/news/27543",
+          "label": "교토대 공식 게시판이 전달한 Google Developer Ecosystem 초청·실제 신청 링크",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        },
+        {
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLScll-hW9u_cjnmNu02Bk_Ja2sQGOMuTijNrN3TMZgH5iVSJAA/viewform",
+          "label": "Google.com 소유 공식 신청서의 현행 혜택·기여 조건·신청 항목",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        },
+        {
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLScll-hW9u_cjnmNu02Bk_Ja2sQGOMuTijNrN3TMZgH5iVSJAA/viewform",
+          "label": "일반 Chrome에서 9개 텍스트 필드 확인, 앞 5개 isEnabled=true; 입력·제출 없음",
+          "checked_at": "2026-12-03",
+          "method": "normal_chrome_navigation",
+          "verified_at": "2026-12-03T00:46:08+09:00"
+        }
+      ],
+      "summary": "Google.com 소유의 현재 신청 양식에서 연구자·대학원생의 TPU 실험과 공개 프로젝트를 위한 무료 연산자원, Cloud 크레딧, 제품·엔지니어링 지원을 안내한다. 분기마다 기술 콘텐츠 1개를 공개하는 기여 조건이 있으며 정액·지원기간은 미공개다.",
+      "eligibility": "TPU를 활용하려는 연구자·대학원생, 개발자·엔지니어, 커뮤니티 운영자. 기존 TPU 경험이 없어도 지원 의사를 표시할 수 있다. Gmail 주소가 필수이며 국가별 최종 자격은 별도 확인한다.",
+      "amount": "Google Cloud 크레딧·최신 TPU 이용·기술지원. 정액·상한·사용기간 미공개. 현금 연구비나 GPU 장비 기증이 아니다.",
+      "requirements": [
+        "Gmail·소속·직위와 사용 프레임워크",
+        "TPU 사용 경험, 연구·코드·모델 또는 프로젝트 링크",
+        "최근 12개월 기술 콘텐츠·오픈소스 기여 및 공개 링크",
+        "분기별 기술 콘텐츠 1개와 커뮤니티 지식 공유에 기여",
+        "한정된 정원·선발 조건과 메일링 동의 항목 검토"
+      ],
+      "topics": [
+        "TPU",
+        "효율적 학습·추론",
+        "JAX",
+        "PyTorch/XLA",
+        "vLLM",
+        "오픈소스"
+      ],
+      "next_action": "TPU에서 수행 가능한 공개 효율성·추론 프로젝트와 분기별 공개 산출물 계획을 검토하고, 필요한 TPU 종류·할당량·기간·한국 지원 가능 여부를 확인한다.",
+      "application_verification": {
+        "normal_browser_verified": true,
+        "current_application_verified": true,
+        "landing_type": "dedicated_application_form",
+        "form_inputs_enabled": true,
+        "textbox_count": 9,
+        "enabled_textbox_sample": 5,
+        "submitted": false,
+        "final_url": "https://docs.google.com/forms/d/e/1FAIpQLScll-hW9u_cjnmNu02Bk_Ja2sQGOMuTijNrN3TMZgH5iVSJAA/viewform",
+        "checked_at": "2026-12-03",
+        "verified_at": "2026-12-03T00:46:08+09:00",
+        "limitation": "No submission, country acceptance, compute allocation or grant value was tested."
+      }
+    },
+    {
+      "id": "amd-faculty-grants-ai-quarterly-monitor",
+      "title": "AMD Faculty Grants for AI · 분기별 교수 제안 경로",
+      "sponsor": "AMD",
+      "country": "해외",
+      "category": "기업 산학",
+      "opportunity_type": "research_grant",
+      "official_url": "https://www.amd.com/en/corporate/university-program.html",
+      "official_application_url": null,
+      "source_id": "amd-faculty-grants",
+      "status": "monitoring",
+      "deadline": null,
+      "deadline_timezone": null,
+      "deadline_precision": "unknown",
+      "eligibility_status": "verify",
+      "support_kind": "research_support",
+      "amount_verified": false,
+      "main_feed_eligible": false,
+      "curation_override": "review",
+      "recommendation_status": "monitoring",
+      "display_policy": "monitor_only",
+      "automatic_assignment_allowed": false,
+      "checked_at": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "translations": {
+        "ko": {
+          "title": "AMD Faculty Grants for AI · 분기별 교수 제안 경로",
+          "summary": "공식 AMD University Program이 AI 및 기타 프로젝트의 Faculty Grants와 분기별 제안서 검토를 명시한다. 공개 RFP·지원액·양식·기관 조건이 없어 현재 확정된 연구비 공모로 자동 추천하지 않는다.",
+          "eligibility": "전 세계 대학·연구기관 교원·연구자 대상 프로그램. 개별 Faculty Grant의 PI·기관·국가 조건은 공식 담당 경로에서 별도 확인해야 한다.",
+          "amount": "교수 연구지원 경로는 확인했으나 현금·자원 구성, 정액·상한·기간 미공개",
+          "requirements": [
+            "AI 연구주제와 AMD 기술 활용 필요성 정리",
+            "분기별 검토 방식·현재 접수·예산·기관 수령 조건 확인",
+            "기등록 AI/HPC Cluster·하드웨어 기증과 중복되지 않는 지원 형태 확인"
+          ],
+          "topics": [
+            "효율적 AI",
+            "GPU·가속기",
+            "추론 시스템",
+            "AI 연구"
+          ],
+          "next_action": "공식 Faculty Grants 연락 경로를 감시하고 현재 지원 조건을 확보한다. 이 조사에서는 외부 이메일이나 문의를 보내지 않았다."
+        },
+        "en": {
+          "title": "AMD Faculty Grants for AI · Quarterly Proposal Route",
+          "summary": "AMD University Program explicitly lists faculty grants for AI and other projects, with quarterly proposal review. No complete public RFP, amount, template or institutional terms are published, so this is a review/monitoring route.",
+          "eligibility": "The global university/research program serves educators and researchers. Confirm grant-specific PI, institution and country terms.",
+          "amount": "Grant route confirmed; cash/resource mix, award amount, cap and duration are unpublished.",
+          "requirements": [
+            "Scope the AI topic and need for AMD technology.",
+            "Confirm quarterly review procedure, current acceptance, budget and institutional terms.",
+            "Distinguish the grant from existing AI/HPC Cluster and hardware donations."
+          ],
+          "topics": [
+            "Efficient AI",
+            "GPU and Accelerators",
+            "Inference Systems",
+            "AI Research"
+          ],
+          "next_action": "Monitor the official faculty-grant route for current terms. No external inquiry or email was sent in this audit."
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.amd.com/en/corporate/university-program.html",
+          "label": "공식 Researchers 섹션: Faculty Grants for AI and Other Projects·분기별 제안 심사",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        }
+      ],
+      "summary": "공식 AMD University Program이 AI 및 기타 프로젝트의 Faculty Grants와 분기별 제안서 검토를 명시한다. 공개 RFP·지원액·양식·기관 조건이 없어 현재 확정된 연구비 공모로 자동 추천하지 않는다.",
+      "eligibility": "전 세계 대학·연구기관 교원·연구자 대상 프로그램. 개별 Faculty Grant의 PI·기관·국가 조건은 공식 담당 경로에서 별도 확인해야 한다.",
+      "amount": "교수 연구지원 경로는 확인했으나 현금·자원 구성, 정액·상한·기간 미공개",
+      "requirements": [
+        "AI 연구주제와 AMD 기술 활용 필요성 정리",
+        "분기별 검토 방식·현재 접수·예산·기관 수령 조건 확인",
+        "기등록 AI/HPC Cluster·하드웨어 기증과 중복되지 않는 지원 형태 확인"
+      ],
+      "topics": [
+        "효율적 AI",
+        "GPU·가속기",
+        "추론 시스템",
+        "AI 연구"
+      ],
+      "next_action": "공식 Faculty Grants 연락 경로를 감시하고 현재 지원 조건을 확보한다. 이 조사에서는 외부 이메일이나 문의를 보내지 않았다.",
+      "application_status": "quarterly_contact_route_no_complete_current_rfp",
+      "application_verification": {
+        "normal_browser_verified": false,
+        "current_application_verified": false,
+        "dedicated_application_form_found": false,
+        "submitted": false,
+        "checked_at": "2026-12-03"
+      }
+    },
+    {
+      "id": "samsung-agi-university-collaboration-eoi",
+      "title": "삼성 AGI Computing Lab · 대학 연구협력 제안 문의",
+      "sponsor": "Samsung AGI Computing Lab",
+      "country": "국내",
+      "category": "기업 산학",
+      "opportunity_type": "collaboration",
+      "support_kind": "collaboration_proposal",
+      "official_url": "https://semiconductor.samsung.com/about-us/global-network/us-rnd-labs/memory-labs/university-collaboration/",
+      "official_application_url": "mailto:agicl@samsung.com",
+      "source_id": "domestic-20261203-agi",
+      "status": "monitoring",
+      "deadline": null,
+      "deadline_timezone": null,
+      "deadline_precision": "unknown",
+      "deadline_note": "협력 문의 마감 미공개; GRO 2026은 종료",
+      "summary": "대학 연구자에게 AI 시스템·메모리·분산 컴퓨팅 공동연구 문의 경로를 공개한다. 개별 협의용 이메일 EOI이며 공개 연구비 RFP나 지원금 확약은 아니다. 같은 페이지의 GRO 2026 공모 문구는 마감된 회차이므로 별도로 제외한다.",
+      "amount": "지원 규모 미공개 · 개별 협의 필요",
+      "eligibility": "대학 연구그룹의 협력 관심 표명 가능. 한국 대학 참여 조건·계약·연구비·PI 요건은 담당팀에 확인 필요.",
+      "requirements": [
+        "공식 agicl@samsung.com으로 제출 지침 문의",
+        "연구 적합성을 설명하는 비기밀 연구 개요와 관련 논문 준비",
+        "한국 대학 계약 가능 여부·예산·지식재산권 조건 확인"
+      ],
+      "next_action": "분산 메모리 LLM·런타임·메모리 중심 AI 시스템 주제로 비기밀 협력 개요를 준비하고 지원 지침을 문의한다.",
+      "topics": [
+        "ai-systems",
+        "llm",
+        "distributed-computing",
+        "memory",
+        "hardware-software-codesign"
+      ],
+      "duration": "미공개",
+      "eligibility_status": "verify",
+      "evidence": [
+        {
+          "url": "https://semiconductor.samsung.com/about-us/global-network/us-rnd-labs/memory-labs/university-collaboration/",
+          "label": "Official program / terms read on current check",
+          "checked_at": "2026-12-03",
+          "method": "official_web_read"
+        }
+      ],
+      "checked_at": "2026-12-03",
+      "translations": {
+        "ko": {
+          "title": "삼성 AGI Computing Lab · 대학 연구협력 제안 문의",
+          "summary": "대학 연구자에게 AI 시스템·메모리·분산 컴퓨팅 공동연구 문의 경로를 공개한다. 개별 협의용 이메일 EOI이며 공개 연구비 RFP나 지원금 확약은 아니다. 같은 페이지의 GRO 2026 공모 문구는 마감된 회차이므로 별도로 제외한다.",
+          "eligibility": "대학 연구그룹의 협력 관심 표명 가능. 한국 대학 참여 조건·계약·연구비·PI 요건은 담당팀에 확인 필요.",
+          "amount": "지원 규모 미공개 · 개별 협의 필요",
+          "duration": "미공개",
+          "requirements": [
+            "공식 agicl@samsung.com으로 제출 지침 문의",
+            "연구 적합성을 설명하는 비기밀 연구 개요와 관련 논문 준비",
+            "한국 대학 계약 가능 여부·예산·지식재산권 조건 확인"
+          ],
+          "next_action": "분산 메모리 LLM·런타임·메모리 중심 AI 시스템 주제로 비기밀 협력 개요를 준비하고 지원 지침을 문의한다.",
+          "deadline_note": "협력 문의 마감 미공개; GRO 2026은 종료",
+          "pi_restrictions": "대학 협력 경로이나 한국 PI 계약 자격 미확인",
+          "government_funding": "해당 없음 또는 미공개",
+          "private_contribution": "해당 없음 또는 미공개",
+          "consortium": "해당 없음 또는 미공개",
+          "topics": [
+            "ai-systems",
+            "llm",
+            "distributed-computing",
+            "memory",
+            "hardware-software-codesign"
+          ],
+          "sponsor": "Samsung AGI Computing Lab"
+        },
+        "en": {
+          "title": "Samsung AGI Computing Lab · University Collaboration Inquiry",
+          "summary": "The lab publishes an academic collaboration inquiry route for AI systems, memory and distributed computing. This is an email expression of interest, without a published funding commitment or open funded RFP. The GRO 2026 language on the same page refers to a closed round.",
+          "eligibility": "University research groups may express collaboration interest. Korean institutional contracting, PI eligibility, funding and terms require confirmation.",
+          "amount": "Not published; individual discussion required",
+          "duration": "Not published",
+          "requirements": [
+            "Request official submission guidelines from agicl@samsung.com",
+            "Prepare a non-confidential research outline and relevant publications",
+            "Confirm Korean university eligibility, budget and intellectual-property terms"
+          ],
+          "next_action": "Prepare a non-confidential outline on distributed-memory LLM runtimes or memory-centric AI systems and request collaboration guidelines.",
+          "deadline_note": "No inquiry deadline published; GRO 2026 is closed",
+          "pi_restrictions": "University collaboration route; Korean PI contracting eligibility unverified",
+          "government_funding": "Not applicable or not published",
+          "private_contribution": "Not applicable or not published",
+          "consortium": "Not applicable or not published",
+          "topics": [
+            "ai-systems",
+            "llm",
+            "distributed-computing",
+            "memory",
+            "hardware-software-codesign"
+          ],
+          "sponsor": "Samsung AGI Computing Lab"
+        }
+      },
+      "curation_override": "review",
+      "main_feed_eligible": false,
+      "recommendation": "review",
+      "application_verification": {
+        "status": "inquiry_only",
+        "current_application_verified": false,
+        "checked_at": "2026-12-03",
+        "method": "official_web_read",
+        "final_url": "mailto:agicl@samsung.com",
+        "limitation": "No data entered; no consent accepted; no application submitted. Public collaboration route does not establish a funded award."
+      }
+    },
+    {
+      "id": "lgchem-sustainable-partnership-rolling-proposal",
+      "title": "LG화학 Sustainable Partnership · 상시 공동연구 제안",
+      "sponsor": "LG Chem",
+      "country": "국내",
+      "category": "기업 산학",
+      "opportunity_type": "collaboration",
+      "support_kind": "collaboration_proposal",
+      "official_url": "https://www.lgchem.com/company/research-and-development/open-innovation?lang=ko_KR",
+      "official_application_url": "https://www.lgchem.com/company/research-and-development/open-innovation/application-form",
+      "source_id": "domestic-20261203-lgchem",
+      "status": "rolling",
+      "deadline": null,
+      "deadline_timezone": null,
+      "deadline_precision": "rolling",
+      "deadline_note": "상시 접수 · 공모 회차 마감 없음",
+      "summary": "Circular·Bioplastics·Energy Transition & Sustainable Materials 분야 협업 제안을 상시 접수한다. 실제 온라인 제안서 폼을 확인했으며 심사 후 NDA·공동연구·투자 등 계약 모델을 협의한다. 현금 연구비 규모나 선정 보장은 공개되지 않았고 범용 AI 연구는 대상이라고 단정할 수 없다.",
+      "amount": "정액 지원금 미공개 · 검토 후 협력 모델·계약 협의",
+      "eligibility": "기업·스타트업·연구그룹 등의 제안을 안내한다. 대학 PI의 기관 계약 조건은 개별 확인 필요. 소재·공정·에너지 문제를 보유한 공동연구 파트너와의 제안이 적절하다.",
+      "requirements": [
+        "성명·이메일·국가·회사 또는 연구기관·TRL0~9·주제·키워드3개 입력",
+        "연구 제안 설명 최대2000 bytes",
+        "필수 제안 파일 doc/docx/ppt/pptx/pdf 최대50MB; 영문·숫자 파일명, 공백 제외",
+        "제출 전 개인정보·제안 약관과 비기밀 자료 범위 검토"
+      ],
+      "next_action": "화학·소재 공동연구자를 연결하고 AI 기반 소재 탐색·공정 최적화의 구체적 문제와 TRL을 정리한 뒤 연구비 조건을 문의한다.",
+      "topics": [
+        "ai-for-science",
+        "materials",
+        "energy",
+        "optimization"
+      ],
+      "duration": "미공개 · 개별 계약",
+      "eligibility_status": "verify",
+      "evidence": [
+        {
+          "url": "https://www.lgchem.com/company/research-and-development/open-innovation?lang=ko_KR",
+          "label": "Official program / terms read on current check",
+          "checked_at": "2026-12-03",
+          "method": "official_web_read"
+        },
+        {
+          "url": "https://www.lgchem.com/company/research-and-development/open-innovation/application-form",
+          "label": "Normal Chrome displayed editable live proposal form, required attachment, TRL and topic controls; no entries or submission.",
+          "checked_at": "2026-12-03",
+          "method": "normal_browser_live_form_read"
+        }
+      ],
+      "checked_at": "2026-12-03",
+      "translations": {
+        "ko": {
+          "title": "LG화학 Sustainable Partnership · 상시 공동연구 제안",
+          "summary": "Circular·Bioplastics·Energy Transition & Sustainable Materials 분야 협업 제안을 상시 접수한다. 실제 온라인 제안서 폼을 확인했으며 심사 후 NDA·공동연구·투자 등 계약 모델을 협의한다. 현금 연구비 규모나 선정 보장은 공개되지 않았고 범용 AI 연구는 대상이라고 단정할 수 없다.",
+          "eligibility": "기업·스타트업·연구그룹 등의 제안을 안내한다. 대학 PI의 기관 계약 조건은 개별 확인 필요. 소재·공정·에너지 문제를 보유한 공동연구 파트너와의 제안이 적절하다.",
+          "amount": "정액 지원금 미공개 · 검토 후 협력 모델·계약 협의",
+          "duration": "미공개 · 개별 계약",
+          "requirements": [
+            "성명·이메일·국가·회사 또는 연구기관·TRL0~9·주제·키워드3개 입력",
+            "연구 제안 설명 최대2000 bytes",
+            "필수 제안 파일 doc/docx/ppt/pptx/pdf 최대50MB; 영문·숫자 파일명, 공백 제외",
+            "제출 전 개인정보·제안 약관과 비기밀 자료 범위 검토"
+          ],
+          "next_action": "화학·소재 공동연구자를 연결하고 AI 기반 소재 탐색·공정 최적화의 구체적 문제와 TRL을 정리한 뒤 연구비 조건을 문의한다.",
+          "deadline_note": "상시 접수 · 공모 회차 마감 없음",
+          "pi_restrictions": "연구그룹 제안 가능; 대학 PI의 최종 계약·지원금 조건 미확인",
+          "government_funding": "해당 없음 또는 미공개",
+          "private_contribution": "해당 없음 또는 미공개",
+          "consortium": "해당 없음 또는 미공개",
+          "topics": [
+            "ai-for-science",
+            "materials",
+            "energy",
+            "optimization"
+          ],
+          "sponsor": "LG Chem"
+        },
+        "en": {
+          "title": "LG Chem Sustainable Partnership · Rolling Collaboration Proposals",
+          "summary": "Accepts proposals in Circular, Bioplastics, and Energy Transition & Sustainable Materials. A live online proposal form was verified. Review can lead to NDA discussions and joint-research or investment contracts. No fixed cash award or selection guarantee is published; generic AI research is not explicitly eligible.",
+          "eligibility": "The program welcomes companies, startups and research groups. University PI contracting must be confirmed. A materials, process or energy domain partner would strengthen eligibility and relevance.",
+          "amount": "No fixed award published; collaboration model and contract negotiated after review",
+          "duration": "Not published; individual contract",
+          "requirements": [
+            "Name, email, country, company or research institute, TRL0–9, topic and three keywords",
+            "Proposal description limited to 2000 bytes",
+            "Required attachment: doc/docx/ppt/pptx/pdf up to50MB; English alphanumeric filename without spaces",
+            "Review proposal/privacy terms and non-confidential disclosure scope before submission"
+          ],
+          "next_action": "Develop a specific materials-discovery or process-optimization proposal with a domain collaborator, define the TRL, and clarify funding terms.",
+          "deadline_note": "Rolling submissions; no round deadline published",
+          "pi_restrictions": "Research groups may propose; university contract and award terms unverified",
+          "government_funding": "Not applicable or not published",
+          "private_contribution": "Not applicable or not published",
+          "consortium": "Not applicable or not published",
+          "topics": [
+            "ai-for-science",
+            "materials",
+            "energy",
+            "optimization"
+          ],
+          "sponsor": "LG Chem"
+        }
+      },
+      "curation_override": "review",
+      "main_feed_eligible": false,
+      "recommendation": "review",
+      "application_verification": {
+        "status": "verified_live_form",
+        "current_application_verified": true,
+        "checked_at": "2026-12-03",
+        "method": "normal_browser_live_form_read_no_input_no_submission",
+        "final_url": "https://www.lgchem.com/company/research-and-development/open-innovation/application-form",
+        "limitation": "No data entered; no consent accepted; no application submitted. Public collaboration route does not establish a funded award."
+      }
+    },
+    {
+      "id": "samsung-gro-2026-closed-round",
+      "title": "Samsung GRO 2026 · 마감된 연례 대학 연구공모",
+      "sponsor": "Samsung Electronics",
+      "country": "국내",
+      "category": "기업 산학",
+      "opportunity_type": "grant",
+      "support_kind": "cash_grant",
+      "official_url": "https://semiconductor.samsung.com/sait/event/global-research-outreach/",
+      "official_application_url": null,
+      "source_id": "domestic-20261203-gro",
+      "status": "closed",
+      "deadline": "2026-08-24T08:59:00+09:00",
+      "deadline_timezone": "Asia/Seoul",
+      "deadline_precision": "time",
+      "deadline_note": "2026.6.22~8.23 23:59 UTC; 한국시간8.24 08:59 종료",
+      "summary": "새 공식 페이지에서 2026 회차 접수 종료를 명시한다. Scientific AI·AI 시스템·피지컬 AI 등 연구 주제의 대학 공모였지만 현재 신청할 수 없다. 2027 신규 공고 감시 대상으로 보존한다.",
+      "amount": "공식 웹 본문에 정액 한도 미표기; 제안서 가이드·후속 계약 확인 필요",
+      "eligibility": "대학 교수·연구자, 대학의 Research Agreement 수락 필요. 여러 대학 공동 제안 가능.",
+      "requirements": [
+        "3페이지 이내 초록 제안서",
+        "기관 Research Agreement 동의 필요",
+        "기밀 자료는 기밀 제출로 취급하지 않으므로 비기밀 제안만 준비"
+      ],
+      "next_action": "2027 신규 공모 발표를 감시하고 AI 시스템·장기 과학추론·멀티에이전트 주제를 사전 정리한다.",
+      "topics": [
+        "ai-for-science",
+        "multi-agent",
+        "ai-systems",
+        "physical-ai"
+      ],
+      "duration": "기본1년; 연차 평가 후 연장 검토",
+      "eligibility_status": "verify",
+      "evidence": [
+        {
+          "url": "https://semiconductor.samsung.com/sait/event/global-research-outreach/",
+          "label": "Official program / terms read on current check",
+          "checked_at": "2026-12-03",
+          "method": "official_web_read"
+        }
+      ],
+      "checked_at": "2026-12-03",
+      "translations": {
+        "ko": {
+          "title": "Samsung GRO 2026 · 마감된 연례 대학 연구공모",
+          "summary": "새 공식 페이지에서 2026 회차 접수 종료를 명시한다. Scientific AI·AI 시스템·피지컬 AI 등 연구 주제의 대학 공모였지만 현재 신청할 수 없다. 2027 신규 공고 감시 대상으로 보존한다.",
+          "eligibility": "대학 교수·연구자, 대학의 Research Agreement 수락 필요. 여러 대학 공동 제안 가능.",
+          "amount": "공식 웹 본문에 정액 한도 미표기; 제안서 가이드·후속 계약 확인 필요",
+          "duration": "기본1년; 연차 평가 후 연장 검토",
+          "requirements": [
+            "3페이지 이내 초록 제안서",
+            "기관 Research Agreement 동의 필요",
+            "기밀 자료는 기밀 제출로 취급하지 않으므로 비기밀 제안만 준비"
+          ],
+          "next_action": "2027 신규 공모 발표를 감시하고 AI 시스템·장기 과학추론·멀티에이전트 주제를 사전 정리한다.",
+          "deadline_note": "2026.6.22~8.23 23:59 UTC; 한국시간8.24 08:59 종료",
+          "pi_restrictions": "대학 기관의 Research Agreement 체결 필요",
+          "government_funding": "해당 없음 또는 미공개",
+          "private_contribution": "해당 없음 또는 미공개",
+          "consortium": "해당 없음 또는 미공개",
+          "topics": [
+            "ai-for-science",
+            "multi-agent",
+            "ai-systems",
+            "physical-ai"
+          ],
+          "sponsor": "Samsung Electronics"
+        },
+        "en": {
+          "title": "Samsung GRO 2026 · Closed Annual University Research Call",
+          "summary": "The current official page explicitly states that applications for GRO 2026 are closed. Topics included Scientific AI, AI systems and physical AI. Retained to monitor a future 2027 round; applications are not currently possible.",
+          "eligibility": "University professors and researchers whose institutions accept the Research Agreement. Joint-university proposals are allowed.",
+          "amount": "No fixed cap stated in the official page body; confirm the guide and eventual contract",
+          "duration": "One year initially; continuation subject to annual review",
+          "requirements": [
+            "Abstract proposal of up to three pages",
+            "Institutional Research Agreement acceptance",
+            "Only non-confidential proposals; submissions are not treated as confidential"
+          ],
+          "next_action": "Monitor the next round and prepare research outlines on AI systems, long-horizon scientific reasoning and multi-agent experimentation.",
+          "deadline_note": "June22–August23 2026,23:59UTC; August24 08:59KST, closed",
+          "pi_restrictions": "Institutional Research Agreement required",
+          "government_funding": "Not applicable or not published",
+          "private_contribution": "Not applicable or not published",
+          "consortium": "Not applicable or not published",
+          "topics": [
+            "ai-for-science",
+            "multi-agent",
+            "ai-systems",
+            "physical-ai"
+          ],
+          "sponsor": "Samsung Electronics"
+        }
+      },
+      "curation_override": "archive",
+      "main_feed_eligible": false,
+      "recommendation": "archive",
+      "application_verification": {
+        "status": "closed",
+        "current_application_verified": false,
+        "checked_at": "2026-12-03",
+        "method": "official_web_read",
+        "final_url": "https://semiconductor.samsung.com/sait/event/global-research-outreach/",
+        "limitation": "Archived round; not currently accepting applications."
+      }
+    },
+    {
+      "id": "samsung-leapu-north-america-restricted",
+      "title": "Samsung LEAP-U · 북미 대학 제한 협력 프로그램",
+      "sponsor": "Samsung Research America",
+      "country": "국내",
+      "category": "기업 산학",
+      "opportunity_type": "collaboration",
+      "support_kind": "collaboration_proposal",
+      "official_url": "https://sra.samsung.com/collaboration/leapu/",
+      "official_application_url": "https://sra.samsung.com/collaboration/leapu/leapu-apply/",
+      "source_id": "domestic-20261203-leapu",
+      "status": "monitoring",
+      "deadline": null,
+      "deadline_timezone": null,
+      "deadline_precision": "unknown",
+      "deadline_note": "공개 마감 없음; 2026 선별 대학 직접 접촉 방식",
+      "summary": "응용 AI·AI 보안·헬스·에너지 기술 사업화를 위한 대학 협력 프로그램이다. 2026년에는 북미 대학을 선별해 직접 접촉하며 관심 기관은 기술이전·연구계약 부서를 통해 문의한다. KAIST의 직접 지원 자격은 확인되지 않아 기본 목록에서 제외한다.",
+      "amount": "공개 정액 한도 미확인",
+      "eligibility": "북미 대학 대상. 기관 기술이전·연구계약 담당 부서가 기준을 검토하고 비기밀 소개 자료로 문의한다.",
+      "requirements": [
+        "북미 대학 조건 충족 확인",
+        "기관 기술이전·연구계약 부서 경유",
+        "비기밀 기술 설명·관련 논문 제공; 적합성 논의 후 요청받은 정식 제안 제출"
+      ],
+      "next_action": "KAIST 대상 자격이 확장되는지 감시한다. 현재 대학 자격을 충족한다고 가정하거나 자동 제안서를 제출하지 않는다.",
+      "topics": [
+        "multi-agent",
+        "on-device-ai",
+        "ai-security"
+      ],
+      "duration": "미공개",
+      "eligibility_status": "verify",
+      "evidence": [
+        {
+          "url": "https://sra.samsung.com/collaboration/leapu/",
+          "label": "Official program / terms read on current check",
+          "checked_at": "2026-12-03",
+          "method": "official_web_read"
+        },
+        {
+          "url": "https://sra.samsung.com/collaboration/leapu/leapu-apply/",
+          "label": "Official application criteria restrict universities to North America and describe2026 selected-university outreach.",
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "checked_at": "2026-12-03",
+      "translations": {
+        "ko": {
+          "title": "Samsung LEAP-U · 북미 대학 제한 협력 프로그램",
+          "summary": "응용 AI·AI 보안·헬스·에너지 기술 사업화를 위한 대학 협력 프로그램이다. 2026년에는 북미 대학을 선별해 직접 접촉하며 관심 기관은 기술이전·연구계약 부서를 통해 문의한다. KAIST의 직접 지원 자격은 확인되지 않아 기본 목록에서 제외한다.",
+          "eligibility": "북미 대학 대상. 기관 기술이전·연구계약 담당 부서가 기준을 검토하고 비기밀 소개 자료로 문의한다.",
+          "amount": "공개 정액 한도 미확인",
+          "duration": "미공개",
+          "requirements": [
+            "북미 대학 조건 충족 확인",
+            "기관 기술이전·연구계약 부서 경유",
+            "비기밀 기술 설명·관련 논문 제공; 적합성 논의 후 요청받은 정식 제안 제출"
+          ],
+          "next_action": "KAIST 대상 자격이 확장되는지 감시한다. 현재 대학 자격을 충족한다고 가정하거나 자동 제안서를 제출하지 않는다.",
+          "deadline_note": "공개 마감 없음; 2026 선별 대학 직접 접촉 방식",
+          "pi_restrictions": "북미 대학 제한; KAIST 직접 자격 미확인",
+          "government_funding": "해당 없음 또는 미공개",
+          "private_contribution": "해당 없음 또는 미공개",
+          "consortium": "해당 없음 또는 미공개",
+          "topics": [
+            "multi-agent",
+            "on-device-ai",
+            "ai-security"
+          ],
+          "sponsor": "Samsung Research America"
+        },
+        "en": {
+          "title": "Samsung LEAP-U · North American University Restriction",
+          "summary": "University incubation collaboration in applied AI, AI security, health and energy. Samsung directly approaches selected North American universities for2026. Interested institutions inquire through technology-transfer or research-contract offices. KAIST eligibility is unverified, so this is excluded from the default feed.",
+          "eligibility": "North American universities. Institutional technology-transfer or research-contract offices review the criteria and inquire with non-confidential materials.",
+          "amount": "No verified fixed award cap published",
+          "duration": "Not published",
+          "requirements": [
+            "Confirm North American institutional eligibility",
+            "Work through the institutional technology-transfer or research-contract office",
+            "Provide non-confidential technology summary and publications; submit a full proposal only if requested after fit discussions"
+          ],
+          "next_action": "Monitor expansion of geographic eligibility; do not assume KAIST is eligible or submit automatically.",
+          "deadline_note": "No public deadline; selected-university outreach model for2026",
+          "pi_restrictions": "North American university restriction; direct KAIST eligibility unverified",
+          "government_funding": "Not applicable or not published",
+          "private_contribution": "Not applicable or not published",
+          "consortium": "Not applicable or not published",
+          "topics": [
+            "multi-agent",
+            "on-device-ai",
+            "ai-security"
+          ],
+          "sponsor": "Samsung Research America"
+        }
+      },
+      "curation_override": "review",
+      "main_feed_eligible": false,
+      "recommendation": "review",
+      "application_verification": {
+        "status": "restricted_program",
+        "current_application_verified": false,
+        "checked_at": "2026-12-03",
+        "method": "official_web_read",
+        "final_url": "https://sra.samsung.com/collaboration/leapu/leapu-apply/",
+        "limitation": "No data entered; no consent accepted; no application submitted. Public collaboration route does not establish a funded award."
+      }
+    },
+    {
+      "id": "samsung-display-first-rfp-2025-closed",
+      "title": "삼성디스플레이 제1회 산학공모 · 2025 종료 자료",
+      "sponsor": "Samsung Display",
+      "country": "국내",
+      "category": "기업 산학",
+      "opportunity_type": "grant",
+      "support_kind": "cash_grant",
+      "official_url": "https://news.samsungdisplay.com/34396",
+      "official_application_url": null,
+      "source_id": "domestic-20261203-display",
+      "status": "closed",
+      "deadline": "2025-10-17",
+      "deadline_timezone": "Asia/Seoul",
+      "deadline_precision": "date",
+      "deadline_note": "2025.10.17 종료; 마감 시각 미공개",
+      "summary": "국내 대학 교원 대상 디스플레이 혁신 연구 공모로 확인되는 회차는 2025년9월12일~10월17일이었다. 2026·2027 신규 접수 공고는 확인하지 못했다. 과거 금액을 현재 신규 공모 지원금으로 제시하지 않는다.",
+      "amount": "과거2025 조건: 연1~2억원, 우수2~3과제 추가2년 최대6억원; 총최대8억원/3년",
+      "eligibility": "2025 공고 기준 국내 대학 교원. OLED·디스플레이 지정7개 분야와 자유 주제.",
+      "requirements": [
+        "현재 신규 공고 여부 먼저 확인",
+        "차기 공고의 지정 주제·교원 자격·제안서 양식 재검증"
+      ],
+      "next_action": "공식 뉴스룸에서 신규 산학공모 발표를 감시한다.",
+      "topics": [
+        "display",
+        "oled",
+        "materials"
+      ],
+      "duration": "과거 기본1년, 우수과제 추가2년",
+      "eligibility_status": "verify",
+      "evidence": [
+        {
+          "url": "https://news.samsungdisplay.com/34396",
+          "label": "Official program / terms read on current check",
+          "checked_at": "2026-12-03",
+          "method": "official_web_read"
+        }
+      ],
+      "checked_at": "2026-12-03",
+      "translations": {
+        "ko": {
+          "title": "삼성디스플레이 제1회 산학공모 · 2025 종료 자료",
+          "summary": "국내 대학 교원 대상 디스플레이 혁신 연구 공모로 확인되는 회차는 2025년9월12일~10월17일이었다. 2026·2027 신규 접수 공고는 확인하지 못했다. 과거 금액을 현재 신규 공모 지원금으로 제시하지 않는다.",
+          "eligibility": "2025 공고 기준 국내 대학 교원. OLED·디스플레이 지정7개 분야와 자유 주제.",
+          "amount": "과거2025 조건: 연1~2억원, 우수2~3과제 추가2년 최대6억원; 총최대8억원/3년",
+          "duration": "과거 기본1년, 우수과제 추가2년",
+          "requirements": [
+            "현재 신규 공고 여부 먼저 확인",
+            "차기 공고의 지정 주제·교원 자격·제안서 양식 재검증"
+          ],
+          "next_action": "공식 뉴스룸에서 신규 산학공모 발표를 감시한다.",
+          "deadline_note": "2025.10.17 종료; 마감 시각 미공개",
+          "pi_restrictions": "과거 공고는 국내 대학 교원 대상; 차기 조건 미정",
+          "government_funding": "해당 없음 또는 미공개",
+          "private_contribution": "해당 없음 또는 미공개",
+          "consortium": "해당 없음 또는 미공개",
+          "topics": [
+            "display",
+            "oled",
+            "materials"
+          ],
+          "sponsor": "Samsung Display"
+        },
+        "en": {
+          "title": "Samsung Display First Academic RFP · Closed2025 Archive",
+          "summary": "The verified first domestic faculty call ran September12–October17,2025. No new2026 or2027 application round was verified. Historical funding is not presented as a current award.",
+          "eligibility": "Domestic university faculty under the2025 notice, with seven designated display/OLED topics and open-topic proposals.",
+          "amount": "Historical2025 terms: KRW100–200M for one year;2–3 top projects eligible for up toKRW600M over two additional years, up toKRW800M total",
+          "duration": "Historical one year, with two-year extension for selected projects",
+          "requirements": [
+            "Verify that a new round exists before preparing",
+            "Recheck current topics, faculty eligibility and proposal template"
+          ],
+          "next_action": "Monitor the official newsroom for a new academic call.",
+          "deadline_note": "Closed October17,2025; exact time not published",
+          "pi_restrictions": "Historical domestic faculty requirement; future terms unknown",
+          "government_funding": "Not applicable or not published",
+          "private_contribution": "Not applicable or not published",
+          "consortium": "Not applicable or not published",
+          "topics": [
+            "display",
+            "oled",
+            "materials"
+          ],
+          "sponsor": "Samsung Display"
+        }
+      },
+      "curation_override": "archive",
+      "main_feed_eligible": false,
+      "recommendation": "archive",
+      "application_verification": {
+        "status": "closed",
+        "current_application_verified": false,
+        "checked_at": "2026-12-03",
+        "method": "official_web_read",
+        "final_url": "https://news.samsungdisplay.com/34396",
+        "limitation": "Archived round; not currently accepting applications."
+      }
+    },
+    {
+      "id": "posco-energy-td-2027-closed",
+      "title": "포스코홀딩스 2027 Energy TD · 접수 종료",
+      "sponsor": "POSCO Holdings",
+      "country": "국내",
+      "category": "기업 산학",
+      "opportunity_type": "grant",
+      "support_kind": "cash_grant",
+      "official_url": "https://snurnd.snu.ac.kr/?q=board/bd003/view/13521",
+      "official_application_url": null,
+      "source_id": "domestic-20261203-posco",
+      "status": "closed",
+      "deadline": "2026-09-11T16:00:00+09:00",
+      "deadline_timezone": "Asia/Seoul",
+      "deadline_precision": "time",
+      "deadline_note": "2026.9.11 16:00 KST 종료",
+      "summary": "서울대 산학협력단 공식 재공고에서 2027 Energy TD 과제의 2026.9.11 16시 마감을 확인했다. 수소·CCU·에너지효율 분야4개 RFP의 1년 연구로, 현재 신청 가능한 공모가 아니다. AI 연구는 해당 기술 문제와 결합할 때만 검토할 수 있다.",
+      "amount": "공고 본문에 연구비 미공개",
+      "eligibility": "국내 대학 전임교원 중 관련 분야 박사학위와 연구실적을 가진 연구책임자. PI당1개 RFP 제안.",
+      "requirements": [
+        "과제 제안서1페이지와 이력·연구실적1페이지",
+        "RFP첨부4개 주제 확인",
+        "책임자1인1개 RFP 제안"
+      ],
+      "next_action": "차기 Energy TD 공모와 AI 적용 가능 RFP를 감시한다.",
+      "topics": [
+        "energy",
+        "hydrogen",
+        "ccu",
+        "optimization"
+      ],
+      "duration": "1년",
+      "eligibility_status": "verify",
+      "evidence": [
+        {
+          "url": "https://snurnd.snu.ac.kr/?q=board/bd003/view/13521",
+          "label": "Official program / terms read on current check",
+          "checked_at": "2026-12-03",
+          "method": "official_web_read"
+        }
+      ],
+      "checked_at": "2026-12-03",
+      "translations": {
+        "ko": {
+          "title": "포스코홀딩스 2027 Energy TD · 접수 종료",
+          "summary": "서울대 산학협력단 공식 재공고에서 2027 Energy TD 과제의 2026.9.11 16시 마감을 확인했다. 수소·CCU·에너지효율 분야4개 RFP의 1년 연구로, 현재 신청 가능한 공모가 아니다. AI 연구는 해당 기술 문제와 결합할 때만 검토할 수 있다.",
+          "eligibility": "국내 대학 전임교원 중 관련 분야 박사학위와 연구실적을 가진 연구책임자. PI당1개 RFP 제안.",
+          "amount": "공고 본문에 연구비 미공개",
+          "duration": "1년",
+          "requirements": [
+            "과제 제안서1페이지와 이력·연구실적1페이지",
+            "RFP첨부4개 주제 확인",
+            "책임자1인1개 RFP 제안"
+          ],
+          "next_action": "차기 Energy TD 공모와 AI 적용 가능 RFP를 감시한다.",
+          "deadline_note": "2026.9.11 16:00 KST 종료",
+          "pi_restrictions": "국내 대학 전임교원·관련 박사·연구실적; PI당1개 RFP",
+          "government_funding": "해당 없음 또는 미공개",
+          "private_contribution": "해당 없음 또는 미공개",
+          "consortium": "해당 없음 또는 미공개",
+          "topics": [
+            "energy",
+            "hydrogen",
+            "ccu",
+            "optimization"
+          ],
+          "sponsor": "POSCO Holdings"
+        },
+        "en": {
+          "title": "POSCO Holdings2027 Energy TD · Closed Call",
+          "summary": "The official SNU research-office repost gives a deadline of September11,2026 at16:00KST for the2027 Energy TD round. Four RFPs cover hydrogen,CCU and energy efficiency in one-year projects. This is closed and only conditionally relevant to AI applied to the specified technical problems.",
+          "eligibility": "Full-time faculty at domestic universities with a relevant doctorate and research track record. One RFP proposal per PI.",
+          "amount": "Research budget not published in the notice body",
+          "duration": "One year",
+          "requirements": [
+            "One-page proposal plus one-page CV/research record",
+            "Review the four attached RFP topics",
+            "One RFP proposal per principal investigator"
+          ],
+          "next_action": "Monitor the next Energy TD round and assess specific AI-applicable RFPs.",
+          "deadline_note": "Closed September11,2026 at16:00KST",
+          "pi_restrictions": "Domestic full-time faculty, relevant doctorate and record; one RFP per PI",
+          "government_funding": "Not applicable or not published",
+          "private_contribution": "Not applicable or not published",
+          "consortium": "Not applicable or not published",
+          "topics": [
+            "energy",
+            "hydrogen",
+            "ccu",
+            "optimization"
+          ],
+          "sponsor": "POSCO Holdings"
+        }
+      },
+      "curation_override": "archive",
+      "main_feed_eligible": false,
+      "recommendation": "archive",
+      "application_verification": {
+        "status": "closed",
+        "current_application_verified": false,
+        "checked_at": "2026-12-03",
+        "method": "official_web_read",
+        "final_url": "https://snurnd.snu.ac.kr/?q=board/bd003/view/13521",
+        "limitation": "Archived round; not currently accepting applications."
+      }
+    },
+    {
+      "id": "kr-add-2026-260088",
+      "title": "이종 로봇팀 자율 협업을 위한 인지·추론형 임무 관리 에이전트 및 학습 기반 협동 계획 기술 연구",
+      "sponsor": "국방과학연구소(ADD)",
+      "country": "국내",
+      "category": "국가 R&D",
+      "opportunity_type": "grant",
+      "support_kind": "subcontract_research",
+      "official_url": "https://www.add.re.kr/kps/publicNtis/ntisView?noticeId=260088&titleId=1766&menuId=MENU02201",
+      "official_application_url": "https://www.add.re.kr/kps/publicNtis/ntisView?noticeId=260088&titleId=1766&menuId=MENU02201",
+      "source_id": "uni-2027-skku",
+      "status": "monitoring",
+      "deadline": "2026-12-22T15:00:00+09:00",
+      "deadline_timezone": "Asia/Seoul",
+      "deadline_precision": "time",
+      "deadline_note": "성균관대 공식 재공고 기준2026.12.22 15:00KST; ADD 상세 RFP 교차검증 필요",
+      "summary": "이종 로봇팀의 자율 협업을 위한 인지·추론형 임무관리 에이전트와 학습 기반 협동계획 위탁연구. ADD 공식 홈페이지에2026.11.12 게시된 공모이며 성균관대 공식 공지에서12월22일15시 마감을 확인했다. 상세 RFP가 현재 빈 문서로 로딩되어 예산·기간·기관 자격·제출 요건 확인 전까지 검토 대상으로만 보존한다.",
+      "amount": "미확인 · 상세 RFP 접근 불가",
+      "duration": "미확인",
+      "eligibility": "위탁연구기관·PI 자격은 상세 RFP 확인 필요; 대학의 직접 지원 가능 여부 미확인",
+      "eligibility_status": "verify",
+      "requirements": [
+        "공식 상세 RFP 및 첨부파일 확보 필요",
+        "대학·연구책임자 지원자격 및 보안·참여 제한 확인 필요",
+        "예산·수행기간·필수 장비·제출 양식·부수·접수처 미확인"
+      ],
+      "next_action": "ADD 공식 상세 RFP와 첨부를 확보하고 담당자에게 대학 PI 자격·예산·제출 조건을 확인한다.",
+      "topics": [
+        "multi-agent",
+        "robotics",
+        "planning",
+        "reasoning",
+        "reinforcement-learning"
+      ],
+      "translations": {
+        "ko": {
+          "title": "이종 로봇팀 자율 협업을 위한 인지·추론형 임무 관리 에이전트 및 학습 기반 협동 계획 기술 연구",
+          "summary": "이종 로봇팀의 자율 협업을 위한 인지·추론형 임무관리 에이전트와 학습 기반 협동계획 위탁연구. ADD 공식 홈페이지에2026.11.12 게시된 공모이며 성균관대 공식 공지에서12월22일15시 마감을 확인했다. 상세 RFP가 현재 빈 문서로 로딩되어 예산·기간·기관 자격·제출 요건 확인 전까지 검토 대상으로만 보존한다.",
+          "eligibility": "위탁연구기관·PI 자격은 상세 RFP 확인 필요; 대학의 직접 지원 가능 여부 미확인",
+          "amount": "미확인 · 상세 RFP 접근 불가",
+          "duration": "미확인",
+          "requirements": [
+            "공식 상세 RFP 및 첨부파일 확보 필요",
+            "대학·연구책임자 지원자격 및 보안·참여 제한 확인 필요",
+            "예산·수행기간·필수 장비·제출 양식·부수·접수처 미확인"
+          ],
+          "next_action": "ADD 공식 상세 RFP와 첨부를 확보하고 담당자에게 대학 PI 자격·예산·제출 조건을 확인한다.",
+          "deadline_note": "성균관대 공식 재공고 기준2026.12.22 15:00KST; ADD 상세 RFP 교차검증 필요",
+          "government_funding": "미확인",
+          "private_contribution": "미확인",
+          "consortium": "미확인",
+          "pi_restrictions": "공식 상세 RFP 접근 후 확인",
+          "topics": [
+            "multi-agent",
+            "robotics",
+            "planning",
+            "reasoning",
+            "reinforcement-learning"
+          ],
+          "sponsor": "국방과학연구소(ADD)"
+        },
+        "en": {
+          "title": "Cognitive and Reasoning Mission-Management Agents and Learning-Based Cooperative Planning for Heterogeneous Robot Teams",
+          "summary": "A subcontract for cognitive/reasoning mission-management agents and learning-based cooperative planning for heterogeneous robot teams. ADD homepage lists the call as publishedNovember12,2026; officialSKKUboard givesDecember22,15:00KST deadline. Detailed RFP currently loads blank, so funding,duration,institutional eligibility and submission rules remain unverified.",
+          "eligibility": "Detailed RFP required to verify subcontractor and PI eligibility; direct university eligibility unverified",
+          "amount": "Unverified; detailed RFP unavailable",
+          "duration": "Unverified",
+          "requirements": [
+            "Obtain the official detailed RFP and attachments",
+            "Verify university/PI eligibility and security/participation restrictions",
+            "Budget,duration,required equipment,template,copies and submission destination remain unverified"
+          ],
+          "next_action": "Obtain the official detailed RFP/attachments and verify university PI eligibility,budget and submission conditions with ADD.",
+          "deadline_note": "December22,2026 at15:00KST per officialSKKUrepost; cross-check against ADD detailed RFP required",
+          "government_funding": "Unverified",
+          "private_contribution": "Unverified",
+          "consortium": "Unverified",
+          "pi_restrictions": "Confirm from the official detailed RFP",
+          "topics": [
+            "multi-agent",
+            "robotics",
+            "planning",
+            "reasoning",
+            "reinforcement-learning"
+          ],
+          "sponsor": "Agency for Defense Development(ADD)"
+        }
+      },
+      "curation_override": "review",
+      "main_feed_eligible": false,
+      "recommendation": "review",
+      "checked_at": "2026-12-03",
+      "published_at": "2026-11-12",
+      "current_application_verified": false,
+      "application_verification": {
+        "status": "detail_unavailable",
+        "current_application_verified": false,
+        "checked_at": "2026-12-03",
+        "method": "normal_browser_official_homepage_and_detail_attempt;university_official_web_read",
+        "final_url": "https://www.add.re.kr/kps/publicNtis/ntisView?noticeId=260088&titleId=1766&menuId=MENU02201",
+        "limitation": "ADD homepage visibly listed the title/date/canonical link; detail loaded an empty document in normalChrome. Official university repost supplies deadline. No application/eligibility/funding verification."
+      },
+      "evidence": [
+        {
+          "url": "https://www.add.re.kr/kps",
+          "label": "NormalChrome ADD homepage visibly lists exact title,November12publication and canonicalnoticeId/titleId URL",
+          "method": "normal_browser_visible_homepage_read",
+          "checked_at": "2026-12-03"
+        },
+        {
+          "url": "https://swb.skku.edu/rne/sub17.do",
+          "label": "OfficialSKKU R&E repost gives exact title andDecember22,15:00KST deadline",
+          "method": "university_official_web_read",
+          "checked_at": "2026-12-03"
+        },
+        {
+          "url": "https://www.add.re.kr/kps/publicNtis/ntisView?noticeId=260088&titleId=1766&menuId=MENU02201",
+          "label": "Detail opened from official homepage but empty document; no RFP/attachments verified",
+          "method": "normal_browser_detail_empty_document",
+          "checked_at": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "kr-add-2026-260089",
+      "title": "자연어 지시 기반 비정형 환경 임무 수행을 위한 족형 모바일 매니퓰레이터의 이동-조작 전신제어 기술 연구",
+      "sponsor": "국방과학연구소(ADD)",
+      "country": "국내",
+      "category": "국가 R&D",
+      "opportunity_type": "grant",
+      "support_kind": "subcontract_research",
+      "official_url": "https://www.add.re.kr/kps/publicNtis/ntisView?noticeId=260089&titleId=1767&menuId=MENU02201",
+      "official_application_url": "https://www.add.re.kr/kps/publicNtis/ntisView?noticeId=260089&titleId=1767&menuId=MENU02201",
+      "source_id": "uni-2027-skku",
+      "status": "monitoring",
+      "deadline": "2026-12-22T15:00:00+09:00",
+      "deadline_timezone": "Asia/Seoul",
+      "deadline_precision": "time",
+      "deadline_note": "성균관대 공식 재공고 기준2026.12.22 15:00KST; ADD 상세 RFP 교차검증 필요",
+      "summary": "자연어 지시를 받아 비정형 환경 임무를 수행하는 족형 모바일 매니퓰레이터의 이동·조작 전신제어 위탁연구. ADD 공식 홈페이지 게시일은2026.11.12이며 성균관대 공지 마감은12월22일15시다. 상세 RFP를 읽지 못해 지원금·연구기간·필수 로봇 하드웨어·제출 요건은 미확인이다.",
+      "amount": "미확인 · 상세 RFP 접근 불가",
+      "duration": "미확인",
+      "eligibility": "위탁연구기관·PI 자격은 상세 RFP 확인 필요; 대학의 직접 지원 가능 여부 미확인",
+      "eligibility_status": "verify",
+      "requirements": [
+        "공식 상세 RFP 및 첨부파일 확보 필요",
+        "대학·연구책임자 지원자격 및 보안·참여 제한 확인 필요",
+        "예산·수행기간·필수 장비·제출 양식·부수·접수처 미확인"
+      ],
+      "next_action": "ADD 공식 상세 RFP와 첨부를 확보하고 담당자에게 대학 PI 자격·예산·제출 조건을 확인한다.",
+      "topics": [
+        "physical-ai",
+        "robotics",
+        "natural-language",
+        "whole-body-control",
+        "reinforcement-learning"
+      ],
+      "translations": {
+        "ko": {
+          "title": "자연어 지시 기반 비정형 환경 임무 수행을 위한 족형 모바일 매니퓰레이터의 이동-조작 전신제어 기술 연구",
+          "summary": "자연어 지시를 받아 비정형 환경 임무를 수행하는 족형 모바일 매니퓰레이터의 이동·조작 전신제어 위탁연구. ADD 공식 홈페이지 게시일은2026.11.12이며 성균관대 공지 마감은12월22일15시다. 상세 RFP를 읽지 못해 지원금·연구기간·필수 로봇 하드웨어·제출 요건은 미확인이다.",
+          "eligibility": "위탁연구기관·PI 자격은 상세 RFP 확인 필요; 대학의 직접 지원 가능 여부 미확인",
+          "amount": "미확인 · 상세 RFP 접근 불가",
+          "duration": "미확인",
+          "requirements": [
+            "공식 상세 RFP 및 첨부파일 확보 필요",
+            "대학·연구책임자 지원자격 및 보안·참여 제한 확인 필요",
+            "예산·수행기간·필수 장비·제출 양식·부수·접수처 미확인"
+          ],
+          "next_action": "ADD 공식 상세 RFP와 첨부를 확보하고 담당자에게 대학 PI 자격·예산·제출 조건을 확인한다.",
+          "deadline_note": "성균관대 공식 재공고 기준2026.12.22 15:00KST; ADD 상세 RFP 교차검증 필요",
+          "government_funding": "미확인",
+          "private_contribution": "미확인",
+          "consortium": "미확인",
+          "pi_restrictions": "공식 상세 RFP 접근 후 확인",
+          "topics": [
+            "physical-ai",
+            "robotics",
+            "natural-language",
+            "whole-body-control",
+            "reinforcement-learning"
+          ],
+          "sponsor": "국방과학연구소(ADD)"
+        },
+        "en": {
+          "title": "Locomotion-Manipulation Whole-Body Control of Legged Mobile Manipulators for Natural-Language Tasks in Unstructured Environments",
+          "summary": "A subcontract on locomotion-manipulation whole-body control for legged mobile manipulators following natural-language instructions in unstructured environments. ADD homepage publication isNovember12,2026 andSKKUdeadline isDecember22,15:00KST. Funding,duration,required robot hardware and submission conditions could not be verified from the unavailable detailed RFP.",
+          "eligibility": "Detailed RFP required to verify subcontractor and PI eligibility; direct university eligibility unverified",
+          "amount": "Unverified; detailed RFP unavailable",
+          "duration": "Unverified",
+          "requirements": [
+            "Obtain the official detailed RFP and attachments",
+            "Verify university/PI eligibility and security/participation restrictions",
+            "Budget,duration,required equipment,template,copies and submission destination remain unverified"
+          ],
+          "next_action": "Obtain the official detailed RFP/attachments and verify university PI eligibility,budget and submission conditions with ADD.",
+          "deadline_note": "December22,2026 at15:00KST per officialSKKUrepost; cross-check against ADD detailed RFP required",
+          "government_funding": "Unverified",
+          "private_contribution": "Unverified",
+          "consortium": "Unverified",
+          "pi_restrictions": "Confirm from the official detailed RFP",
+          "topics": [
+            "physical-ai",
+            "robotics",
+            "natural-language",
+            "whole-body-control",
+            "reinforcement-learning"
+          ],
+          "sponsor": "Agency for Defense Development(ADD)"
+        }
+      },
+      "curation_override": "review",
+      "main_feed_eligible": false,
+      "recommendation": "review",
+      "checked_at": "2026-12-03",
+      "published_at": "2026-11-12",
+      "current_application_verified": false,
+      "application_verification": {
+        "status": "detail_unavailable",
+        "current_application_verified": false,
+        "checked_at": "2026-12-03",
+        "method": "normal_browser_official_homepage_and_detail_attempt;university_official_web_read",
+        "final_url": "https://www.add.re.kr/kps/publicNtis/ntisView?noticeId=260089&titleId=1767&menuId=MENU02201",
+        "limitation": "ADD homepage visibly listed the title/date/canonical link; detail loaded an empty document in normalChrome. Official university repost supplies deadline. No application/eligibility/funding verification."
+      },
+      "evidence": [
+        {
+          "url": "https://www.add.re.kr/kps",
+          "label": "NormalChrome ADD homepage visibly lists exact title,November12publication and canonicalnoticeId/titleId URL",
+          "method": "normal_browser_visible_homepage_read",
+          "checked_at": "2026-12-03"
+        },
+        {
+          "url": "https://swb.skku.edu/rne/sub17.do",
+          "label": "OfficialSKKU R&E repost gives exact title andDecember22,15:00KST deadline",
+          "method": "university_official_web_read",
+          "checked_at": "2026-12-03"
+        },
+        {
+          "url": "https://www.add.re.kr/kps/publicNtis/ntisView?noticeId=260089&titleId=1767&menuId=MENU02201",
+          "label": "Detail opened from official homepage but empty document; no RFP/attachments verified",
+          "method": "normal_browser_detail_empty_document",
+          "checked_at": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "siemens-energy-agentic-student-challenge-2027",
+      "sponsor": "Siemens Energy",
+      "country": "해외",
+      "category": "학생 기회",
+      "opportunity_type": "student_program",
+      "support_kind": "competition_prizes_and_mentoring",
+      "official_url": "https://www.siemens-energy.com/global/en/home/events/innovation-student-challenge.html",
+      "official_application_url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=PqlLJW8f80iQ5uJ2ZmS0d2hOIh-sbuVAg57PyxqmEXRUQ0k0MUFVNVpFMDFIQjZNWkhJUlQyS1BaQi4u&route=shorturl",
+      "source_id": "siemens-energy-agentic-student-challenge",
+      "status": "open",
+      "deadline": "2026-12-31",
+      "deadline_precision": "date",
+      "deadline_timezone": null,
+      "eligibility_status": "verify",
+      "main_feed_eligible": false,
+      "curation_override": "review",
+      "display_policy": "review",
+      "recommendation_status": "review",
+      "automatic_assignment_allowed": false,
+      "checked_at": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "translations": {
+        "ko": {
+          "title": "Siemens Energy 산업 Agentic AI 학생 챌린지 2027 · 소액·검토",
+          "summary": "산업 로봇 군집의 에이전트 관리와 원격 산업 자산 모니터링·운영자 의사결정을 다루는 학생 팀 프로젝트다. 2026년 12월 31일까지 실제 신청 양식이 활성 상태이며 2027년 1–6월 온라인 중심으로 진행한다. 후속 연구비·인턴은 보장되지 않아 소액 학생 기회로 검토한다.",
+          "eligibility": "시작 시 공인 대학 재학생이며 만 18세 또는 거주국 법적 성년, 영어 협업·발표 가능. 개인 또는 3–5인 다학제·타대학 팀. 한국 참여 확정·기관 승인·규정 적합성은 별도 확인한다.",
+          "amount": "우승 팀 대학에 EUR 5,000 기부, 최종 순위별 학생 EUR 50–200 바우처. 우승팀 베를린 방문 교통·1박 지원. 후속 연구비·인턴 계약은 별도 협의이며 보장되지 않음.",
+          "duration": "2027-01-18 킥오프–2027-06-03 최종 발표; 2026-12-09 15:00–16:00 CET 설명회",
+          "requirements": [
+            "영문 비공개 정보 없는 신청서: 소속·학위·연락처·개인/팀·희망 Track",
+            "관련 기술·도구·동기·초기 관심분야·1–6월 참여 가능기간",
+            "추가 팀 구성 설문; 완성된 제안 아이디어는 초기 신청 시 필수 아님",
+            "대학 자원·IP 이용 승인과 평가 라이선스·우선 협상권 약관 검토",
+            "중간 마일스톤·시뮬레이션/프로토타입 검증·최종 피치"
+          ],
+          "next_action": "학기 중 6개월 팀 프로젝트 부담과 보상 규모를 먼저 검토한다. 참여 의사가 있는 학생에 한해 국가·기관 조건과 기술·IP 약관을 확인하고 팀을 정한다. 연구비 수주나 인턴 채용으로 표시하지 않는다.",
+          "deadline_note": "공식 접수 종료일 2026-12-31. 마감 시각·시간대는 미공개이며 조직 사정으로 일정 변경 가능.",
+          "topics": [
+            "Agentic AI",
+            "로봇 군집",
+            "산업 자산 모니터링",
+            "신뢰성·안전",
+            "사람의 감독"
+          ]
+        },
+        "en": {
+          "title": "Siemens Energy Industrial Agentic AI Student Challenge 2027 · Small-Prize Review",
+          "summary": "Student teams develop agentic robot-fleet management or industrial-asset monitoring/operator-support concepts. The dedicated form is live through December 31, 2026; the primarily online project runs January–June 2027. Follow-on funding or internships are not guaranteed, so retain as a small-prize student review item.",
+          "eligibility": "Age 18/legal majority and accredited-university enrollment at kickoff; English collaboration/presentation. Apply individually or in multidisciplinary/cross-university teams of 3–5. Confirm Korean participation, institutional approval and compliance.",
+          "amount": "EUR 5,000 donation to the winning university; EUR 50–200 vouchers per student by final ranking. Winning-team Berlin travel and one night covered. Follow-on research/internship agreements require separate negotiation and are not guaranteed.",
+          "duration": "January 18–June 3, 2027; information webinar December 9, 2026 15:00–16:00 CET.",
+          "requirements": [
+            "English non-confidential application: affiliation, degree, contact, individual/team and track.",
+            "Skills, tools, motivation, initial interests and January–June availability.",
+            "Additional team-matching questionnaire; no fully developed idea required initially.",
+            "Review university resource/IP permissions and evaluation licence/first-negotiation terms.",
+            "Interim milestones, simulation/prototype validation and final pitch."
+          ],
+          "next_action": "Review the six-month workload against the small award. For interested students, confirm country/institutional eligibility, terms and team composition; do not label as funded research or a hired internship.",
+          "deadline_note": "Published application end date is December 31, 2026. Closing time/time zone are not published; schedule may change.",
+          "topics": [
+            "Agentic AI",
+            "Robot Fleets",
+            "Industrial Asset Monitoring",
+            "Reliability and Safety",
+            "Human Oversight"
+          ]
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.siemens-energy.com/global/en/home/events/innovation-student-challenge.html",
+          "label": "현재 접수·학생 자격·소액 보상·상세 일정",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        },
+        {
+          "url": "https://assets.siemens-energy.com/dam/4b6d98be-05a0-4697-939f-b5000006b71d/TC_Agentic_Autonomous_Systems_Student_Challenge_final-pdf_Original%20file.pdf",
+          "label": "공식 약관·마일스톤·후속 계약 비보장",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        },
+        {
+          "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=PqlLJW8f80iQ5uJ2ZmS0d2hOIh-sbuVAg57PyxqmEXRUQ0k0MUFVNVpFMDFIQjZNWkhJUlQyS1BaQi4u&route=shorturl",
+          "label": "일반 Chrome에서 실제 현재 활성 입력·제출 경로 확인; 입력·제출 없음",
+          "checked_at": "2026-12-03",
+          "method": "normal_chrome_navigation"
+        }
+      ],
+      "application_verification": {
+        "normal_browser_verified": true,
+        "current_application_verified": true,
+        "form_inputs_enabled": true,
+        "final_url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=PqlLJW8f80iQ5uJ2ZmS0d2hOIh-sbuVAg57PyxqmEXRUQ0k0MUFVNVpFMDFIQjZNWkhJUlQyS1BaQi4u&route=shorturl",
+        "page_title": "Omterra Innovation Student Challenge 2027 – Application",
+        "official_link_and_content_match_verified": true,
+        "submitted": false,
+        "checked_at": "2026-12-03",
+        "limitation": "Blank-form inspection only. Initial form allows Other country; final Korean acceptance was not tested."
+      },
+      "title": "Siemens Energy 산업 Agentic AI 학생 챌린지 2027 · 소액·검토",
+      "summary": "산업 로봇 군집의 에이전트 관리와 원격 산업 자산 모니터링·운영자 의사결정을 다루는 학생 팀 프로젝트다. 2026년 12월 31일까지 실제 신청 양식이 활성 상태이며 2027년 1–6월 온라인 중심으로 진행한다. 후속 연구비·인턴은 보장되지 않아 소액 학생 기회로 검토한다.",
+      "eligibility": "시작 시 공인 대학 재학생이며 만 18세 또는 거주국 법적 성년, 영어 협업·발표 가능. 개인 또는 3–5인 다학제·타대학 팀. 한국 참여 확정·기관 승인·규정 적합성은 별도 확인한다.",
+      "amount": "우승 팀 대학에 EUR 5,000 기부, 최종 순위별 학생 EUR 50–200 바우처. 우승팀 베를린 방문 교통·1박 지원. 후속 연구비·인턴 계약은 별도 협의이며 보장되지 않음.",
+      "duration": "2027-01-18 킥오프–2027-06-03 최종 발표; 2026-12-09 15:00–16:00 CET 설명회",
+      "requirements": [
+        "영문 비공개 정보 없는 신청서: 소속·학위·연락처·개인/팀·희망 Track",
+        "관련 기술·도구·동기·초기 관심분야·1–6월 참여 가능기간",
+        "추가 팀 구성 설문; 완성된 제안 아이디어는 초기 신청 시 필수 아님",
+        "대학 자원·IP 이용 승인과 평가 라이선스·우선 협상권 약관 검토",
+        "중간 마일스톤·시뮬레이션/프로토타입 검증·최종 피치"
+      ],
+      "next_action": "학기 중 6개월 팀 프로젝트 부담과 보상 규모를 먼저 검토한다. 참여 의사가 있는 학생에 한해 국가·기관 조건과 기술·IP 약관을 확인하고 팀을 정한다. 연구비 수주나 인턴 채용으로 표시하지 않는다.",
+      "deadline_note": "공식 접수 종료일 2026-12-31. 마감 시각·시간대는 미공개이며 조직 사정으로 일정 변경 가능.",
+      "topics": [
+        "Agentic AI",
+        "로봇 군집",
+        "산업 자산 모니터링",
+        "신뢰성·안전",
+        "사람의 감독"
+      ]
     }
   ],
   "sources": [
@@ -6980,7 +8821,7 @@
       "name": "Amazon Research Awards",
       "url": "https://www.amazon.science/research-awards/call-for-proposals",
       "country": "해외",
-      "category": "기업 연구지원",
+      "category": "기업 산학",
       "topics": [
         "agents",
         "ML",
@@ -6990,20 +8831,21 @@
       "access_status": "verified",
       "checked_at": "2026-12-02",
       "check_frequency": "daily",
-      "notes": "공식 페이지를 매일 재확인; 공고별 자격·날짜를 원문에서 검증.",
+      "notes": "Fall 2026 11월 11일 마감. 현행 Closed를 우선, 새 회차 감시.",
       "collection_method": "official_web_search_and_fetch",
       "enabled": true,
-      "method": "official_web_search_and_fetch",
-      "last_checked": "2026-12-02",
-      "status": "verified",
-      "last_attempt": "2026-12-02"
+      "method": "official_terminal_call_page_read",
+      "last_checked": "2026-12-03",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:46:08+09:00"
     },
     {
       "id": "aws-research-credit",
       "name": "AWS Cloud Credit for Research",
       "url": "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/",
       "country": "해외",
-      "category": "연산자원 지원",
+      "category": "기업 산학",
       "topics": [
         "cloud",
         "ML",
@@ -7012,20 +8854,23 @@
       "access_status": "verified",
       "checked_at": "2026-12-02",
       "check_frequency": "daily",
-      "notes": "수시접수. 현금 연구비가 아닌 크레딧. 공식 페이지 간 심사기간 불일치 재확인.",
+      "notes": "실제 신청폼 활성·한국 선택 확인. Free Tier 계정 제외와 크레딧 만료 후 과금 조건.",
       "collection_method": "official_web_search_and_fetch",
       "enabled": true,
-      "method": "official_web_search_and_fetch",
-      "last_checked": "2026-12-02",
-      "status": "verified",
-      "last_attempt": "2026-12-02"
+      "method": "official_terminal_call_page_read",
+      "last_checked": "2026-12-03",
+      "status": "active",
+      "last_attempt": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:46:08+09:00",
+      "normal_browser_checked": true,
+      "application_url": "https://pages.awscloud.com/aws-cloud-credit-for-research.html"
     },
     {
       "id": "google-gara",
       "name": "Google Academic Research Awards",
       "url": "https://research.google/programs-and-events/google-academic-research-awards/",
       "country": "해외",
-      "category": "기업 연구지원",
+      "category": "기업 산학",
       "topics": [
         "ML",
         "AI",
@@ -7034,13 +8879,14 @@
       "access_status": "verified",
       "checked_at": "2026-12-02",
       "check_frequency": "daily",
-      "notes": "현재 페이지는 양자 분야의 종료된 2026 회차. 신규 AI CFP를 추정하지 않음.",
+      "notes": "2026 양자 주제 회차 8월 7일 종료. 실제 새 회차를 확인해야 open 생성.",
       "collection_method": "official_web_search_and_fetch",
       "enabled": true,
-      "method": "official_web_search_and_fetch",
-      "last_checked": "2026-12-02",
-      "status": "verified",
-      "last_attempt": "2026-12-02"
+      "method": "official_terminal_call_page_read",
+      "last_checked": "2026-12-03",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:46:08+09:00"
     },
     {
       "id": "google-faculty",
@@ -7069,7 +8915,7 @@
       "name": "Microsoft Research Academic Programs",
       "url": "https://www.microsoft.com/en-us/research/academic-programs/",
       "country": "해외",
-      "category": "기업 연구지원",
+      "category": "기업 산학",
       "topics": [
         "agents",
         "multimodal",
@@ -7079,20 +8925,21 @@
       "access_status": "verified",
       "checked_at": "2026-12-02",
       "check_frequency": "daily",
-      "notes": "공식 페이지를 매일 재확인; 공고별 자격·날짜를 원문에서 검증.",
+      "notes": "각 실제 RFP의 날짜로 판정. 허브에 남은 AFMR은 종료 상태.",
       "collection_method": "official_web_search_and_fetch",
       "enabled": true,
-      "method": "official_web_search_and_fetch",
-      "last_checked": "2026-12-02",
-      "status": "verified",
-      "last_attempt": "2026-12-02"
+      "method": "official_terminal_call_page_read",
+      "last_checked": "2026-12-03",
+      "status": "active",
+      "last_attempt": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:46:08+09:00"
     },
     {
       "id": "nvidia-academic",
       "name": "NVIDIA Academic Grant Program",
       "url": "https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/",
       "country": "해외",
-      "category": "연산자원 지원",
+      "category": "기업 산학",
       "topics": [
         "AI training",
         "inference",
@@ -7102,13 +8949,14 @@
       "access_status": "verified",
       "checked_at": "2026-12-02",
       "check_frequency": "daily",
-      "notes": "현재 신청중단. 기존 CFP 링크가 남아 있어도 open으로 판단하지 않음.",
+      "notes": "현행 신규 접수중단 명시. 포털 이번 CSS 오류는 재개 근거 아님.",
       "collection_method": "official_web_search_and_fetch",
       "enabled": true,
-      "method": "official_web_search_and_fetch",
-      "last_checked": "2026-12-02",
-      "status": "verified",
-      "last_attempt": "2026-12-02"
+      "method": "official_terminal_call_page_read",
+      "last_checked": "2026-12-03",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:46:08+09:00"
     },
     {
       "id": "sony-research",
@@ -8032,19 +9880,21 @@
     },
     {
       "id": "microsoft-aiei",
-      "name": "Microsoft AI Economy Institute · Microsoft AI Economy Institute 4기 · AI와 일의 재설계 연구공모",
+      "name": "Microsoft AIEI Cohort 4",
       "url": "https://www.microsoft.com/en-us/research/group/aiei/aiei-open-call-4/",
       "country": "해외",
       "category": "기업 산학",
-      "status": "monitoring",
+      "status": "active",
       "source_kind": "official_notice",
-      "method": "official_listing_then_dedicated_call_and_portal",
-      "last_checked": "2026-12-02T14:53:40.314Z",
-      "last_attempt": "2026-12-02",
+      "method": "official_terminal_call_page_read",
+      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-03",
       "check_frequency": "daily",
       "latest_verified_call_url": "https://www.microsoft.com/en-us/research/group/aiei/aiei-open-call-4/",
       "normal_browser_checked": false,
-      "enabled": true
+      "enabled": true,
+      "last_verified_at": "2026-12-03T00:46:08+09:00",
+      "notes": "기존 지원 우선 공고. PST 12월 31일 18시·KST 1월 1일 11시."
     },
     {
       "id": "kr-mfds-2027-meat-inspection-ai-source",
@@ -8126,13 +9976,16 @@
       "url": "https://aistudio.google.com/docs/gemini-for-research",
       "check_frequency": "daily",
       "category": "기업 산학",
-      "method": "official_document_and_application_availability",
-      "notes": "API크레딧이며금액비공개. 현재폼활성검증전review.",
+      "method": "official_terminal_call_page_read",
+      "notes": "실제 신청서 13개 텍스트 입력란 활성. 이전 IAB disabled 보류를 해소했으나 금액은 미공개.",
       "country": "해외",
-      "status": "monitoring",
-      "normal_browser_checked": false,
+      "status": "active",
+      "normal_browser_checked": true,
       "enabled": true,
-      "last_attempt": "2026-12-02"
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:46:08+09:00",
+      "application_url": "https://docs.google.com/forms/d/e/1FAIpQLSd5QWrIjXf5Pupmsl_zzWZeGvHtXSpVbcvOlxdkbUIuj6AWEA/viewform?usp=send_form"
     },
     {
       "id": "mobis-robotics-challenge",
@@ -8413,16 +10266,24 @@
       "name": "Anthropic AI for Science · 상시 API 크레딧 지원",
       "url": "https://support.claude.com/en/articles/11199177-anthropic-s-ai-for-science-program",
       "status": "verified",
-      "method": "normal_browser_application_and_official_web_fetch",
-      "last_checked": "2026-12-03"
+      "method": "official_program_page_reverified_application_from_same_day_audit",
+      "last_checked": "2026-12-03",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:46:08+09:00"
     },
     {
       "id": "anthropic-economic-futures-research-fund-2026-official",
       "name": "Anthropic Economic Futures Research Fund · 대규모 경제·노동 실증 연구",
       "url": "https://www.anthropic.com/news/economic-futures-research-fund-agenda",
       "status": "verified",
-      "method": "normal_browser_application_and_official_web_fetch",
-      "last_checked": "2026-12-03"
+      "method": "official_program_page_reverified_application_from_same_day_audit",
+      "last_checked": "2026-12-03",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:46:08+09:00"
     },
     {
       "id": "anthropic-claude-team-scientists-2026-official",
@@ -8455,6 +10316,947 @@
       "status": "verified",
       "method": "official_web_fetch",
       "last_checked": "2026-12-03"
+    },
+    {
+      "id": "alibaba-air-ai-current",
+      "name": "Alibaba AIR-AI Research · 현재 공모",
+      "name_en": "Alibaba AIR-AI Research current calls",
+      "url": "https://tech.alibabagroup.com/",
+      "country": "해외",
+      "category": "산학 연구비",
+      "method": "official_web_search_and_fetch",
+      "status": "verified",
+      "last_checked": "2026-12-03",
+      "notes": "2026 2차 현재 모집·글로벌 자격·9개 RFP. 공식 PDF에서 개별 60만 위안/1년·12/10 24:00 Beijing 확인.",
+      "notes_en": "Current second round, worldwide eligibility and nine RFPs. Official PDF confirms CNY600,000 per project, one year and 10 December 24:00 Beijing."
+    },
+    {
+      "id": "tencent-roboticsx-cie",
+      "name": "Tencent Robotics X–CIE 연구 공모",
+      "name_en": "Tencent Robotics X–CIE calls",
+      "url": "https://www.cie.org.cn/list_43/17057.html",
+      "country": "해외",
+      "category": "산학 연구비",
+      "method": "official_web_search_and_fetch",
+      "status": "verified",
+      "last_checked": "2026-12-03",
+      "notes": "현재 공식 공고 확인. 전용 접수 사이트는 CAPTCHA 제한; 한국 기관 자격·CIE 회원 필요 확인.",
+      "notes_en": "Current official call read; live form CAPTCHA-blocked. Korean eligibility and CIE membership require confirmation."
+    },
+    {
+      "id": "tencent-academic-calls",
+      "name": "Tencent 대학협력 연구공모",
+      "name_en": "Tencent University Relations calls",
+      "url": "https://ur.tencent.com/article/1523",
+      "country": "해외",
+      "category": "산학 연구비",
+      "method": "official_web_search_and_fetch",
+      "status": "verified",
+      "last_checked": "2026-12-03",
+      "notes": "2026 WeChat 연구 27주제는 3/2 종료. Robotics X 현재 공모와 차기 회차를 구분.",
+      "notes_en": "The 27-theme WeChat 2026 round closed on 2 March; distinguish it from the current Robotics X call."
+    },
+    {
+      "id": "bytedance-seed-stem",
+      "name": "ByteDance Seed STEM Fellows",
+      "name_en": "ByteDance Seed STEM Fellows",
+      "url": "https://seed.bytedance.com/en/seedstem",
+      "country": "해외",
+      "category": "산학·인턴",
+      "method": "official_web_search_and_fetch",
+      "status": "verified",
+      "last_checked": "2026-12-03",
+      "notes": "실제 공식 페이지 2026-09-30 마감. PI자문/PhD 인턴 6개월·베이징 현장. 신규 접수로 노출하지 않음.",
+      "notes_en": "Official 30 September 2026 deadline has passed. Six-month advisor/PhD-intern cohort in Beijing; monitor the next intake."
+    },
+    {
+      "id": "cisco-open-rfps",
+      "name": "Cisco Research 현재 RFP",
+      "name_en": "Cisco Research open RFPs",
+      "url": "https://research.cisco.com/open-rfps",
+      "country": "해외",
+      "category": "산학 연구비",
+      "method": "official_web_search_and_fetch",
+      "status": "verified",
+      "last_checked": "2026-12-03",
+      "notes": "현재 목록은 양자네트워크 2건·반도체 신뢰성·학회지원. 일반 AI 연구 페이지를 활성 AI RFP로 간주하지 않음.",
+      "notes_en": "Current list: two quantum-network calls, semiconductor reliability and conference sponsorship. Generic AI research pages are not active AI RFPs."
+    },
+    {
+      "id": "cisco-research-gifts",
+      "name": "Cisco Research Gifts 신청 요건",
+      "name_en": "Cisco Research Gifts requirements",
+      "url": "https://research.cisco.com/research-funding",
+      "country": "해외",
+      "category": "산학 연구비",
+      "method": "official_web_search_and_fetch",
+      "status": "verified",
+      "last_checked": "2026-12-03",
+      "notes": "해외 비영리 기관 동등성 증빙·전임 PI·1년·PI동시1건. 금액 미공개.",
+      "notes_en": "Non-US nonprofit-equivalence evidence, full-time PI, standard one-year term and one funded proposal per PI; award amount not published."
+    },
+    {
+      "id": "nokia-bell-labs-collaboration",
+      "name": "Nokia Bell Labs 대학협력·Prize",
+      "name_en": "Nokia Bell Labs academic collaboration",
+      "url": "https://www.nokia.com/bell-labs/collaboration-opportunities/prize/",
+      "country": "해외",
+      "category": "산학 연구지원",
+      "method": "official_web_search_and_fetch",
+      "status": "verified",
+      "last_checked": "2026-12-03",
+      "notes": "Prize 페이지는 2023 수상·과거 기록만 제시. 현재 RFP·신청기간 확인 안 됨.",
+      "notes_en": "Prize page lists 2023 and historic recipients; no current RFP or application window verified."
+    },
+    {
+      "id": "ant-ccf-token-efficiency",
+      "name": "Ant Group–CCF Token Efficiency 연구기금",
+      "name_en": "Ant Group–CCF Token Efficiency research grants",
+      "url": "https://www.antresearch.com/cooperation/Funds/FundsDetails/20261123001",
+      "country": "해외",
+      "category": "산학 연구비",
+      "method": "official_web_search_and_fetch",
+      "status": "verified",
+      "last_checked": "2026-12-03",
+      "notes": "2026 3차 현재 모집 8RFP, 개별≤CNY30만/1년, 12/23 24:00 Beijing 마감. 글로벌 전임 연구자·박사후 제외.",
+      "notes_en": "Current2026thirdround: eight RFPs, ≤CNY300,000/project, one year;23December24:00Beijing. Worldwide full-time faculty/researchers; postdocs excluded."
+    },
+    {
+      "id": "openai-cybersecurity-grants",
+      "name": "OpenAI Cybersecurity Grant Program",
+      "url": "https://openai.com/index/openai-cybersecurity-grant-program/",
+      "check_frequency": "daily",
+      "category": "기업 산학",
+      "country": "해외",
+      "enabled": true,
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:46:08+09:00",
+      "method": "official_terminal_call_page_read",
+      "notes": "전용 신청 폼까지 검증. 롤링·현금/API 구분·개별 현행 지원액 확인 필요.",
+      "normal_browser_checked": true,
+      "status": "active",
+      "application_url": "https://openai.com/form/cybersecurity-grant-program/"
+    },
+    {
+      "id": "google-tpu-builders",
+      "name": "Google TPU Builders Program 2026",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScll-hW9u_cjnmNu02Bk_Ja2sQGOMuTijNrN3TMZgH5iVSJAA/viewform",
+      "check_frequency": "daily",
+      "category": "기업 산학",
+      "country": "해외",
+      "enabled": true,
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:46:08+09:00",
+      "method": "official_terminal_call_page_read",
+      "notes": "Google.com 소유 실제 활성 폼. 분기별 공개 기술 콘텐츠 1개. 자원 규모·기간 미공개로 검토.",
+      "normal_browser_checked": true,
+      "status": "active"
+    },
+    {
+      "id": "amd-faculty-grants",
+      "name": "AMD Faculty Grants for AI",
+      "url": "https://www.amd.com/en/corporate/university-program.html",
+      "check_frequency": "daily",
+      "category": "기업 산학",
+      "country": "해외",
+      "enabled": true,
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:46:08+09:00",
+      "method": "official_terminal_call_page_read",
+      "notes": "분기별 제안 검토 공식 경로. 개별 RFP·예산·형식 미공개, 외부 문의 미실행.",
+      "status": "monitoring"
+    },
+    {
+      "id": "google-research-past-programs",
+      "name": "Google Past Programs",
+      "url": "https://research.google/programs-and-events/past-programs/",
+      "check_frequency": "daily",
+      "category": "기업 산학",
+      "country": "해외",
+      "enabled": true,
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:46:08+09:00",
+      "method": "official_terminal_call_page_read",
+      "notes": "exploreCSR 과거 프로그램 분류 확인. 과거 제도 재활성화 여부만 감시.",
+      "status": "monitoring"
+    },
+    {
+      "id": "google-cloud-research-credits",
+      "name": "Google Cloud for Research",
+      "url": "https://cloud.google.com/edu/researchers",
+      "check_frequency": "daily",
+      "category": "기업 산학",
+      "country": "해외",
+      "enabled": true,
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:46:08+09:00",
+      "method": "official_terminal_call_page_read",
+      "notes": "연구 크레딧 5천달러는 소액 검토. GPAR 미국 한정 조건 유지.",
+      "status": "monitoring"
+    },
+    {
+      "id": "deepmind-multiagent-safety",
+      "name": "DeepMind / Schmidt Multi-Agent Safety Calls",
+      "url": "https://schmidtsciences.smapply.io/prog/scaling_ai_safety_for_a_multi_agent_world/",
+      "check_frequency": "daily",
+      "category": "기업 산학",
+      "country": "해외",
+      "enabled": true,
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:46:08+09:00",
+      "method": "official_terminal_call_page_read",
+      "notes": "2026-08-09 23:59 AoE 종료. 신규 회차 발견 전 현재 공모 아님.",
+      "status": "monitoring"
+    },
+    {
+      "id": "microsoft-aari",
+      "name": "Microsoft Agentic AI Research and Innovation",
+      "url": "https://www.microsoft.com/en-us/research/academic-program/agentic-ai-research-and-innovation/",
+      "check_frequency": "daily",
+      "category": "기업 산학",
+      "country": "해외",
+      "enabled": true,
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:46:08+09:00",
+      "method": "official_terminal_call_page_read",
+      "notes": "현재 프로젝트·협력 허브. 새 공개 RFP는 미확인.",
+      "status": "monitoring"
+    },
+    {
+      "id": "meta-ai-rfp",
+      "name": "Meta AI RFP Detailed Calls",
+      "url": "https://ai.meta.com/research/request-for-proposals/",
+      "check_frequency": "daily",
+      "category": "기업 산학",
+      "country": "해외",
+      "enabled": true,
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:46:08+09:00",
+      "method": "official_terminal_call_page_read",
+      "notes": "허브 Open 표시보다 실제 상세 마감 우선. Diplomacy 2023-02-24 종료.",
+      "status": "monitoring"
+    },
+    {
+      "id": "apple-scholars-ai-ml",
+      "name": "Apple Scholars in AIML",
+      "url": "https://machinelearning.apple.com/work-with-us",
+      "check_frequency": "daily",
+      "category": "기업 산학",
+      "country": "해외",
+      "enabled": true,
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:46:08+09:00",
+      "method": "official_terminal_call_page_read",
+      "notes": "2026 수혜자 발표 확인. 2027 현행 공개 지원·기관추천 경로 미확인.",
+      "status": "monitoring"
+    },
+    {
+      "id": "ibm-academic-awards",
+      "name": "IBM Academic Awards Program",
+      "url": "https://research.ibm.com/labs/yorktown-heights/ibm-academic-awards-program",
+      "check_frequency": "daily",
+      "category": "기업 산학",
+      "country": "해외",
+      "enabled": true,
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:46:08+09:00",
+      "method": "official_terminal_call_page_read",
+      "notes": "2026–27 paused; 새 프로그램 2027 Q1 예상은 발표창이며 접수일·마감 아님.",
+      "status": "monitoring"
+    },
+    {
+      "id": "intel-academic-collaborations",
+      "name": "Intel Academic Collaborations",
+      "url": "https://www.intel.com/content/www/us/en/research/academic-collaborations.html",
+      "check_frequency": "daily",
+      "category": "기업 산학",
+      "country": "해외",
+      "enabled": true,
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:46:08+09:00",
+      "method": "official_terminal_call_page_read",
+      "notes": "공식 대학협력 프로그램 확인. 현재 한국 PI 공개 AI RFP 미확인.",
+      "status": "monitoring"
+    },
+    {
+      "id": "salesforce-ai-academic-grants",
+      "name": "Salesforce AI Research Academic Grants",
+      "url": "https://www.salesforce.com/blog/ai-research-academic-grants/?bc=OTH",
+      "check_frequency": "daily",
+      "category": "기업 산학",
+      "country": "해외",
+      "enabled": true,
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:46:08+09:00",
+      "method": "official_terminal_call_page_read",
+      "notes": "2026-01-29 글은 2025 수혜자 발표. 제품 판매 링크를 신청 폼으로 사용 금지.",
+      "status": "monitoring"
+    },
+    {
+      "id": "domestic-20261203-gro",
+      "name": "Samsung GRO current official program",
+      "url": "https://semiconductor.samsung.com/sait/event/global-research-outreach/",
+      "status": "verified",
+      "method": "official_web_read; normal_browser_overview_read_apply_tab_unresponsive",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "domestic-20261203-agi",
+      "name": "Samsung AGI university collaboration",
+      "url": "https://semiconductor.samsung.com/about-us/global-network/us-rnd-labs/memory-labs/university-collaboration/",
+      "status": "verified",
+      "method": "official_web_read",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "domestic-20261203-lgchem",
+      "name": "LG Chem open innovation",
+      "url": "https://www.lgchem.com/company/research-and-development/open-innovation?lang=ko_KR",
+      "status": "verified",
+      "method": "official_web_read; normal_browser_read",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "domestic-20261203-lgchemform",
+      "name": "LG Chem actual collaboration proposal form",
+      "url": "https://www.lgchem.com/company/research-and-development/open-innovation/application-form",
+      "status": "verified",
+      "method": "normal_browser_live_form_read_no_input_no_submission",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "domestic-20261203-leapu",
+      "name": "Samsung Research America LEAP-U",
+      "url": "https://sra.samsung.com/collaboration/leapu/",
+      "status": "verified",
+      "method": "official_web_read",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "domestic-20261203-leapuapply",
+      "name": "Samsung LEAP-U application criteria",
+      "url": "https://sra.samsung.com/collaboration/leapu/leapu-apply/",
+      "status": "verified",
+      "method": "official_web_read",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "domestic-20261203-display",
+      "name": "Samsung Display first academic RFP archive",
+      "url": "https://news.samsungdisplay.com/34396",
+      "status": "verified",
+      "method": "official_web_read",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "domestic-20261203-posco",
+      "name": "SNU official repost: POSCO 2027 Energy TD",
+      "url": "https://snurnd.snu.ac.kr/?q=board/bd003/view/13521",
+      "status": "verified",
+      "method": "university_official_web_read",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "domestic-20261203-snu",
+      "name": "SNU private-sponsored RFP board",
+      "url": "https://snurnd.snu.ac.kr/?q=board/bd003&search_category=7",
+      "status": "verified",
+      "method": "university_official_web_read",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "domestic-20261203-kt",
+      "name": "KT K-PATH official program",
+      "url": "https://www.kpath.ai.kr/",
+      "status": "verified",
+      "method": "official_web_read",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "domestic-20261203-sdi",
+      "name": "Samsung SDI university research overview",
+      "url": "https://www.samsungsdi.co.kr/about-sdi/research-development.html",
+      "status": "verified",
+      "method": "official_web_read",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "domestic-20261203-kakao",
+      "name": "Kakao Kanana Scholar official launch",
+      "url": "https://www.kakaocorp.com/page/detail/11961",
+      "status": "verified",
+      "method": "official_web_read",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "domestic-20261203-naver",
+      "name": "NAVER LABS Europe academic collaboration overview",
+      "url": "https://europe.naverlabs.com/about/collaboration/",
+      "status": "verified",
+      "method": "official_web_read",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "domestic-20261203-doosan",
+      "name": "Doosan current press release registry",
+      "url": "https://www.doosan.com/kr/media-center/press-release/",
+      "status": "verified",
+      "method": "official_web_read_redirect_registry",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "domestic-20261203-poscoreg",
+      "name": "POSCO current official announcement registry",
+      "url": "https://www.posco.com/homepage/docs/kor7/jsp/support/s91n0000010l.jsp",
+      "status": "verified",
+      "method": "official_web_read",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "uni-2027-snu",
+      "name": "서울대학교 공개 연구공고 채널",
+      "url": "https://snurnd.snu.ac.kr/?q=board/bd003&search_category=7",
+      "status": "verified",
+      "method": "official_board_read",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "uni-2027-postech",
+      "name": "POSTECH 공개 연구공고 채널",
+      "url": "https://aif.postech.ac.kr/kor/program/announcements-for-research-projects.do",
+      "status": "verified",
+      "method": "official_board_read_limited",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "uni-2027-unist",
+      "name": "UNIST 공개 연구공고 채널",
+      "url": "https://research.unist.ac.kr/research/research-project/project-announcements.do",
+      "status": "verified",
+      "method": "official_board_read",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "uni-2027-gist",
+      "name": "GIST 공개 연구공고 채널",
+      "url": "https://www.gist.ac.kr/kr/html/sub06/060101.html",
+      "status": "verified",
+      "method": "official_board_read",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "uni-2027-skku",
+      "name": "성균관대학교 공개 연구공고 채널",
+      "url": "https://swb.skku.edu/rne/sub17.do",
+      "status": "verified",
+      "method": "official_board_read",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "uni-2027-yonsei",
+      "name": "연세대학교 공개 연구공고 채널",
+      "url": "https://research.yonsei.ac.kr/research/foundation/project_external_notice.do",
+      "status": "verified",
+      "method": "login_required",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "uni-2027-korea",
+      "name": "고려대학교 공개 연구공고 채널",
+      "url": "https://rms.korea.ac.kr/nsys/nrpt/content.do?menu_pgm_id=OINF65.NARS2101Q.00",
+      "status": "verified",
+      "method": "official_page_read_dynamic_rows_unavailable",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "uni-2027-pusan",
+      "name": "부산대학교 공개 연구공고 채널",
+      "url": "https://sanhak.pusan.ac.kr/site/sanhak/project_call_list.aspx",
+      "status": "verified",
+      "method": "official_board_read",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "uni-2027-knu",
+      "name": "경북대학교 공개 연구공고 채널",
+      "url": "https://iac.knu.ac.kr/Assignment-Contest?menuId=MENU_0000000287",
+      "status": "verified",
+      "method": "official_board_read_partial",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "add-official-home-current",
+      "name": "ADD 공식 홈페이지 현재 제안서 공모 목록",
+      "url": "https://www.add.re.kr/kps",
+      "status": "verified",
+      "method": "normal_browser_visible_homepage_read",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "global-additional-dell",
+      "name": "Dell Research · Grants Support Audit",
+      "url": "https://www.dell.com/en-us/learn/it-infrastructure/lp/industry-solutions/grants-support-program",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "현행 Dell Grants Support는 정부·외부 기금 탐색, 사업 상담, 제안서 작성 지원을 제공하는 무상 서비스다. Dell이 대학 PI에 지급하는 연구비 RFP가 아니다. 과거 University Alliances 문서와 현재 외부 기금 지원 서비스를 구분하며 신규 연구비·장비 기증 접수를 확인하지 못했다.",
+      "notes_en": "Dell Grants Support is a no-cost service for finding outside government/foundation funding and helping with proposals. It is not a Dell-funded university PI RFP. Historical alliance material does not establish current grant or equipment applications.",
+      "normal_browser_checked": false,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "global-additional-hpe",
+      "name": "Hewlett Packard Labs · Academic / Funding Audit",
+      "url": "https://www.hpe.com/be/en/solutions/higher-education.html",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "현재 Higher Education의 Grants and funding은 외부 기금의 탐색·상담·신청 지원이다. Hewlett Packard Labs 학술교류 글은 2023년 연구자 경력 소개다. 현행 대학 PI 공개 연구비 RFP·지원액·마감·정식 신청서를 확인하지 못했으며 옛 HP Labs Innovation Research Program을 재활성화하지 않는다.",
+      "notes_en": "Current higher-education grant support assists external funding applications. The Labs academic-engagement article is a 2023 researcher story. No current public PI RFP, amount, deadline or complete application was verified; legacy HP Labs IRP material is not an active call.",
+      "normal_browser_checked": false,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "global-additional-servicenow",
+      "name": "ServiceNow AI Research Partnerships / Visiting Researcher",
+      "url": "https://www.servicenow.com/research/partnerships.html",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "공식 연구협력은 BigCode·Mila와 오픈사이언스·에이전트 연구 접점을 설명한다. 방문연구는 석·박사·포닥 4–12개월 프로그램이나 Apply now가 일반 Open positions로 연결되고 현재 읽힌 페이지에는 개별 직무가 없다. 현재 PI 연구비나 검증된 인턴 공고로 생성하지 않는다.",
+      "notes_en": "Official partnerships include BigCode, Mila and open-science research. The 4–12-month visiting program serves master/PhD/postdoctoral researchers, but Apply now leads to a general roles page with no individual listing in the retrieved body. Neither a PI funding RFP nor a live internship was established.",
+      "normal_browser_checked": false,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "global-additional-snowflake",
+      "name": "Snowflake Grants Support / Academia Audit",
+      "url": "https://www.snowflake.com/resource/snowflake-grants-support-program/",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "공식 Grants Support Program은 Grants Office LLC와 미국 정부 기금의 발굴·신청을 지원하는 서비스다. Snowflake 자체 산학 연구비로 표시하지 않는다. Academia 교육 커리큘럼·교육 크레딧과 PI 연구지원은 구분하며 현행 공개 연구비 공모를 확인하지 못했다.",
+      "notes_en": "The Grants Support Program helps academic/public-sector organizations apply for US government grants through Grants Office LLC. It is not Snowflake research funding. Academia teaching resources and educational credits do not establish a faculty research award.",
+      "normal_browser_checked": false,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "global-additional-databricks",
+      "name": "Databricks University Alliance · Research Collaboration",
+      "url": "https://www.databricks.com/blog/databricks-university-alliance-crosses-1000-university-threshold",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "공식 University Alliance는 무료 교육·커뮤니티와 별도로 academic research 문의 경로를 제공한다. 2024년 글의 연구협력 문의는 현행 정액 크레딧·현금 RFP·접수 마감이 아니다. 스타트업 크레딧을 대학 PI 연구비로 취급하지 않는다.",
+      "notes_en": "University Alliance offers free education/community and an academic-research inquiry contact. The 2024 collaboration post is not a current fixed-credit/cash RFP or deadline. Startup credits must not be represented as university PI funding.",
+      "normal_browser_checked": false,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "global-additional-palantir",
+      "name": "Palantir Academic Research · Verification Limited",
+      "url": "https://www.palantir.com/careers/students-and-early-talent",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "공식 검색 결과의 Meritocracy Fellowship은 현장 채용·인턴 경로이며 대학 PI 연구비가 아니다. 현재 Careers 본문은 동적 화면으로 읽히지 않고 Colorado 협력 IR URL도 본문 대신 내비게이션만 반환했다. 공개 PI 연구비 공모는 확인하지 못했으며 홈페이지 접근 성공을 공모 확인으로 기록하지 않는다.",
+      "notes_en": "Official-indexed Meritocracy Fellowship is an employment/internship route, not PI funding. Current Careers and the Colorado collaboration IR URL did not expose their substantive bodies. A public PI call was not verified; reaching navigation is not successful call verification.",
+      "normal_browser_checked": false
+    },
+    {
+      "id": "global-additional-oracle",
+      "name": "Oracle Research · Current Application Audit",
+      "url": "https://www.oracle.com/research/",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "현행 Oracle Research URL은 연구용 AI·클라우드 제품과 유료 서비스 설명으로 연결되며 실제 학술 연구비 신청서·조건·마감을 제공하지 않는다. 기존 Research Starter/Project의 과거 색인·양식을 현재 접수 근거로 재활성화하지 않았다. 이번 확인에서 별도 신규 대학 PI 공모를 찾지 못했다.",
+      "notes_en": "The current Oracle Research URL describes AI/cloud products and paid research services without a dedicated academic-grant form, terms or deadline. Historical Starter/Project cached forms were not reactivated as current calls. No separate new PI call was established.",
+      "normal_browser_checked": false,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "global-additional-qualcomm",
+      "name": "Qualcomm Innovation Fellowship · Region and Dates Audit",
+      "url": "https://www.qualcomm.com/research/university-relations/innovation-fellowship",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "북미 2027 제목의 실제 Timeline은 최초 접수 2026-10-19 10:00 PST, 선발팀 본제안서 2026-12-01 10:00 PST 마감으로 이미 종료됐다. 공식 규칙은 미국·캐나다의 열거된 25개 대학 박사 2인 팀만 대상으로 KAIST를 포함하지 않는다. 한국 2026은 Submission due date done이며 400만원/논문 장학금인 종료 회차다.",
+      "notes_en": "Despite its 2027 title, the actual North America Timeline closed initial applications October 19, 2026 and selected-team proposals December 1, 2026, both 10:00 PST. Official rules restrict teams to 25 named US/Canadian universities, excluding KAIST. Korea 2026 explicitly says submissions are done; its KRW 4M paper scholarship is a closed round.",
+      "normal_browser_checked": true,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "global-additional-tsmc",
+      "name": "TSMC University Collaboration · Domestic JDP Audit",
+      "url": "https://research.tsmc.com/english/collaborations/academic/academic-programs.html",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "글로벌 대학 연구·University Shuttle·센터 협력은 존재한다. 실제 2026 Domestic University JDP 공고의 사전 관심등록 마감은 2025-08-21이며 대만 국내 대학 교수 대상이다. 2026 제목을 현재 모집으로 보지 않으며 한국 대학 PI용 신규 공개 AI RFP는 확인하지 못했다.",
+      "notes_en": "Global university research, shuttle and center collaborations exist. The actual 2026 Domestic University JDP interest-registration deadline was August 21, 2025 for domestic Taiwanese faculty. Its 2026 title does not make it a current Korean PI call.",
+      "normal_browser_checked": false,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "global-additional-asml",
+      "name": "ASML University Research Partnerships",
+      "url": "https://www.asml.com/en/company/sustainability/innovation-ecosystem",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "현행 혁신 생태계와 연결된 실제 대학 연구협력 문서는 ASML·ARCNL·네덜란드 공대·imec 등 장기 파트너십을 소개한다. 개별 학술 AI 연구비 공모의 정액·현재 마감·신청서가 없어 공모로 올리지 않는다. EU 공동 프로젝트 총액은 외부 PI에 지급되는 과제 금액이 아니다.",
+      "notes_en": "The innovation ecosystem and linked university-research page describe long-term partnerships with ARCNL, Dutch universities and imec. No current standalone academic AI RFP, award amount, deadline or form was established. Consortium project totals are not external PI awards.",
+      "normal_browser_checked": false,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "global-additional-micron",
+      "name": "Micron URAM / Foundation · Eligibility Audit",
+      "url": "https://in.micron.com/about/careers/uram",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "실제 URAM은 인도 대학 파트너와 교수 연구지원·데이터/기술 접근을 제공하지만 한국 PI용 공개 RFP가 아니다. Micron Foundation은 현재 unsolicited 제안·요청을 받지 않는다고 명시하며 STEM 교육·사업장 지역 우선이다. 연구비 존재를 한국 대상 상시 공모로 바꾸지 않는다.",
+      "notes_en": "URAM provides faculty research engagement, grants and technology/data access through Indian university partners, without a verified Korean PI RFP. Micron Foundation explicitly does not accept unsolicited proposals and prioritizes STEM/site communities. Program existence is not open Korean eligibility.",
+      "normal_browser_checked": false,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "global-additional-bosch",
+      "name": "Bosch Center for AI · University Partnerships",
+      "url": "https://www.bosch.com/research/bcai/",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "BCAI의 데이터 효율·안전한 딥러닝·불확실성·도메인 일반화·생성모델·인과학습 등 대학 공동연구 접점은 확인했다. 이는 지정 대학·공동랩 사례이며 현재 일반 PI가 지원하는 공개 연구비 RFP·지원액·접수기간을 확인한 것은 아니다.",
+      "notes_en": "BCAI university partnerships cover data-efficient/safe deep learning, uncertainty, domain generalization, generative models and causal learning. These are named partnerships/joint labs, not evidence of a currently open general faculty RFP, budget or deadline.",
+      "normal_browser_checked": false,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "global-additional-siemens",
+      "name": "Siemens Academic Collaboration · Funding Projects Audit",
+      "url": "https://www.siemens.com/en-us/company/innovation/funding-projects/",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "현재 Funding projects는 Siemens가 참여하는 국가·EU 지원 연구의 목록이며 외부 PI에게 회사 자금을 공모하는 페이지가 아니다. University Relations 허브는 이번 도구에서 본문이 읽히지 않았다. 별도 Siemens Energy 학생 챌린지·Healthineers MRI 공모는 다른 자격·예산으로 분리한다.",
+      "notes_en": "Funding projects lists national/EU-funded consortia in which Siemens participates, not a corporate funding solicitation for outside PIs. The University Relations hub had no readable body. Siemens Energy student and Healthineers MRI programs are tracked separately.",
+      "normal_browser_checked": false,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "global-additional-abb",
+      "name": "ABB University Collaboration · Historical RFP Audit",
+      "url": "https://www.abb.com/global/en/company/innovation/university-collaboration",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "공식 현행 대학협력은 전략 파트너십·워크숍·학생 배치·ABB 직원의 산업박사를 설명한다. 검색되는 전세계 Research Grant 공모 원문은 2013년이므로 현재 공모로 재생성하지 않는다. 새 외부 AI PI 연구비 신청 기간·조건은 확인하지 못했다.",
+      "notes_en": "Current university collaboration covers strategic partnerships, workshops, student placements and industrial PhDs for ABB employees. The indexed worldwide Research Grant announcement is from 2013 and is not a current RFP. No new outside AI PI application was verified.",
+      "normal_browser_checked": false,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "global-additional-ericsson",
+      "name": "Ericsson Research Foundation 2027 · Swedish Affiliation",
+      "url": "https://www.ericsson.com/en/about-us/company-facts/ericsson-worldwide/sweden/ericsson-research-foundation",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring_ineligible_for_ordinary_kaist_affiliation",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "현재 2027 Research Foundation 접수는 2027-02-19까지이며 실제 포털 링크가 있다. 그러나 스웨덴 대학·연구기관 소속 연구자/학생 대상 연구방문·학회 지원이므로 일반 KAIST 소속은 해당하지 않는다. SEK 1.2M은 전체 연도 기금이며 개별 지원액이 아니다. 글로벌 300개 대학 협력 사례도 자가 신청 PI 공모가 아니다.",
+      "notes_en": "The 2027 Foundation call is due February 19, 2027 and links to its application portal, but supports researchers/students at Swedish universities/institutes for research visits/conferences. Ordinary KAIST affiliation does not qualify. SEK 1.2M is the annual total, not an individual award.",
+      "normal_browser_checked": false,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "global-additional-sap",
+      "name": "SAP HANA Campus · Academic Research Partnerships",
+      "url": "https://news.sap.com/2025/08/academic-expertise-sap-hana-campus/",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "공식 HANA Campus 문서는 SAP가 대학 연구계약·교수직·박사 연구를 지원하는 구조를 설명한다. 주로 독일 대학 박사와 특정 기술 수요에 맞춘 개별 계약이며 현재 공개 RFP·신청서·금액·마감은 없다. University Alliances 교육 지원을 별도 연구비로 표시하지 않는다.",
+      "notes_en": "The HANA Campus article explains university research contracts, endowed chairs and PhD research, largely through German universities and specific technical needs. No current public RFP, form, amount or deadline is provided. Teaching-oriented University Alliances is not a separate research award.",
+      "normal_browser_checked": false,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "global-additional-toyota",
+      "name": "Toyota Academic Collaboration / Foundation Audit",
+      "url": "https://www.toyotafound.or.jp/english/grant/research/",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "Toyota Foundation 실제 2026 연구공모는 2026-06-05 15:00 JST에 종료됐고 현재 선정 완료다. 대표자 45세 이하·일본 연락주소·2인 이상 공동연구 조건이다. 이를 Toyota Research Institute의 글로벌 AI PI 공모로 동일시하지 않는다. CSR 100번째 프로젝트 발표 URL의 현재 본문은 이번 도구에서 접근 실패했다.",
+      "notes_en": "The actual 2026 Toyota Foundation research call closed June 5, 2026 at 15:00 JST and awards are determined. It requires a project representative aged 45 or below, Japan contact address and at least two collaborators. It is not a global TRI AI faculty RFP. The CSRC milestone article retrieval failed.",
+      "normal_browser_checked": false,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "global-additional-honda",
+      "name": "Honda Research Institute · Dexterous Hand Call",
+      "url": "https://usa.honda-ri.com/call-for-projects",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "일반 Chrome에서 실제 Call for Projects 페이지의 summer 2026 call is now closed와 선정 대학을 확인했다. 연구팀의 로봇 핸드 시뮬레이션·산호세 현장 실험 기회였으나 현재 신규 접수는 아니다. University Partnerships의 호기심·평생학습 공동연구도 지정 파트너 사례다.",
+      "notes_en": "Chrome verified the actual Call for Projects page explicitly says the summer 2026 call is closed and lists selected universities. It provided robotic-hand simulation/on-site experiments, not current applications. Curious/lifelong-learning university partnerships are named collaborations.",
+      "normal_browser_checked": true,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "global-additional-fujitsu",
+      "name": "Fujitsu Small Research Lab · University Collaboration",
+      "url": "https://global.fujitsu/en-global/technology/research/srl",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "현재 Small Research Lab 허브에서 AI·HPC·인과발견·개인화·보안 등 일본/해외 공동랩과 담당 문의 경로를 확인했다. 이는 조직 간 공동연구 구조이며 공개 연구비 공모·정액·마감·일반 신청서는 없다. 2023 Lighthouse 콘테스트의 €100k 전체 지원풀은 현행 PI 연구비가 아니다.",
+      "notes_en": "The current Small Research Lab hub lists Japanese/overseas partnerships in AI, HPC, causal discovery, personalization and security, with an inquiry route. This is institutional collaboration without a public RFP, fixed amount, deadline or general application. The 2023 Lighthouse pool is not current PI funding.",
+      "normal_browser_checked": false,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "global-additional-nec",
+      "name": "NEC University Research Collaboration · UTokyo Lab",
+      "url": "https://www.nec.com/en/press/202603/global_20260317_01.html",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "2026-03-17 NEC–UTokyo 전략협력·AI 신뢰성·사회구현 공동랩은 공식 원문으로 확인했다. 양자 간 체결된 협약·인재양성 사례이며 외부 한국 PI의 신규 AI 연구비 RFP·신청 양식·예산·현재 마감은 아니다.",
+      "notes_en": "The March 17, 2026 NEC–UTokyo strategic collaboration covers trustworthy AI/social implementation and talent development. It is a signed bilateral lab agreement, not an external Korean PI RFP, application form, budget or deadline.",
+      "normal_browser_checked": false,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "global-additional-ntt",
+      "name": "NTT Research · Academic Partnerships / Basic Research",
+      "url": "https://ntt-research.com/basic-research-pillar/",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "공식 원문은 양자·암호·의료 등 기초연구, 글로벌 연구기관 협력과 지정 공동랩을 소개한다. Technical Review 최신호도 확인했으나 공개 외부 AI PI 연구비 공모·현재 일정·신청서로 연결되지는 않았다. 기관 내부 기초연구 투자액을 외부 과제 금액으로 쓰지 않는다.",
+      "notes_en": "Official material describes basic research in quantum, cryptography and medicine plus global institutional partnerships. The latest Technical Review was checked, without establishing a public outside AI PI RFP, current dates or form. Internal research investment is not an external award amount.",
+      "normal_browser_checked": false,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "global-additional-panasonic",
+      "name": "Panasonic R&D Activities · Open Innovation",
+      "url": "https://holdings.panasonic/global/corporate/technology/activities.html",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "공식 일본어/영문 R&D 활동에는 대학 연구실·국립기관과 협력, 해외 MIT·Stanford·imec 등 지정 파트너 및 5G/6G 컨소시엄이 있다. 현재 한국 대학 PI가 일반 지원하는 공개 AI 산학 RFP·정액·마감·신청서는 확인하지 못했다. 채용·OJT 인턴 주제 목록은 연구비 공모와 분리한다.",
+      "notes_en": "Official Japanese/English R&D activity pages describe university/national-lab partnerships and named overseas partners/consortia. No current general Korean faculty AI RFP, amount, deadline or form was established. Careers/OJT internship themes are separate from research funding.",
+      "normal_browser_checked": false,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "global-additional-hitachi",
+      "name": "Hitachi Open Innovation · University Research",
+      "url": "https://www.hitachi.com/rd/open/index.html",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "현재 Open Innovation은 Kyoso-no-Mori·NEXPERIENCE·대학 공동랩을 소개한다. 2026-03-17 UTokyo 공동랩 수상은 이미 수행 중인 협력의 평가이며 새 연구비 모집이 아니다. 일본어 공모 검색도 채용·완료된 공동연구·공공과제 채택을 주로 반환했고 현재 외부 AI PI 공모는 확인하지 못했다.",
+      "notes_en": "The current Open Innovation page describes Kyoso-no-Mori, NEXPERIENCE and university joint labs. The March 17, 2026 UTokyo lab award recognizes existing collaboration, not a new grant call. Japanese discovery mainly returned careers/existing partnerships/public-award results; no current outside AI PI call was verified.",
+      "normal_browser_checked": false,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "siemens-energy-agentic-student-challenge",
+      "name": "Siemens Energy Agentic AI Student Challenge 2027",
+      "url": "https://www.siemens-energy.com/global/en/home/events/innovation-student-challenge.html",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "active",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "2026-11-16–12-31 신규 학생 접수와 실제 활성 Microsoft Forms를 확인했다. 2027-01-18–06-03 팀별 산업 에이전트·로봇·자산 모니터링 프로젝트다. 보상은 우승대학 €5,000·학생 바우처 €50–200로 소액이며 연구비·인턴 계약은 후속 별도 협의 가능성만 있어 메인 산학과제로 추천하지 않는다.",
+      "notes_en": "The current November 16–December 31, 2026 student application and live Microsoft Forms were verified. January–June 2027 teams work on industrial agents/robots/asset monitoring. Rewards are EUR 5,000 to the winning university and EUR 50–200 vouchers; follow-on research/internship agreements are optional, not guaranteed.",
+      "normal_browser_checked": true,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00",
+      "application_url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=PqlLJW8f80iQ5uJ2ZmS0d2hOIh-sbuVAg57PyxqmEXRUQ0k0MUFVNVpFMDFIQjZNWkhJUlQyS1BaQi4u&route=shorturl"
+    },
+    {
+      "id": "global-additional-siemens-healthineers-mr",
+      "name": "MR Research Collaboration Program · 2027 Monitor",
+      "url": "https://www.siemens-healthineers.com/magnetic-resonance-imaging/mr-research-collaboration-program",
+      "country": "해외",
+      "category": "기업 산학",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "method": "official_primary_terminal_source_read",
+      "notes": "실제 One-Click Microstructure MRI 연구협력 공모는 2026-11-15 종료를 명시한다. AI 영상처리·재현성·연산 워크플로를 지원했으며 다음 공모를 2027년에 예고한다. 구체 개시·마감·개별 예산은 아직 없어 접수 일정으로 만들지 않는다. 기관 계약·윤리/의료기기 승인도 개별 필요하다.",
+      "notes_en": "The actual One-Click Microstructure MRI collaboration call explicitly closed November 15, 2026 and says the next call is coming in 2027. It covered AI image processing/reproducible workflows. Exact opening/deadline and award size are unpublished, so retain as a future-call monitor with institution/ethics/device requirements.",
+      "normal_browser_checked": false,
+      "last_checked": "2026-12-03",
+      "last_verified_at": "2026-12-03T00:58:40+09:00"
+    },
+    {
+      "id": "ccf-enterprise-fund-directory",
+      "name": "CCF 기업 공동 연구기금 공식 공고 목록",
+      "name_en": "CCF corporate research-fund directory",
+      "url": "https://www.ccf.org.cn/Collaboration/Enterprise_Fund/News/",
+      "country": "해외",
+      "category": "산학 연구비 통합",
+      "source_kind": "aggregator",
+      "discovery_tier": 1,
+      "enabled": true,
+      "check_frequency": "daily",
+      "method": "listing_first_primary_verify",
+      "status": "verified",
+      "last_checked": "2026-12-03",
+      "notes": "정상 브라우저에서 기업별 분류와 최신 공고·결과를 확인. 현재 Ant Token Efficiency·NSFOCUS, 종료 Alibaba Cloud·Kuaishou·Baidu 회차를 구분. 개별 지원 자격·접수는 각 원문에서 재검증.",
+      "notes_en": "Live browser-verified company categories and current calls/results. Separate current Ant/NSFOCUS rounds from closed Alibaba Cloud/Kuaishou/Baidu rounds; verify eligibility and intake in each primary call."
+    },
+    {
+      "id": "ccf-nsfocus-kunpeng",
+      "name": "NSFOCUS–CCF Kunpeng 연구기금",
+      "name_en": "NSFOCUS–CCF Kunpeng Research Fund",
+      "url": "https://www.ccf.org.cn/Collaboration/Enterprise_Fund/News/lm/2026-11-25/951839.shtml",
+      "country": "해외",
+      "category": "산학 연구비",
+      "method": "official_web_search_and_fetch",
+      "status": "verified",
+      "last_checked": "2026-12-03",
+      "notes": "현재 15개 주제·12/10 23:59 Beijing, 원칙상 개별≥CNY8만/1년. 중국 국내 대학·연구기관 대상이므로 KAIST 추천에서 제외.",
+      "notes_en": "Current15topics; due10December23:59Beijing, normally≥CNY80,000/project for one year. Restricted to domestic Chinese institutions, so excluded from KAIST recommendations."
     }
   ],
   "runs": [],
