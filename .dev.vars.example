@@ -1,0 +1,7 @@
+# Copy to .dev.vars for local development; never commit the populated file.
+MANAGER_EMAILS=owner@example.org,manager@example.org
+NOTIFICATION_RECIPIENTS=owner@example.org
+MAILBOX_EMAIL=owner@example.org
+
+# Generate a private 32-byte base64 value, e.g. openssl rand -base64 32
+INTEGRATION_ENCRYPTION_KEY=

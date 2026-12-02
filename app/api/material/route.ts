@@ -1,0 +1,3 @@
+import {env} from 'cloudflare:workers';
+import {isOwnerRequest,ownerRequired} from '../../../lib/request-access';
+export async function GET(r:Request){if(!isOwnerRequest(r))return ownerRequired();const key=new URL(r.url).searchParams.get('key')||'';if(!/^preparations\/[a-zA-Z0-9._-]+\/[a-f0-9-]+$/.test(key)||!env.BUCKET)return new Response('자료 없음',{status:404});const object=await env.BUCKET.get(key);if(!object)return new Response('자료 없음',{status:404});return new Response(object.body,{headers:{'Content-Type':object.httpMetadata?.contentType||'application/octet-stream','Content-Disposition':'attachment; filename="official-material"','Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff','Content-Security-Policy':"sandbox; default-src 'none'"}});}

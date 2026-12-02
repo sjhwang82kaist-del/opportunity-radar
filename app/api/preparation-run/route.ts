@@ -1,0 +1,4 @@
+import {isOwnerRequest,ownerRequired} from '../../../lib/request-access';
+import {startExternalPreparation,ExternalAIError} from '../../../lib/external-ai';
+const headers={'Cache-Control':'no-store'};
+export async function POST(r:Request){if(!isOwnerRequest(r))return ownerRequired();try{const body:any=await r.json();if(typeof body.opportunity_id!=='string')throw new ExternalAIError('Opportunity ID required.');return Response.json(await startExternalPreparation(body.opportunity_id),{headers});}catch(error){return Response.json({error:error instanceof ExternalAIError?error.message:'External preparation could not be started.',code:error instanceof ExternalAIError?error.code:'preparation_start_failed',connect_url:'/connect'},{status:error instanceof ExternalAIError?error.status:400,headers});}}
