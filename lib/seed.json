@@ -757,9 +757,9 @@
       "official_url": "https://www.hyundaimotorgroup.com/ko/news/CONT0000000000191674",
       "source_id": "kr-hyundai",
       "status": "closed",
-      "deadline": "2025-11-24",
+      "deadline": "2025-11-24T15:00:00+09:00",
       "deadline_timezone": "Asia/Seoul",
-      "deadline_precision": "date",
+      "deadline_precision": "time",
       "summary": "2025년에 접수한 2026 착수 회차. 자율주행·로보틱스 등 미래 모빌리티 PoC 지원 이력으로 보존하며 현재 열린 과제로 취급하지 않는다.",
       "topics": [
         "자율주행",
@@ -771,8 +771,9 @@
       "amount": "과제당 최대 6천만원·약 8개월 PoC(해당 과거 회차)",
       "eligibility": "2025년 11월 기준 국내외 대학 재직 전임교원 대상이었던 공고. 차기 회차 자격은 별도 확인.",
       "requirements": [
-        "공식 OASIS 공모목록에서 신규 회차 확인",
-        "새 회차가 열리면 최신 양식·지원 요건 재확인"
+        "과거 회차: PI 직접 접수·지정 PPT/Excel·블라인드 심사",
+        "정부·기업 기존 수행 연구와 중복 불가; 지식재산권 공동 소유",
+        "새 회차 공고·최신 양식 확인 후 준비"
       ],
       "eligibility_status": "verify",
       "evidence": [
@@ -780,6 +781,18 @@
           "url": "https://www.hyundaimotorgroup.com/ko/news/CONT0000000000191674",
           "label": "현대차그룹 공식 뉴스: 2025-11-03 발표, 11/24 종료",
           "checked_at": "2026-12-02"
+        },
+        {
+          "url": "https://research.uos.ac.kr/node/8183",
+          "label": "서울시립대 산학협력단 배포본: 정확한 마감·지원 규모·자격",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        },
+        {
+          "url": "https://research.uos.ac.kr/sites/default/files/2025-11/2026_%ED%98%84%EB%8C%80%EC%B0%A8%EA%B7%B8%EB%A3%B9_%EB%AF%B8%EB%9E%98%EA%B8%B0%EC%88%A0%EA%B3%B5%EB%AA%A8%EA%B3%BC%EC%A0%9C_%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf",
+          "label": "현대차 원본 모집요강: PI 직접 접수·8개월/6천만원·양식·IP 조건",
+          "checked_at": "2026-12-03",
+          "method": "official_guideline_on_university_site"
         }
       ],
       "next_action": "현재 회차 자동 추천에서 제외하고 공식 OASIS에서 다음 신규 공고를 감시한다.",
@@ -793,13 +806,14 @@
           "summary": "2025년에 접수한 2026 착수 회차. 자율주행·로보틱스 등 미래 모빌리티 PoC 지원 이력으로 보존하며 현재 열린 과제로 취급하지 않는다.",
           "eligibility": "2025년 11월 기준 국내외 대학 재직 전임교원 대상이었던 공고. 차기 회차 자격은 별도 확인.",
           "amount": "과제당 최대 6천만원·약 8개월 PoC(해당 과거 회차)",
-          "duration": "",
+          "duration": "2026년 4월 착수·8개월(과거 회차)",
           "requirements": [
-            "공식 OASIS 공모목록에서 신규 회차 확인",
-            "새 회차가 열리면 최신 양식·지원 요건 재확인"
+            "과거 회차: PI 직접 접수·지정 PPT/Excel·블라인드 심사",
+            "정부·기업 기존 수행 연구와 중복 불가; 지식재산권 공동 소유",
+            "새 회차 공고·최신 양식 확인 후 준비"
           ],
           "next_action": "현재 회차 자동 추천에서 제외하고 공식 OASIS에서 다음 신규 공고를 감시한다.",
-          "deadline_note": "",
+          "deadline_note": "2026 착수 회차의 접수는 2025-11-24 15:00 KST에 종료. 2027 신규 회차 여부는 미확인.",
           "government_funding": "민간 지원",
           "private_contribution": "해당 공식 뉴스에서 미확인",
           "consortium": "해당 회차 대학 연구진 대상",
@@ -818,13 +832,14 @@
           "summary": "A round accepting applications in 2025 for projects starting in 2026. Retained as a record of future-mobility PoC support, including autonomous driving and robotics; not treated as currently open.",
           "eligibility": "The past call targeted full-time faculty at universities in Korea and abroad as of November 2025. Eligibility for a future round must be checked separately.",
           "amount": "Up to KRW 60 million per project for an approximately eight-month PoC in that past round.",
-          "duration": "",
+          "duration": "Eight months from April 2026 in this historical round.",
           "requirements": [
-            "Check the official OASIS calls list for a new round.",
-            "When a new round opens, recheck the latest forms and eligibility."
+            "Past round: PI submission, prescribed PPT/Excel, blind review.",
+            "No duplicate currently funded research; joint IP ownership.",
+            "Wait for a verified new call and its current forms."
           ],
           "next_action": "Exclude this round from current automatic recommendations and monitor official OASIS for the next new call.",
-          "deadline_note": "",
+          "deadline_note": "The 2026-start round closed on November 24, 2025 at 15:00 KST. A new 2027 call remains unverified.",
           "government_funding": "Private funding",
           "private_contribution": "Not verified in the cited official news.",
           "consortium": "University research teams in the cited round.",
@@ -838,7 +853,16 @@
           ],
           "sponsor": "Hyundai Motor Group"
         }
-      }
+      },
+      "duration": "2026년 4월 착수·8개월(과거 회차)",
+      "deadline_note": "2026 착수 회차의 접수는 2025-11-24 15:00 KST에 종료. 2027 신규 회차 여부는 미확인.",
+      "official_application_url": "https://oasis.hyundai-ngv.com/",
+      "current_application_verified": false,
+      "main_feed_eligible": false,
+      "curation_override": "exclude",
+      "last_attempt": "2026-12-03",
+      "verified_call_status": "closed",
+      "existing_duplicate_id": "kr-hyundai-future-2026"
     },
     {
       "id": "eu-frontier-efficient-2027",
@@ -2627,7 +2651,7 @@
       "next_action": "학위 트랙에 맞는 공고를 선택하고 관심 연구주제·논문·가능 기간·미국 근무 자격 확인",
       "checked_at": "2026-12-02",
       "support_kind": "paid_employment",
-      "location": "미국 다수 지역; PhD 일부 원격은 미국/캐나다 내 제한적 허용",
+      "location": "미국 내 공식 공고 근무지",
       "career_level": "student",
       "degree_requirements": "재학 중인 학사 또는 석사",
       "work_authorization": "해외 근무/이전·취업허가·비자 지원 여부는 개인별 확인 필요",
@@ -2658,7 +2682,7 @@
             "research"
           ],
           "sponsor": "Google",
-          "location": "미국 다수 지역; PhD 일부 원격은 미국/캐나다 내 제한적 허용",
+          "location": "미국 내 공식 공고 근무지",
           "degree_requirements": "재학 중인 학사 또는 석사",
           "work_authorization": "해외 근무/이전·취업허가·비자 지원 여부는 개인별 확인 필요",
           "career_level": "student"
@@ -2687,12 +2711,15 @@
             "research"
           ],
           "sponsor": "Google",
-          "location": "Multiple US locations; limited remote arrangements for some PhD roles are restricted to the US/Canada.",
+          "location": "US locations in the official role",
           "degree_requirements": "Currently enrolled in a bachelor's or master's program.",
           "work_authorization": "Verify overseas work/relocation, work authorization, and visa sponsorship for each individual.",
           "career_level": "student"
         }
-      }
+      },
+      "work_country_codes": [
+        "US"
+      ]
     },
     {
       "id": "google-student-researcher-phd-2027",
@@ -2733,7 +2760,7 @@
       "next_action": "학위 트랙에 맞는 공고를 선택하고 관심 연구주제·논문·가능 기간·미국 근무 자격 확인",
       "checked_at": "2026-12-02",
       "support_kind": "paid_employment",
-      "location": "미국 다수 지역; PhD 일부 원격은 미국/캐나다 내 제한적 허용",
+      "location": "미국 내 공식 공고 근무지",
       "career_level": "student",
       "degree_requirements": "참여 시점 박사과정 재학",
       "work_authorization": "해외 근무/이전·취업허가·비자 지원 여부는 개인별 확인 필요",
@@ -2764,7 +2791,7 @@
             "research"
           ],
           "sponsor": "Google",
-          "location": "미국 다수 지역; PhD 일부 원격은 미국/캐나다 내 제한적 허용",
+          "location": "미국 내 공식 공고 근무지",
           "degree_requirements": "참여 시점 박사과정 재학",
           "work_authorization": "해외 근무/이전·취업허가·비자 지원 여부는 개인별 확인 필요",
           "career_level": "student"
@@ -2793,12 +2820,15 @@
             "research"
           ],
           "sponsor": "Google",
-          "location": "Multiple US locations; limited remote arrangements for some PhD roles are restricted to the US/Canada.",
+          "location": "US locations in the official role",
           "degree_requirements": "Enrolled in a PhD program at the time of participation.",
           "work_authorization": "Verify overseas work/relocation, work authorization, and visa sponsorship for each individual.",
           "career_level": "student"
         }
-      }
+      },
+      "work_country_codes": [
+        "US"
+      ]
     },
     {
       "id": "naver-webtoon-ai-intern-30005739",
@@ -2907,6 +2937,17 @@
           "work_authorization": "Verify overseas work/relocation, work authorization, and visa sponsorship for each individual.",
           "career_level": "student"
         }
+      },
+      "work_country_codes": [
+        "KR"
+      ],
+      "curation_override": "exclude",
+      "main_feed_eligible": false,
+      "automatic_assignment_allowed": false,
+      "career_policy_excluded": true,
+      "exclusion_reason": {
+        "ko": "사용자 요청: 인턴·취업은 미국 근무 포지션만 유지",
+        "en": "User preference: retain US employment and internship positions only"
       }
     },
     {
@@ -3016,7 +3057,10 @@
           "work_authorization": "Verify overseas work/relocation, work authorization, and visa sponsorship for each individual.",
           "career_level": "student"
         }
-      }
+      },
+      "work_country_codes": [
+        "US"
+      ]
     },
     {
       "id": "msr-efficient-llm-intern-1970393557079428",
@@ -3132,7 +3176,10 @@
           "work_authorization": "Verify overseas work/relocation, work authorization, and visa sponsorship for each individual.",
           "career_level": "student"
         }
-      }
+      },
+      "work_country_codes": [
+        "US"
+      ]
     },
     {
       "id": "msr-agentic-workflows-intern-1970393557106762",
@@ -3242,6 +3289,17 @@
           "work_authorization": "Verify overseas work/relocation, work authorization, and visa sponsorship for each individual.",
           "career_level": "student"
         }
+      },
+      "work_country_codes": [
+        "GB"
+      ],
+      "curation_override": "exclude",
+      "main_feed_eligible": false,
+      "automatic_assignment_allowed": false,
+      "career_policy_excluded": true,
+      "exclusion_reason": {
+        "ko": "사용자 요청: 인턴·취업은 미국 근무 포지션만 유지",
+        "en": "User preference: retain US employment and internship positions only"
       }
     },
     {
@@ -3350,7 +3408,10 @@
           "work_authorization": "Verify overseas work/relocation, work authorization, and visa sponsorship for each individual.",
           "career_level": "student"
         }
-      }
+      },
+      "work_country_codes": [
+        "US"
+      ]
     },
     {
       "id": "nvidia-perf-architect-jr2028177",
@@ -3460,7 +3521,10 @@
           "work_authorization": "Verify overseas work/relocation, work authorization, and visa sponsorship for each individual.",
           "career_level": "graduate"
         }
-      }
+      },
+      "work_country_codes": [
+        "US"
+      ]
     },
     {
       "id": "nvidia-dl-hpc-newgrad-china-jr2024107",
@@ -3567,6 +3631,17 @@
           "work_authorization": "Verify overseas work/relocation, work authorization, and visa sponsorship for each individual.",
           "career_level": "graduate"
         }
+      },
+      "work_country_codes": [
+        "CN"
+      ],
+      "curation_override": "exclude",
+      "main_feed_eligible": false,
+      "automatic_assignment_allowed": false,
+      "career_policy_excluded": true,
+      "exclusion_reason": {
+        "ko": "사용자 요청: 인턴·취업은 미국 근무 포지션만 유지",
+        "en": "User preference: retain US employment and internship positions only"
       }
     },
     {
@@ -3582,7 +3657,7 @@
       "deadline": "2026-12-06",
       "deadline_timezone": "미공개",
       "deadline_precision": "date",
-      "deadline_note": "LG 공식 공고는 12월 6일 날짜만 공개. 접수 종료 시각·서버 시간대는 BRIDGE 상세에서 확인해야 한다.",
+      "deadline_note": "공식 2026년 전체 모집 공지는 12월 6일 날짜만 명시해 기존 마감을 유지한다. 12/3 실제 BRIDGE의 국내 BIC-K 26K02·26K07 세부공고에는 공모종료일자 12/31(KST)이 표시되지만 1차 개념제안 마감 연장인지, 후속 단계·운영 기간인지 설명이 없다. 12/6을 보수적 준비 기준으로 삼고 주최 측 확인 전 연장으로 간주하지 않는다.",
       "summary": "국내외 대학·연구기관을 위한 배터리 공동연구 공모. 산업 요구 기반 Thematic과 자유 제안 Open Topic을 운영하며 AI·BMS도 주제 범위에 포함된다. 1차는 간결한 concept proposal, 선정팀에 한해 full proposal을 받는다.",
       "topics": [
         "AI",
@@ -3593,7 +3668,7 @@
         "물성 예측",
         "산업 적용"
       ],
-      "amount": "공식 보도자료에 과제별 지원액·연구기간 미공개. 선정 후 R&D 비용·공동연구 조건 확인 필요.",
+      "amount": "전체 공지에는 지원액 미공개. 실제 BRIDGE 국내 BIC-K 자유 주제26K02·BMS26K07은 각각 예상금액 KRW100,000,000, 2027-04-01~2028-03-31(12개월)을 표시한다. 확정 지급액·모든 트랙의 공통 금액으로 일반화하지 않는다.",
       "eligibility": "대한민국을 포함한 전 세계 대학 및 연구기관. KAIST 기관/PI 세부자격·중복지원·지식재산 조건은 BRIDGE 요강 검토 필요.",
       "requirements": [
         "BRIDGE의 최신 Thematic 주제 또는 Open Topic 선택",
@@ -3612,9 +3687,33 @@
           "url": "https://www.lgensol.com/mobile/en/company/rnd-innovation",
           "label": "LGES 공식 Open Innovation 및 BIC 지원 설명",
           "checked_at": "2026-12-02"
+        },
+        {
+          "url": "https://lgcorp.com/media/release/30734",
+          "label": "전체 모집 공식 보도자료 재확인: 10/29~12/6, AI·BMS, 개념제안 후 전체제안",
+          "checked_at": "2026-12-03",
+          "method": "official_web_read"
+        },
+        {
+          "url": "https://bridge.lgensol.com/contest/status/CM00000313",
+          "label": "BIC-K 26K02 실제 공개 상세: 예상금액1억원/12개월/공모종료일자12/31",
+          "checked_at": "2026-12-03",
+          "method": "normal_browser_public_detail_read"
+        },
+        {
+          "url": "https://bridge.lgensol.com/contest/status/CM00000318",
+          "label": "BIC-K 26K07 실제 공개 상세: 예상금액1억원/12개월/공모종료일자12/31",
+          "checked_at": "2026-12-03",
+          "method": "normal_browser_public_detail_read"
+        },
+        {
+          "url": "https://bridge.lgensol.com/bridge/contest/bic",
+          "label": "공개 BIC 소개: 국내 BIC-K·해외 BIC-G 자격과 일반 2페이지/20페이지 단계 안내",
+          "checked_at": "2026-12-03",
+          "method": "normal_browser_public_program_read"
         }
       ],
-      "next_action": "BRIDGE 요강에서 AI/BMS 세부 주제와 Concept Proposal 서식을 확보하고 연구실의 시계열·불확실성·데이터 효율 연구와의 접점을 검토한다.",
+      "next_action": "12/6까지 1차 개념제안을 준비한다. 국내 KAIST는 BIC-K 경로를 검토하고, 26K02·26K07의 12/31 공모종료일자와 보도자료 12/6의 관계, 실제 RFP·서식·연구비·IP 조건을 먼저 확인한다.",
       "opportunity_type": "industry_research",
       "support_kind": "research_funding_and_joint_research",
       "private_contribution": "공식 보도자료에 기업/기관 부담금 조건 미공개",
@@ -3656,7 +3755,7 @@
           "title": "LG에너지솔루션 Battery Innovation Contest 2026 · Thematic / Open Topic",
           "summary": "국내외 대학·연구기관을 위한 배터리 공동연구 공모. 산업 요구 기반 Thematic과 자유 제안 Open Topic을 운영하며 AI·BMS도 주제 범위에 포함된다. 1차는 간결한 concept proposal, 선정팀에 한해 full proposal을 받는다.",
           "eligibility": "대한민국을 포함한 전 세계 대학 및 연구기관. KAIST 기관/PI 세부자격·중복지원·지식재산 조건은 BRIDGE 요강 검토 필요.",
-          "amount": "공식 보도자료에 과제별 지원액·연구기간 미공개. 선정 후 R&D 비용·공동연구 조건 확인 필요.",
+          "amount": "전체 공지에는 지원액 미공개. 실제 BRIDGE 국내 BIC-K 자유 주제26K02·BMS26K07은 각각 예상금액 KRW100,000,000, 2027-04-01~2028-03-31(12개월)을 표시한다. 확정 지급액·모든 트랙의 공통 금액으로 일반화하지 않는다.",
           "duration": "",
           "requirements": [
             "BRIDGE의 최신 Thematic 주제 또는 Open Topic 선택",
@@ -3664,8 +3763,8 @@
             "1차 선정 시 Full Proposal 추가 제출",
             "연구비·일정·IP·자료 공개 조건과 KAIST 산학협력단 절차 확인"
           ],
-          "next_action": "BRIDGE 요강에서 AI/BMS 세부 주제와 Concept Proposal 서식을 확보하고 연구실의 시계열·불확실성·데이터 효율 연구와의 접점을 검토한다.",
-          "deadline_note": "LG 공식 공고는 12월 6일 날짜만 공개. 접수 종료 시각·서버 시간대는 BRIDGE 상세에서 확인해야 한다.",
+          "next_action": "12/6까지 1차 개념제안을 준비한다. 국내 KAIST는 BIC-K 경로를 검토하고, 26K02·26K07의 12/31 공모종료일자와 보도자료 12/6의 관계, 실제 RFP·서식·연구비·IP 조건을 먼저 확인한다.",
+          "deadline_note": "공식 2026년 전체 모집 공지는 12월 6일 날짜만 명시해 기존 마감을 유지한다. 12/3 실제 BRIDGE의 국내 BIC-K 26K02·26K07 세부공고에는 공모종료일자 12/31(KST)이 표시되지만 1차 개념제안 마감 연장인지, 후속 단계·운영 기간인지 설명이 없다. 12/6을 보수적 준비 기준으로 삼고 주최 측 확인 전 연장으로 간주하지 않는다.",
           "government_funding": "",
           "private_contribution": "공식 보도자료에 기업/기관 부담금 조건 미공개",
           "consortium": "",
@@ -3685,7 +3784,7 @@
           "title": "LG Energy Solution Battery Innovation Contest 2026 — Thematic / Open Topic",
           "summary": "Battery joint-research call for universities and research institutions in Korea and worldwide. Offers industry-driven Thematic and researcher-led Open Topic proposals, including AI and BMS. Stage one takes a concise concept proposal; only shortlisted teams submit a full proposal.",
           "eligibility": "Universities and research institutions worldwide, including Korea. Review BRIDGE guidelines for KAIST institutional/PI eligibility, duplicate applications, and IP conditions.",
-          "amount": "Project-specific funding and research duration are not disclosed in the official press release. Confirm R&D funding and collaboration terms after selection.",
+          "amount": "The umbrella announcement does not publish award size. Live domestic BIC-K Open Topic26K02 and BMS26K07 each show an expected KRW100,000,000 for April1,2027–March31,2028 (12months). This is an expected amount, not a guaranteed award or a verified common amount for all tracks.",
           "duration": "",
           "requirements": [
             "Select a current BRIDGE Thematic topic or Open Topic.",
@@ -3693,8 +3792,8 @@
             "Submit a Full Proposal if shortlisted.",
             "Check funding, schedule, IP, disclosure conditions, and KAIST procedures."
           ],
-          "next_action": "Obtain AI/BMS topic details and the Concept Proposal form from BRIDGE; assess links with the lab's time-series, uncertainty, and data-efficiency research.",
-          "deadline_note": "The official LG announcement publishes only the December 6 date. Confirm the closing time and server time zone in BRIDGE.",
+          "next_action": "Prepare the concept proposal by December6. KAIST should review the domestic BIC-K route and first clarify how the December31 portal end date relates to the December6 announcement, as well as the actual RFP, template, funding and IP terms.",
+          "deadline_note": "Retain the existing December6 date from the official2026 umbrella announcement. On December3 the live domestic BIC-K26K02/26K07 details display a December31 end date in KST, without explaining whether it extends initial concept proposals or concerns later-stage/operational timing. Use December6 as the conservative preparation target until clarified.",
           "government_funding": "",
           "private_contribution": "Company/institution contribution conditions are not disclosed in the official press release.",
           "consortium": "",
@@ -3710,7 +3809,19 @@
           ],
           "sponsor": "LG Energy Solution"
         }
-      }
+      },
+      "checked_at": "2026-12-03",
+      "deadline_risk": {
+        "status": "primary_source_discrepancy",
+        "announcement_deadline": "2026-12-06",
+        "portal_end_date": "2026-12-31",
+        "portal_end_date_label": "공모종료일자",
+        "portal_timezone": "Asia/Seoul",
+        "initial_stage_extension_verified": false,
+        "conservative_action_date": "2026-12-06",
+        "notes": "No statement connecting the portal date to an extension of the first-stage concept-proposal deadline was visible."
+      },
+      "ingest_action": "update_existing_preserve_workflow"
     },
     {
       "id": "oracle-research-cloud-starter-rolling",
@@ -4158,7 +4269,10 @@
           "work_authorization": "US work eligibility and immigration sponsorship are unverified. Eligibility for non-US nationals or visa sponsorship is not guaranteed.",
           "career_level": "PhD Early Career; official portal level Mid"
         }
-      }
+      },
+      "work_country_codes": [
+        "US"
+      ]
     },
     {
       "id": "google-infrastructure-phd-2027-84680705375642310",
@@ -4278,7 +4392,10 @@
           "work_authorization": "US work eligibility and immigration sponsorship are unverified. Eligibility for non-US nationals or visa sponsorship is not guaranteed.",
           "career_level": "PhD Early Career; official portal level Mid"
         }
-      }
+      },
+      "work_country_codes": [
+        "US"
+      ]
     },
     {
       "id": "msr-aiei-cohort-4-2026",
@@ -5489,7 +5606,7 @@
       "country": "국내",
       "opportunity_type": "internship",
       "eligibility_status": "verify",
-      "curation_override": "review",
+      "curation_override": "exclude",
       "deadline_timezone": "Asia/Seoul",
       "deadline_precision": "time",
       "translations": {
@@ -5536,7 +5653,15 @@
       },
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
-      "support_kind": null
+      "support_kind": null,
+      "work_country_codes": [
+        "KR"
+      ],
+      "career_policy_excluded": true,
+      "exclusion_reason": {
+        "ko": "사용자 요청: 인턴·취업은 미국 근무 포지션만 유지",
+        "en": "User preference: retain US employment and internship positions only"
+      }
     },
     {
       "id": "adobe-university-collaboration-gifts",
@@ -5755,7 +5880,15 @@
           "status": "review",
           "finding": "외부 집계와 공식 학생 허브에서 ML 인턴 공고 단서를 찾았다. 그러나 현재 개별 URL을 일반 Chrome으로 열면 직무 본문과 지원 버튼 없이 인재풀 안내만 표시된다. 접수 가능 여부, 현행 자격·보수·마감을 확정하지 못해 검토함에만 보관한다."
         }
-      ]
+      ],
+      "work_country_codes": [],
+      "curation_override": "exclude",
+      "automatic_assignment_allowed": false,
+      "career_policy_excluded": true,
+      "exclusion_reason": {
+        "ko": "사용자 요청: 인턴·취업은 미국 근무 포지션만 유지",
+        "en": "User preference: retain US employment and internship positions only"
+      }
     },
     {
       "id": "anthropic-ai-for-science-standard-rolling",
@@ -8338,6 +8471,9 @@
         "NLP",
         "computer vision",
         "multimodal"
+      ],
+      "work_country_codes": [
+        "US"
       ]
     },
     {
@@ -8453,7 +8589,18 @@
         "agent memory",
         "RAG",
         "multimodal"
-      ]
+      ],
+      "work_country_codes": [
+        "IL"
+      ],
+      "curation_override": "exclude",
+      "main_feed_eligible": false,
+      "automatic_assignment_allowed": false,
+      "career_policy_excluded": true,
+      "exclusion_reason": {
+        "ko": "사용자 요청: 인턴·취업은 미국 근무 포지션만 유지",
+        "en": "User preference: retain US employment and internship positions only"
+      }
     },
     {
       "id": "amazon-science-intern-10574920",
@@ -8572,7 +8719,18 @@
         "NLP",
         "optimization",
         "search"
-      ]
+      ],
+      "work_country_codes": [
+        "LU"
+      ],
+      "curation_override": "exclude",
+      "main_feed_eligible": false,
+      "automatic_assignment_allowed": false,
+      "career_policy_excluded": true,
+      "exclusion_reason": {
+        "ko": "사용자 요청: 인턴·취업은 미국 근무 포지션만 유지",
+        "en": "User preference: retain US employment and internship positions only"
+      }
     },
     {
       "id": "amazon-science-intern-10564597",
@@ -8691,6 +8849,9 @@
         "LLM",
         "causal inference",
         "time series"
+      ],
+      "work_country_codes": [
+        "US"
       ]
     },
     {
@@ -9277,7 +9438,7 @@
       "deadline_timezone": null,
       "eligibility_status": "verify",
       "main_feed_eligible": false,
-      "curation_override": "review",
+      "curation_override": "exclude",
       "automatic_assignment_allowed": false,
       "current_application_verified": false,
       "first_seen": "2026-12-03",
@@ -9368,7 +9529,13 @@
         "최적화",
         "행렬·텐서",
         "양자 계산"
-      ]
+      ],
+      "work_country_codes": [],
+      "career_policy_excluded": true,
+      "exclusion_reason": {
+        "ko": "사용자 요청: 인턴·취업은 미국 근무 포지션만 유지",
+        "en": "User preference: retain US employment and internship positions only"
+      }
     },
     {
       "id": "imc-phd-fellowship-2027-monitor",
@@ -9509,10 +9676,10 @@
       "source_id": "anthropic-fellows-5183051008",
       "translations": {
         "ko": {
-          "title": "Anthropic Fellows · ML Systems & Reinforcement Learning · 2027년 1월 코호트",
-          "summary": "4개월 전일제 유급 연구 펠로십으로 ML 시스템·가속기 백엔드·분산 인프라·LLM/RL 연구를 수행합니다. 개별 Greenhouse 공고는 2027년 1월 시작 예정 코호트를 상시 접수하며 실제 CV·지원동기 양식을 제공합니다. 미국·영국·캐나다 체류와 독립적 취업허가가 필요해 해당 학생의 자격을 먼저 확인해야 합니다.",
-          "eligibility": "Python과 강한 기술 배경, 전일제 4개월 연구 가능. 프로그램 기간 미국·영국·캐나다 내 거주 및 해당 국가의 전일제 취업허가 필요. 펠로십 비자 후원 없음. 페이지 하단 정규직 비자 정책은 펠로십에 적용되지 않음.",
-          "amount": "주당 USD 4,615 / GBP 3,440 / CAD 6,470 / EUR 4,110 + 국가별 복리후생. 별도 연산자원 약 USD 15,000/월 및 연구비. 4개월 개인 연구 보수이며 랩 지원금·정규직 보장 아님.",
+          "title": "Anthropic Fellows · ML Systems & Reinforcement Learning · 2027년 1월 코호트 · 미국 포지션",
+          "summary": "4개월 전일제 유급 ML 시스템·강화학습 연구 펠로십입니다. 가속기 백엔드·분산 인프라·LLM/RL 연구를 수행하며 2027년 1월 코호트를 상시 접수합니다. 이 기록은 미국 내 근무 선택지만 다룹니다. 미국 거주·독립적인 전일제 취업허가가 필요하며 펠로십 비자 후원은 없습니다.",
+          "eligibility": "미국 거주 및 미국 내 독립적인 전일제 취업허가, 4개월 전일제 참여 가능 여부를 확인해야 합니다. 펠로십은 비자를 후원하지 않습니다. 원공고 하단의 정규직 비자 정책은 적용되지 않습니다.",
+          "amount": "미국 포지션 주당 USD 4,615 + 해당 복리후생. 별도 연산자원 약 USD 15,000/월 및 연구비. 개인 연구 보수이며 연구실 지원금·정규직 보장이 아닙니다.",
           "duration": "4개월 전일제(주 40시간), 2027년 1월 시작 예정. 예외 시작일·기간은 개별 협의.",
           "requirements": [
             "CV/이력서, 홈페이지·논문·GitHub 링크(해당 시)",
@@ -9520,7 +9687,7 @@
             "지원 동기(통상200–400단어),선택적 주요 성과",
             "기술 평가·면접,추후 추천인 요청 가능; 지원자AI사용지침 확인"
           ],
-          "next_action": "ML 시스템·가속기 백엔드·LLM/RL 연구 학생의 연구 접점을 확인하고, 미국·영국·캐나다 체류·전일제 취업허가와 4개월 참여 가능 여부를 먼저 확인합니다. 한국 원격 참여나 비자 후원을 가정하지 않습니다.",
+          "next_action": "연구 접점이 있는 학생의 미국 내 근무·전일제 취업허가와 4개월 참여 가능 여부를 먼저 확인합니다. 미국 외 근무는 이 목록에서 추진하지 않습니다.",
           "deadline_note": "상시 심사,고정 마감 미공개.2027년1월 코호트 시작 예정이며 조기충원 가능성은 임의 추정하지 않음.",
           "topics": [
             "ML systems",
@@ -9529,13 +9696,14 @@
             "HPC",
             "LLM",
             "강화학습"
-          ]
+          ],
+          "location": "미국 내 근무 선택지"
         },
         "en": {
-          "title": "Anthropic Fellows · ML Systems & Reinforcement Learning · January 2027 Cohort",
-          "summary": "Four months of paid full-time research on ML systems, accelerator backends, distributed infrastructure and LLM/RL. The dedicated Greenhouse role is accepting rolling applications for a cohort expected in January 2027 and exposes a CV/motivation form. Residence and independent full-time work authorization in the US, UK or Canada must be checked individually.",
-          "eligibility": "Python fluency, strong technical background and full-time availability. Must be in the US, UK or Canada with full-time work authorization during the program; no fellowship visa sponsorship. The full-time-employee visa policy lower on the page does not apply.",
-          "amount": "Weekly USD4,615 / GBP3,440 / CAD6,470 / EUR4,110 plus country-specific benefits. Separate compute funding about USD15,000/month and research expenses. Individual four-month compensation, not a lab grant or guaranteed permanent job.",
+          "title": "Anthropic Fellows · ML Systems & Reinforcement Learning · January 2027 Cohort · US position",
+          "summary": "Four months of paid full-time research on ML systems, accelerator backends, distributed infrastructure and LLM/RL. Rolling applications for an expected January 2027 cohort. This record tracks US work locations only. US residence and independent full-time work authorization are required; no fellowship visa sponsorship.",
+          "eligibility": "Confirm US residence, independent full-time US work authorization and four-month availability. The fellowship does not sponsor visas; the ordinary employment policy lower on the source page does not apply.",
+          "amount": "US position: USD 4,615 per week plus applicable benefits. Separate compute funding around USD 15,000/month and research expenses. Individual compensation, not a lab grant or guaranteed permanent role.",
           "duration": "Four months, 40 hours per week; expected January 2027 start. Timing exceptions are considered case by case.",
           "requirements": [
             "CV/resume; relevant website,publication and GitHub links.",
@@ -9543,7 +9711,7 @@
             "Motivation response,typically200–400words; optional accomplishments.",
             "Assessments/interviews; references may be requested; review candidate AI-use guidelines."
           ],
-          "next_action": "Match students working on ML systems, accelerator backends or LLM/RL, then confirm residence, independent full-time work authorization in the US, UK or Canada, and four-month availability. Do not assume participation from Korea or visa sponsorship.",
+          "next_action": "Confirm research fit, US residence/work location, independent full-time US work authorization and four-month availability before considering participation.",
           "deadline_note": "Rolling review,no fixed deadline published; January2027cohortexpected.",
           "topics": [
             "ML systems",
@@ -9552,19 +9720,20 @@
             "HPC",
             "LLMs",
             "reinforcement learning"
-          ]
+          ],
+          "location": "US work locations only"
         }
       },
       "fit_reasons": {
         "ko": [
           "가속기 워크로드 시뮬레이터·여러 하드웨어 백엔드·분산 HPC가 공고에 직접 명시됩니다.",
           "효율적 모델 학습·추론과 LLM/RL 환경·파이프라인을 실제 연구 프로젝트로 연결할 수 있습니다.",
-          "취업허가·국가 체류·전일제 가용성은 개인별 확인이 필요하며 한국 원격 참여를 가정하지 않습니다."
+          "미국 내 근무·전일제 취업허가·4개월 가용성은 개인별 확인이 필요하며 한국 원격 참여를 가정하지 않습니다."
         ],
         "en": [
           "The role explicitly lists accelerator-workload simulators, hardware backends and distributed HPC.",
           "Efficient training/inference and LLM/RL pipelines align with concrete research projects.",
-          "Verify each applicant’s authorization,residence and availability; do not assume remote participation from Korea."
+          "Verify US work location, full-time authorization and four-month availability individually; do not assume participation from Korea."
         ]
       },
       "evidence": [
@@ -9579,10 +9748,10 @@
           "label": "Dedicated rolling fellowship application form"
         }
       ],
-      "title": "Anthropic Fellows · ML Systems & Reinforcement Learning · 2027년 1월 코호트",
-      "summary": "4개월 전일제 유급 연구 펠로십으로 ML 시스템·가속기 백엔드·분산 인프라·LLM/RL 연구를 수행합니다. 개별 Greenhouse 공고는 2027년 1월 시작 예정 코호트를 상시 접수하며 실제 CV·지원동기 양식을 제공합니다. 미국·영국·캐나다 체류와 독립적 취업허가가 필요해 해당 학생의 자격을 먼저 확인해야 합니다.",
-      "eligibility": "Python과 강한 기술 배경, 전일제 4개월 연구 가능. 프로그램 기간 미국·영국·캐나다 내 거주 및 해당 국가의 전일제 취업허가 필요. 펠로십 비자 후원 없음. 페이지 하단 정규직 비자 정책은 펠로십에 적용되지 않음.",
-      "amount": "주당 USD 4,615 / GBP 3,440 / CAD 6,470 / EUR 4,110 + 국가별 복리후생. 별도 연산자원 약 USD 15,000/월 및 연구비. 4개월 개인 연구 보수이며 랩 지원금·정규직 보장 아님.",
+      "title": "Anthropic Fellows · ML Systems & Reinforcement Learning · 2027년 1월 코호트 · 미국 포지션",
+      "summary": "4개월 전일제 유급 ML 시스템·강화학습 연구 펠로십입니다. 가속기 백엔드·분산 인프라·LLM/RL 연구를 수행하며 2027년 1월 코호트를 상시 접수합니다. 이 기록은 미국 내 근무 선택지만 다룹니다. 미국 거주·독립적인 전일제 취업허가가 필요하며 펠로십 비자 후원은 없습니다.",
+      "eligibility": "미국 거주 및 미국 내 독립적인 전일제 취업허가, 4개월 전일제 참여 가능 여부를 확인해야 합니다. 펠로십은 비자를 후원하지 않습니다. 원공고 하단의 정규직 비자 정책은 적용되지 않습니다.",
+      "amount": "미국 포지션 주당 USD 4,615 + 해당 복리후생. 별도 연산자원 약 USD 15,000/월 및 연구비. 개인 연구 보수이며 연구실 지원금·정규직 보장이 아닙니다.",
       "duration": "4개월 전일제(주 40시간), 2027년 1월 시작 예정. 예외 시작일·기간은 개별 협의.",
       "requirements": [
         "CV/이력서, 홈페이지·논문·GitHub 링크(해당 시)",
@@ -9590,7 +9759,7 @@
         "지원 동기(통상200–400단어),선택적 주요 성과",
         "기술 평가·면접,추후 추천인 요청 가능; 지원자AI사용지침 확인"
       ],
-      "next_action": "ML 시스템·가속기 백엔드·LLM/RL 연구 학생의 연구 접점을 확인하고, 미국·영국·캐나다 체류·전일제 취업허가와 4개월 참여 가능 여부를 먼저 확인합니다. 한국 원격 참여나 비자 후원을 가정하지 않습니다.",
+      "next_action": "연구 접점이 있는 학생의 미국 내 근무·전일제 취업허가와 4개월 참여 가능 여부를 먼저 확인합니다. 미국 외 근무는 이 목록에서 추진하지 않습니다.",
       "deadline_note": "상시 심사,고정 마감 미공개.2027년1월 코호트 시작 예정이며 조기충원 가능성은 임의 추정하지 않음.",
       "topics": [
         "ML systems",
@@ -9599,7 +9768,16 @@
         "HPC",
         "LLM",
         "강화학습"
-      ]
+      ],
+      "work_country_codes": [
+        "US"
+      ],
+      "official_work_country_codes": [
+        "US",
+        "UK",
+        "CA"
+      ],
+      "location": "미국 내 근무 선택지"
     },
     {
       "country": "해외",
@@ -9632,10 +9810,10 @@
       "source_id": "anthropic-fellows-5183053008",
       "translations": {
         "ko": {
-          "title": "Anthropic Institute Fellows · Economics & Policy · 2027년1월 코호트",
-          "summary": "AI의 노동시장·미래업무·사회 영향과 모델평가를 연구하는 4개월 전일제 유급 펠로십입니다. 개별 Greenhouse 신청 양식이 상시 접수 중이며 2027년1월 시작을 예상합니다. 전일제 연구와 미국·영국·캐나다 체류·취업허가가 필요하므로 검토함에서 학생별 자격을 확인합니다.",
-          "eligibility": "Python·실증 연구 역량,경제·정책 연구 관심,전일제4개월 가능.미국·영국·캐나다 내 체류 및 독립적 전일제 취업허가 필요,펠로십 비자후원 없음.",
-          "amount": "주당 USD4,615 / GBP3,440 / CAD6,470 / EUR4,110 + 국가별 혜택; 연산·연구비 별도(이 트랙의 수치 미공개).",
+          "title": "Anthropic Institute Fellows · Economics & Policy · 2027년1월 코호트 · 미국 포지션",
+          "summary": "4개월 전일제 Economics & Policy 연구 펠로십의 미국 근무 선택지입니다. AI와 일·기술 형성·평가 연구를 다루며 미국 거주와 독립적인 전일제 취업허가가 필요합니다. 펠로십 비자 후원은 없습니다.",
+          "eligibility": "미국 거주 및 미국 내 독립적인 전일제 취업허가, 4개월 전일제 참여 가능 여부를 확인해야 합니다. 펠로십은 비자를 후원하지 않습니다. 원공고 하단의 정규직 비자 정책은 적용되지 않습니다.",
+          "amount": "미국 포지션 주당 USD 4,615 + 해당 복리후생. 연구 비용은 해당 트랙 원문·선정 조건 확인. 개인 연구 보수이며 연구실 지원금·정규직 보장이 아닙니다.",
           "duration": "4개월 전일제,2027년1월 시작예정;예외는개별협의.",
           "requirements": [
             "CV와 연구·기술 전문성을 보여주는 writing sample",
@@ -9643,7 +9821,7 @@
             "프로그램 취업허가·물류 요건 및 지원자AI사용정책 확인",
             "평가·면접,추천인 요청 가능"
           ],
-          "next_action": "인간-AI협업·업무 재설계·평가 연구 관심과 실증방법 역량이 있는 후보의 가용성·취업허가를 확인합니다.",
+          "next_action": "연구 접점이 있는 학생의 미국 내 근무·전일제 취업허가와 4개월 참여 가능 여부를 먼저 확인합니다. 미국 외 근무는 이 목록에서 추진하지 않습니다.",
           "deadline_note": "상시 심사,고정마감미공개;2027년1월 코호트예정.",
           "topics": [
             "인간-AI협업",
@@ -9651,13 +9829,14 @@
             "AI평가",
             "AI정책",
             "실증연구"
-          ]
+          ],
+          "location": "미국 내 근무 선택지"
         },
         "en": {
-          "title": "Anthropic Institute Fellows · Economics & Policy · January2027Cohort",
-          "summary": "Four months of paid full-time research on AI’s labor-market,social,future-of-work and evaluation impacts. The dedicated Greenhouse form is accepting rolling applications for an expected January2027start. Keep for individual review of methods,residence and work authorization.",
-          "eligibility": "Python,empirical-research skills,economics/policy interest and full-timeavailability. Residence and independent full-time work authorization in the US,UK orCanada; no fellowship visa sponsorship.",
-          "amount": "WeeklyUSD4,615/GBP3,440/CAD6,470/EUR4,110 plus country-specific benefits; separate compute/research support without a published amount for this track.",
+          "title": "Anthropic Institute Fellows · Economics & Policy · January2027Cohort · US position",
+          "summary": "The US work option of a four-month full-time Economics & Policy research fellowship on AI, work, skills and evaluation. US residence and independent full-time work authorization are required; no fellowship visa sponsorship.",
+          "eligibility": "Confirm US residence, independent full-time US work authorization and four-month availability. The fellowship does not sponsor visas; the ordinary employment policy lower on the source page does not apply.",
+          "amount": "US position: USD 4,615 per week plus applicable benefits. Confirm track-specific research expenses. Individual compensation, not a lab grant or guaranteed permanent role.",
           "duration": "Fourmonths full-time,expectedJanuary2027start; exceptionsbyagreement.",
           "requirements": [
             "CV and writing sample showing research/technical expertise.",
@@ -9665,7 +9844,7 @@
             "Confirm logistics,workauthorization and candidateAIpolicy.",
             "Assessments/interviews; references may be requested."
           ],
-          "next_action": "Review candidates with human-AIcollaboration,evaluation or empirical-future-of-work interests for methods,availability and authorization.",
+          "next_action": "Confirm research fit, US residence/work location, independent full-time US work authorization and four-month availability before considering participation.",
           "deadline_note": "Rollingreview; no fixed deadline published; expectedJanuary2027cohort.",
           "topics": [
             "human-AIcollaboration",
@@ -9673,17 +9852,18 @@
             "AIevaluation",
             "AIpolicy",
             "empiricalresearch"
-          ]
+          ],
+          "location": "US work locations only"
         }
       },
       "fit_reasons": {
         "ko": [
           "AI가 기술 형성·업무·노동시장에 미치는 영향과 연구실 에이전트 평가의 응용 접점을 검토할 수 있습니다.",
-          "기술적 AI 연구비가 아니라 경제·정책 중심 전일제 연구직이며 해당방법론과 근무자격 확인이 필요합니다."
+          "미국 내 근무·전일제 취업허가·4개월 가용성은 개인별 확인이 필요하며 한국 원격 참여를 가정하지 않습니다."
         ],
         "en": [
           "AI’s effects on skills,work and labor markets can connect to applied agent evaluation.",
-          "This is economics/policy full-time employment, not a technical AI grant; verify methods and employment eligibility."
+          "Verify US work location, full-time authorization and four-month availability individually; do not assume participation from Korea."
         ]
       },
       "evidence": [
@@ -9698,10 +9878,10 @@
           "label": "Dedicated rolling fellowship application form"
         }
       ],
-      "title": "Anthropic Institute Fellows · Economics & Policy · 2027년1월 코호트",
-      "summary": "AI의 노동시장·미래업무·사회 영향과 모델평가를 연구하는 4개월 전일제 유급 펠로십입니다. 개별 Greenhouse 신청 양식이 상시 접수 중이며 2027년1월 시작을 예상합니다. 전일제 연구와 미국·영국·캐나다 체류·취업허가가 필요하므로 검토함에서 학생별 자격을 확인합니다.",
-      "eligibility": "Python·실증 연구 역량,경제·정책 연구 관심,전일제4개월 가능.미국·영국·캐나다 내 체류 및 독립적 전일제 취업허가 필요,펠로십 비자후원 없음.",
-      "amount": "주당 USD4,615 / GBP3,440 / CAD6,470 / EUR4,110 + 국가별 혜택; 연산·연구비 별도(이 트랙의 수치 미공개).",
+      "title": "Anthropic Institute Fellows · Economics & Policy · 2027년1월 코호트 · 미국 포지션",
+      "summary": "4개월 전일제 Economics & Policy 연구 펠로십의 미국 근무 선택지입니다. AI와 일·기술 형성·평가 연구를 다루며 미국 거주와 독립적인 전일제 취업허가가 필요합니다. 펠로십 비자 후원은 없습니다.",
+      "eligibility": "미국 거주 및 미국 내 독립적인 전일제 취업허가, 4개월 전일제 참여 가능 여부를 확인해야 합니다. 펠로십은 비자를 후원하지 않습니다. 원공고 하단의 정규직 비자 정책은 적용되지 않습니다.",
+      "amount": "미국 포지션 주당 USD 4,615 + 해당 복리후생. 연구 비용은 해당 트랙 원문·선정 조건 확인. 개인 연구 보수이며 연구실 지원금·정규직 보장이 아닙니다.",
       "duration": "4개월 전일제,2027년1월 시작예정;예외는개별협의.",
       "requirements": [
         "CV와 연구·기술 전문성을 보여주는 writing sample",
@@ -9709,7 +9889,7 @@
         "프로그램 취업허가·물류 요건 및 지원자AI사용정책 확인",
         "평가·면접,추천인 요청 가능"
       ],
-      "next_action": "인간-AI협업·업무 재설계·평가 연구 관심과 실증방법 역량이 있는 후보의 가용성·취업허가를 확인합니다.",
+      "next_action": "연구 접점이 있는 학생의 미국 내 근무·전일제 취업허가와 4개월 참여 가능 여부를 먼저 확인합니다. 미국 외 근무는 이 목록에서 추진하지 않습니다.",
       "deadline_note": "상시 심사,고정마감미공개;2027년1월 코호트예정.",
       "topics": [
         "인간-AI협업",
@@ -9717,7 +9897,704 @@
         "AI평가",
         "AI정책",
         "실증연구"
-      ]
+      ],
+      "work_country_codes": [
+        "US"
+      ],
+      "official_work_country_codes": [
+        "US",
+        "UK",
+        "CA"
+      ],
+      "location": "미국 내 근무 선택지"
+    },
+    {
+      "id": "lges-bic-k-26k02-open-topic",
+      "sponsor": "LG에너지솔루션",
+      "country": "KR",
+      "category": "기업 산학",
+      "official_url": "https://bridge.lgensol.com/contest/status/CM00000313",
+      "official_application_url": "https://bridge.lgensol.com/contest/status/CM00000313",
+      "source_id": "corp-lges",
+      "status": "open",
+      "deadline": "2026-12-06",
+      "deadline_timezone": "Asia/Seoul",
+      "deadline_precision": "date",
+      "opportunity_type": "industry_research",
+      "support_kind": "research_funding_and_joint_research",
+      "eligibility_status": "verify",
+      "curation_override": "review",
+      "main_feed_eligible": false,
+      "recommendation": "review",
+      "checked_at": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "program_family_id": "kr-lges-bic-2026",
+      "parent_opportunity_id": "kr-lges-bic-2026",
+      "relationship_type": "verified_portal_subcall_not_new_program",
+      "portal_call_number": "26K02",
+      "portal_start_date": "2026-10-29",
+      "portal_end_date": "2026-12-31",
+      "portal_end_date_label": "공모종료일자",
+      "expected_amount_value": 100000000,
+      "expected_amount_currency": "KRW",
+      "amount_is_expected": true,
+      "project_start": "2027-04-01",
+      "project_end": "2028-03-31",
+      "translations": {
+        "ko": {
+          "eligibility": "공개 프로그램 안내상 국내 소재 대학·연구기관 소속 연구자는 BIC-K 대상이고 기업 소속 연구자는 제외한다. KAIST 기관 범주는 부합한다. 개별 PI 제한·중복지원·IP·교내 계약 절차는 실제 요강 확인 필요.",
+          "amount": "예상금액 KRW100,000,000(1억원) 표시. 확정 지급액·선정 보장 아님; 간접비·부담금·계약 조건 미공개.",
+          "duration": "2027-04-01~2028-03-31, 12개월(공개 포털 계획)",
+          "deadline_note": "12/3 실제 세부공고의 공모종료일자는 2026-12-31(KST). 전체 BIC 모집 보도자료의 1차 접수는12/6이다. 최초 개념제안 마감 연장 여부가 확인되지 않아 이 레코드는 보수적12/6을 표시하고 검토함에 둔다.",
+          "requirements": [
+            "국내 대학·연구기관 연구자로 BIC-K 경로 선택; 기업 소속 제외",
+            "국가·산학과제와 중복되지 않는 독창적 배터리 연구 제안",
+            "일반 BIC 안내: 1차 시스템 연구제안서2페이지 이내, 2차 제공 양식 연구계획서20페이지 이내; 이번 트랙 실제 서식·질문 미확보",
+            "12/6 보도자료와12/31 포털 공모종료일자의 관계 및 최초 접수 마감 확인",
+            "선정 후 수행계획·연구비·간접비·IP·논문공개·기관 계약 조건 확인"
+          ],
+          "title": "LG에너지솔루션 BIC-K 26K02 · 국내 대학 자유 주제",
+          "sponsor": "LG에너지솔루션",
+          "summary": "국내 대학·연구기관용 자유 주제 세부공고를 실제 BRIDGE에서 확인했다. 예상금액1억원, 2027년4월부터12개월 계획이다. AI를 배터리 문제에 연결할 수 있지만 연구실의 범용 AI 제안 자체가 선정 대상이라고 단정할 수 없다. 포털12/31과 전체공지12/6의 접수일 차이를 확인해야 한다.",
+          "next_action": "12/6을 준비 목표로 두고 해당 국내 트랙의 실제 RFP·초기 제안서 화면과 마감을 확인한다. 배터리 도메인 공동연구자와 구체적 문제·데이터·평가지표를 구성한다.",
+          "topics": [
+            "battery",
+            "ai-for-science",
+            "data-efficiency",
+            "uncertainty",
+            "optimization"
+          ]
+        },
+        "en": {
+          "eligibility": "The public program page assigns researchers at Korea-based universities/research institutions to BIC-K and excludes company-affiliated researchers. KAIST matches the institutional category. Individual PI rules, duplicate funding, IP and KAIST contract procedures still need the actual guidelines.",
+          "amount": "Expected amount displayed: KRW100,000,000. This is not a guaranteed award; overheads, contributions and contract terms are not published.",
+          "duration": "April1,2027–March31,2028; 12months (public portal plan)",
+          "deadline_note": "On December3 the live track displays December31,2026 as its end date in KST, while the2026 umbrella announcement gives December6 for proposal intake. An extension of the initial concept deadline is unverified; this record conservatively displays December6 and remains in review.",
+          "requirements": [
+            "Select BIC-K as a researcher at a Korea-based university/research institution; company staff are excluded.",
+            "Propose original battery research without overlapping government or industry projects.",
+            "Generic BIC guidance: initial system proposal within2pages, second-stage supplied-plan template within20pages. The actual questions/template for this track were not obtained.",
+            "Clarify the December6 announcement versus December31 portal end date and the initial-stage deadline.",
+            "Confirm the execution plan, funding, overheads, IP, publication and institutional contract terms."
+          ],
+          "title": "LG Energy Solution BIC-K26K02 · Korea-based University Open Topic",
+          "sponsor": "LG Energy Solution",
+          "summary": "Live BRIDGE domestic open-topic subcall for Korea-based universities/research institutions. It displays an expected KRW100million and a12-month project from April2027. AI must address a concrete battery problem; a generic AI proposal is not automatically in scope. Clarify December31 on the portal versus December6 in the umbrella call.",
+          "next_action": "Use December6 as the preparation target; verify this domestic track’s actual RFP, initial proposal fields and deadline. Develop the problem, data and evaluation plan with a battery-domain collaborator.",
+          "topics": [
+            "battery",
+            "ai-for-science",
+            "data-efficiency",
+            "uncertainty",
+            "optimization"
+          ]
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://bridge.lgensol.com/contest/status/CM00000313",
+          "label": "실제 공개 공고: 번호·BIC-K·예상금액·과제기간·공모종료일자·공모진행중 확인",
+          "checked_at": "2026-12-03",
+          "method": "normal_browser_public_detail_read"
+        },
+        {
+          "url": "https://bridge.lgensol.com/bridge/contest/bic",
+          "label": "BIC-K 국내 기관 자격 및 일반 제안2페이지/계획20페이지 안내",
+          "checked_at": "2026-12-03",
+          "method": "normal_browser_public_program_read"
+        },
+        {
+          "url": "https://lgcorp.com/media/release/30734",
+          "label": "동일2026 BIC 전체 공지: 개념제안 접수12/6, AI·BMS 포함",
+          "checked_at": "2026-12-03",
+          "method": "official_web_read"
+        }
+      ],
+      "materials": [
+        {
+          "title": "해당 BIC-K 공개 세부공고",
+          "url": "https://bridge.lgensol.com/contest/status/CM00000313",
+          "kind": "announcement",
+          "access_status": "verified"
+        },
+        {
+          "title": "공개 BIC 자격·일반 절차 안내",
+          "url": "https://bridge.lgensol.com/bridge/contest/bic",
+          "kind": "guidelines",
+          "access_status": "verified"
+        }
+      ],
+      "proposal_format": {
+        "status": "needs_review",
+        "source_url": "https://bridge.lgensol.com/bridge/contest/bic",
+        "sections": [],
+        "page_limit": 2,
+        "notes": "공개 일반 프로그램 안내는 1차 시스템 제안2페이지/2차 제공양식20페이지. 실제 해당 트랙 편집 폼·질문·템플릿·첨부자료는 확보하지 않았고 작성 버튼을 누르지 않았다. 일반 절차를 이번 회차의 확정 서식으로 간주하지 않는다.",
+        "evidence": [
+          {
+            "url": "https://bridge.lgensol.com/bridge/contest/bic",
+            "label": "일반 BIC 공개 절차의 페이지 제한",
+            "checked_at": "2026-12-03",
+            "method": "normal_browser_public_program_read"
+          }
+        ]
+      },
+      "application_verification": {
+        "status": "verified_open_public_metadata_only",
+        "current_application_verified": false,
+        "checked_at": "2026-12-03",
+        "method": "normal_browser_public_detail_read_no_login_no_draft_no_submission",
+        "final_url": "https://bridge.lgensol.com/contest/status/CM00000313",
+        "limitation": "Public detail is marked open and has a proposal-writing button, but the editable application and actual RFP were not opened. Initial-stage timing conflicts with the umbrella announcement."
+      },
+      "deadline_risk": {
+        "status": "primary_source_discrepancy",
+        "announcement_deadline": "2026-12-06",
+        "portal_end_date": "2026-12-31",
+        "portal_end_date_label": "공모종료일자",
+        "portal_timezone": "Asia/Seoul",
+        "initial_stage_extension_verified": false,
+        "conservative_action_date": "2026-12-06",
+        "notes": "No statement connecting the portal date to an extension of the first-stage concept-proposal deadline was visible."
+      },
+      "ingest_action": "create_distinct_subcall_review",
+      "eligibility": "공개 프로그램 안내상 국내 소재 대학·연구기관 소속 연구자는 BIC-K 대상이고 기업 소속 연구자는 제외한다. KAIST 기관 범주는 부합한다. 개별 PI 제한·중복지원·IP·교내 계약 절차는 실제 요강 확인 필요.",
+      "amount": "예상금액 KRW100,000,000(1억원) 표시. 확정 지급액·선정 보장 아님; 간접비·부담금·계약 조건 미공개.",
+      "duration": "2027-04-01~2028-03-31, 12개월(공개 포털 계획)",
+      "deadline_note": "12/3 실제 세부공고의 공모종료일자는 2026-12-31(KST). 전체 BIC 모집 보도자료의 1차 접수는12/6이다. 최초 개념제안 마감 연장 여부가 확인되지 않아 이 레코드는 보수적12/6을 표시하고 검토함에 둔다.",
+      "requirements": [
+        "국내 대학·연구기관 연구자로 BIC-K 경로 선택; 기업 소속 제외",
+        "국가·산학과제와 중복되지 않는 독창적 배터리 연구 제안",
+        "일반 BIC 안내: 1차 시스템 연구제안서2페이지 이내, 2차 제공 양식 연구계획서20페이지 이내; 이번 트랙 실제 서식·질문 미확보",
+        "12/6 보도자료와12/31 포털 공모종료일자의 관계 및 최초 접수 마감 확인",
+        "선정 후 수행계획·연구비·간접비·IP·논문공개·기관 계약 조건 확인"
+      ],
+      "title": "LG에너지솔루션 BIC-K 26K02 · 국내 대학 자유 주제",
+      "summary": "국내 대학·연구기관용 자유 주제 세부공고를 실제 BRIDGE에서 확인했다. 예상금액1억원, 2027년4월부터12개월 계획이다. AI를 배터리 문제에 연결할 수 있지만 연구실의 범용 AI 제안 자체가 선정 대상이라고 단정할 수 없다. 포털12/31과 전체공지12/6의 접수일 차이를 확인해야 한다.",
+      "next_action": "12/6을 준비 목표로 두고 해당 국내 트랙의 실제 RFP·초기 제안서 화면과 마감을 확인한다. 배터리 도메인 공동연구자와 구체적 문제·데이터·평가지표를 구성한다.",
+      "topics": [
+        "battery",
+        "ai-for-science",
+        "data-efficiency",
+        "uncertainty",
+        "optimization"
+      ],
+      "automatic_assignment_allowed": false,
+      "fit_reasons": {
+        "ko": [
+          "자유 주제로 데이터 효율·불확실성·과학 AI를 배터리 연구 문제에 연결할 여지가 있다.",
+          "공개 국내 트랙과1억원 예상금액이 확인돼 단순 협약·제품 소개보다 구체적이다.",
+          "배터리 데이터·도메인 협력과 초기 마감 확인이 필요해 검토함에 둔다."
+        ],
+        "en": [
+          "The open topic may connect data efficiency, uncertainty and scientific AI with battery problems.",
+          "A specific domestic university track and expected KRW100million are visible, beyond a generic partnership announcement.",
+          "Battery data, domain collaboration and initial-stage timing need confirmation, so keep it in review."
+        ]
+      }
+    },
+    {
+      "id": "lges-bic-k-26k07-bms",
+      "sponsor": "LG에너지솔루션",
+      "country": "KR",
+      "category": "기업 산학",
+      "official_url": "https://bridge.lgensol.com/contest/status/CM00000318",
+      "official_application_url": "https://bridge.lgensol.com/contest/status/CM00000318",
+      "source_id": "corp-lges",
+      "status": "open",
+      "deadline": "2026-12-06",
+      "deadline_timezone": "Asia/Seoul",
+      "deadline_precision": "date",
+      "opportunity_type": "industry_research",
+      "support_kind": "research_funding_and_joint_research",
+      "eligibility_status": "verify",
+      "curation_override": "review",
+      "main_feed_eligible": false,
+      "recommendation": "review",
+      "checked_at": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "program_family_id": "kr-lges-bic-2026",
+      "parent_opportunity_id": "kr-lges-bic-2026",
+      "relationship_type": "verified_portal_subcall_not_new_program",
+      "portal_call_number": "26K07",
+      "portal_start_date": "2026-10-29",
+      "portal_end_date": "2026-12-31",
+      "portal_end_date_label": "공모종료일자",
+      "expected_amount_value": 100000000,
+      "expected_amount_currency": "KRW",
+      "amount_is_expected": true,
+      "project_start": "2027-04-01",
+      "project_end": "2028-03-31",
+      "translations": {
+        "ko": {
+          "eligibility": "공개 프로그램 안내상 국내 소재 대학·연구기관 소속 연구자는 BIC-K 대상이고 기업 소속 연구자는 제외한다. KAIST 기관 범주는 부합한다. 개별 PI 제한·중복지원·IP·교내 계약 절차는 실제 요강 확인 필요.",
+          "amount": "예상금액 KRW100,000,000(1억원) 표시. 확정 지급액·선정 보장 아님; 간접비·부담금·계약 조건 미공개.",
+          "duration": "2027-04-01~2028-03-31, 12개월(공개 포털 계획)",
+          "deadline_note": "12/3 실제 세부공고의 공모종료일자는 2026-12-31(KST). 전체 BIC 모집 보도자료의 1차 접수는12/6이다. 최초 개념제안 마감 연장 여부가 확인되지 않아 이 레코드는 보수적12/6을 표시하고 검토함에 둔다.",
+          "requirements": [
+            "국내 대학·연구기관 연구자로 BIC-K 경로 선택; 기업 소속 제외",
+            "국가·산학과제와 중복되지 않는 독창적 배터리 연구 제안",
+            "일반 BIC 안내: 1차 시스템 연구제안서2페이지 이내, 2차 제공 양식 연구계획서20페이지 이내; 이번 트랙 실제 서식·질문 미확보",
+            "12/6 보도자료와12/31 포털 공모종료일자의 관계 및 최초 접수 마감 확인",
+            "선정 후 수행계획·연구비·간접비·IP·논문공개·기관 계약 조건 확인"
+          ],
+          "title": "LG에너지솔루션 BIC-K 26K07 · BMS 지정 주제",
+          "sponsor": "LG에너지솔루션",
+          "summary": "국내 대학·연구기관용 BMS 지정 주제 세부공고를 실제 BRIDGE에서 확인했다. 예상금액1억원, 2027년4월부터12개월 계획이다. 공개 상세에는 BMS라는 분야와 예산·일정만 표시되고 세부 문제·데이터·산출물은 나오지 않는다. AI·시계열 접점은 연구 제안 가능성으로만 평가하며 RFP를 확보해야 한다.",
+          "next_action": "12/6을 준비 목표로 두고 해당 국내 트랙의 실제 RFP·초기 제안서 화면과 마감을 확인한다. 배터리 도메인 공동연구자와 구체적 문제·데이터·평가지표를 구성한다.",
+          "topics": [
+            "battery",
+            "bms",
+            "time-series",
+            "uncertainty",
+            "efficient-learning"
+          ]
+        },
+        "en": {
+          "eligibility": "The public program page assigns researchers at Korea-based universities/research institutions to BIC-K and excludes company-affiliated researchers. KAIST matches the institutional category. Individual PI rules, duplicate funding, IP and KAIST contract procedures still need the actual guidelines.",
+          "amount": "Expected amount displayed: KRW100,000,000. This is not a guaranteed award; overheads, contributions and contract terms are not published.",
+          "duration": "April1,2027–March31,2028; 12months (public portal plan)",
+          "deadline_note": "On December3 the live track displays December31,2026 as its end date in KST, while the2026 umbrella announcement gives December6 for proposal intake. An extension of the initial concept deadline is unverified; this record conservatively displays December6 and remains in review.",
+          "requirements": [
+            "Select BIC-K as a researcher at a Korea-based university/research institution; company staff are excluded.",
+            "Propose original battery research without overlapping government or industry projects.",
+            "Generic BIC guidance: initial system proposal within2pages, second-stage supplied-plan template within20pages. The actual questions/template for this track were not obtained.",
+            "Clarify the December6 announcement versus December31 portal end date and the initial-stage deadline.",
+            "Confirm the execution plan, funding, overheads, IP, publication and institutional contract terms."
+          ],
+          "title": "LG Energy Solution BIC-K26K07 · BMS Thematic Research",
+          "sponsor": "LG Energy Solution",
+          "summary": "Live BRIDGE BMS thematic subcall for Korea-based universities/research institutions, displaying an expected KRW100million and a12-month project from April2027. The public detail exposes the BMS field, budget and dates but no technical problem, dataset or deliverable. AI/time-series fit is a research inference pending the actual RFP.",
+          "next_action": "Use December6 as the preparation target; verify this domestic track’s actual RFP, initial proposal fields and deadline. Develop the problem, data and evaluation plan with a battery-domain collaborator.",
+          "topics": [
+            "battery",
+            "bms",
+            "time-series",
+            "uncertainty",
+            "efficient-learning"
+          ]
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://bridge.lgensol.com/contest/status/CM00000318",
+          "label": "실제 공개 공고: 번호·BIC-K·예상금액·과제기간·공모종료일자·공모진행중 확인",
+          "checked_at": "2026-12-03",
+          "method": "normal_browser_public_detail_read"
+        },
+        {
+          "url": "https://bridge.lgensol.com/bridge/contest/bic",
+          "label": "BIC-K 국내 기관 자격 및 일반 제안2페이지/계획20페이지 안내",
+          "checked_at": "2026-12-03",
+          "method": "normal_browser_public_program_read"
+        },
+        {
+          "url": "https://lgcorp.com/media/release/30734",
+          "label": "동일2026 BIC 전체 공지: 개념제안 접수12/6, AI·BMS 포함",
+          "checked_at": "2026-12-03",
+          "method": "official_web_read"
+        }
+      ],
+      "materials": [
+        {
+          "title": "해당 BIC-K 공개 세부공고",
+          "url": "https://bridge.lgensol.com/contest/status/CM00000318",
+          "kind": "announcement",
+          "access_status": "verified"
+        },
+        {
+          "title": "공개 BIC 자격·일반 절차 안내",
+          "url": "https://bridge.lgensol.com/bridge/contest/bic",
+          "kind": "guidelines",
+          "access_status": "verified"
+        }
+      ],
+      "proposal_format": {
+        "status": "needs_review",
+        "source_url": "https://bridge.lgensol.com/bridge/contest/bic",
+        "sections": [],
+        "page_limit": 2,
+        "notes": "공개 일반 프로그램 안내는 1차 시스템 제안2페이지/2차 제공양식20페이지. 실제 해당 트랙 편집 폼·질문·템플릿·첨부자료는 확보하지 않았고 작성 버튼을 누르지 않았다. 일반 절차를 이번 회차의 확정 서식으로 간주하지 않는다.",
+        "evidence": [
+          {
+            "url": "https://bridge.lgensol.com/bridge/contest/bic",
+            "label": "일반 BIC 공개 절차의 페이지 제한",
+            "checked_at": "2026-12-03",
+            "method": "normal_browser_public_program_read"
+          }
+        ]
+      },
+      "application_verification": {
+        "status": "verified_open_public_metadata_only",
+        "current_application_verified": false,
+        "checked_at": "2026-12-03",
+        "method": "normal_browser_public_detail_read_no_login_no_draft_no_submission",
+        "final_url": "https://bridge.lgensol.com/contest/status/CM00000318",
+        "limitation": "Public detail is marked open and has a proposal-writing button, but the editable application and actual RFP were not opened. Initial-stage timing conflicts with the umbrella announcement."
+      },
+      "deadline_risk": {
+        "status": "primary_source_discrepancy",
+        "announcement_deadline": "2026-12-06",
+        "portal_end_date": "2026-12-31",
+        "portal_end_date_label": "공모종료일자",
+        "portal_timezone": "Asia/Seoul",
+        "initial_stage_extension_verified": false,
+        "conservative_action_date": "2026-12-06",
+        "notes": "No statement connecting the portal date to an extension of the first-stage concept-proposal deadline was visible."
+      },
+      "ingest_action": "create_distinct_subcall_review",
+      "eligibility": "공개 프로그램 안내상 국내 소재 대학·연구기관 소속 연구자는 BIC-K 대상이고 기업 소속 연구자는 제외한다. KAIST 기관 범주는 부합한다. 개별 PI 제한·중복지원·IP·교내 계약 절차는 실제 요강 확인 필요.",
+      "amount": "예상금액 KRW100,000,000(1억원) 표시. 확정 지급액·선정 보장 아님; 간접비·부담금·계약 조건 미공개.",
+      "duration": "2027-04-01~2028-03-31, 12개월(공개 포털 계획)",
+      "deadline_note": "12/3 실제 세부공고의 공모종료일자는 2026-12-31(KST). 전체 BIC 모집 보도자료의 1차 접수는12/6이다. 최초 개념제안 마감 연장 여부가 확인되지 않아 이 레코드는 보수적12/6을 표시하고 검토함에 둔다.",
+      "requirements": [
+        "국내 대학·연구기관 연구자로 BIC-K 경로 선택; 기업 소속 제외",
+        "국가·산학과제와 중복되지 않는 독창적 배터리 연구 제안",
+        "일반 BIC 안내: 1차 시스템 연구제안서2페이지 이내, 2차 제공 양식 연구계획서20페이지 이내; 이번 트랙 실제 서식·질문 미확보",
+        "12/6 보도자료와12/31 포털 공모종료일자의 관계 및 최초 접수 마감 확인",
+        "선정 후 수행계획·연구비·간접비·IP·논문공개·기관 계약 조건 확인"
+      ],
+      "title": "LG에너지솔루션 BIC-K 26K07 · BMS 지정 주제",
+      "summary": "국내 대학·연구기관용 BMS 지정 주제 세부공고를 실제 BRIDGE에서 확인했다. 예상금액1억원, 2027년4월부터12개월 계획이다. 공개 상세에는 BMS라는 분야와 예산·일정만 표시되고 세부 문제·데이터·산출물은 나오지 않는다. AI·시계열 접점은 연구 제안 가능성으로만 평가하며 RFP를 확보해야 한다.",
+      "next_action": "12/6을 준비 목표로 두고 해당 국내 트랙의 실제 RFP·초기 제안서 화면과 마감을 확인한다. 배터리 도메인 공동연구자와 구체적 문제·데이터·평가지표를 구성한다.",
+      "topics": [
+        "battery",
+        "bms",
+        "time-series",
+        "uncertainty",
+        "efficient-learning"
+      ],
+      "automatic_assignment_allowed": false,
+      "fit_reasons": {
+        "ko": [
+          "BMS는 시계열 예측·불확실성 추정·효율적 모델링을 제안할 수 있는 도메인이다. 세부 요구사항은 미확인이다.",
+          "공식2026 BIC 전체공지에서 AI와 BMS를 지원 연구 분야로 명시한다.",
+          "배터리 전문가와 데이터 접근 조건, 실증 지표를 확보해야 적용 가능성을 판단할 수 있다."
+        ],
+        "en": [
+          "BMS is a plausible domain for time-series prediction, uncertainty estimation and efficient modeling; exact requirements remain unknown.",
+          "The official2026 umbrella call explicitly includes AI and BMS research.",
+          "Battery expertise, data-access conditions and practical validation metrics are needed to establish fit."
+        ]
+      }
+    },
+    {
+      "id": "kt-kaist-agent-token-efficiency-partnership-monitor",
+      "title": "KT–KAIST AI 공동연구 · 에이전트·토큰 효율화 협력 검토",
+      "sponsor": "KT AX미래기술원",
+      "country": "KR",
+      "category": "기업 산학",
+      "opportunity_type": "grant",
+      "official_url": "https://kode.kt.com/blog/article/17410",
+      "source_id": "kt-kode-academic-research",
+      "status": "monitoring",
+      "deadline": null,
+      "deadline_timezone": "Asia/Seoul",
+      "deadline_precision": "unknown",
+      "eligibility_status": "verify",
+      "main_feed_eligible": false,
+      "curation_override": "review",
+      "automatic_assignment_allowed": false,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "current_application_verified": false,
+      "guaranteed_research_funding": false,
+      "support_kind": "negotiated_partnership_unverified",
+      "evidence": [
+        {
+          "url": "https://kode.kt.com/blog/article/17410",
+          "label": "KT 공식: KAIST 프롬프트 압축 연구·후속과제 발굴",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        },
+        {
+          "url": "https://kode.kt.com/blog/article/17423",
+          "label": "KT 공식: 별도 고려대 공동연구·후속 R&D 확대",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        }
+      ],
+      "translations": {
+        "ko": {
+          "title": "KT–KAIST AI 공동연구 · 에이전트·토큰 효율화 협력 검토",
+          "summary": "KT는 KAIST와 프롬프트 압축·최적화를 공동연구했고 에이전틱 AI·토큰 효율화 후속과제 발굴을 발표했다. 현재 공개모집은 확인되지 않았다.",
+          "eligibility": "기존 서울대·KAIST 공동연구 확인; 신규 연구실 참여조건 미공개.",
+          "amount": "연구비·지원상한 미공개",
+          "requirements": [
+            "신규 참여 가능 여부와 연구수요 확인 필요",
+            "공식 RFP·계약조건 확보 후 준비"
+          ],
+          "next_action": "KAIST 기관 산학협력 경로에서 후속과제 여부를 확인할 검토 대상으로 보존한다.",
+          "topics": [
+            "에이전트",
+            "프롬프트 압축",
+            "효율적 AI",
+            "토큰 효율화",
+            "RAI"
+          ],
+          "deadline_note": "모집 일정 미공개; 성과 워크숍 날짜는 접수마감이 아니다."
+        },
+        "en": {
+          "title": "KT–KAIST AI Research · Agent and Token Efficiency Partnership Lead",
+          "summary": "KT reports prompt-compression research with KAIST and plans follow-on agent and token-efficiency projects. No current public call was verified.",
+          "eligibility": "Existing SNU/KAIST collaboration confirmed; access for additional labs undisclosed.",
+          "amount": "Research budget and ceiling undisclosed.",
+          "requirements": [
+            "Verify new-participant access and research needs.",
+            "Obtain an RFP and contract terms before preparation."
+          ],
+          "next_action": "Retain for institutional follow-up through KAIST industry-collaboration channels.",
+          "topics": [
+            "Agents",
+            "Prompt Compression",
+            "Efficient AI",
+            "Token Efficiency",
+            "Responsible AI"
+          ],
+          "deadline_note": "No application schedule published; workshop dates are not deadlines."
+        }
+      },
+      "fit_reasons": {
+        "ko": [
+          "공개 연구분야인 효율적 AI·에이전트와 주제상 접점이 있다(연구 적합성 추론).",
+          "KAIST 산학협력 실적이 확인되지만 신규 수주 가능성은 미확인이다."
+        ],
+        "en": [
+          "Potential thematic fit with efficient AI and agents; this is a research-fit inference.",
+          "KAIST collaboration is documented, while new funding access remains unverified."
+        ]
+      },
+      "application_verification": {
+        "current_application_verified": false,
+        "normal_browser_verified": false,
+        "checked_at": "2026-12-03",
+        "method": "official_public_page_read",
+        "reason": "Institutional collaboration is verified; no current public PI application round/form, new-participant eligibility, deadline or funding ceiling is published."
+      },
+      "summary": "KT는 KAIST와 프롬프트 압축·최적화를 공동연구했고 에이전틱 AI·토큰 효율화 후속과제 발굴을 발표했다. 현재 공개모집은 확인되지 않았다.",
+      "topics": [
+        "에이전트",
+        "프롬프트 압축",
+        "효율적 AI",
+        "토큰 효율화",
+        "RAI"
+      ],
+      "amount": "연구비·지원상한 미공개",
+      "eligibility": "기존 서울대·KAIST 공동연구 확인; 신규 연구실 참여조건 미공개.",
+      "requirements": [
+        "신규 참여 가능 여부와 연구수요 확인 필요",
+        "공식 RFP·계약조건 확보 후 준비"
+      ],
+      "next_action": "KAIST 기관 산학협력 경로에서 후속과제 여부를 확인할 검토 대상으로 보존한다.",
+      "deadline_note": "모집 일정 미공개; 성과 워크숍 날짜는 접수마감이 아니다."
+    },
+    {
+      "id": "skt-kaist-generative-ai-partnership-monitor",
+      "title": "SKT–KAIST 생성 AI 공동연구 · 기관 협력 경로 검토",
+      "sponsor": "SK텔레콤",
+      "country": "KR",
+      "category": "기업 산학",
+      "opportunity_type": "grant",
+      "official_url": "https://news.sktelecom.com/227204",
+      "source_id": "skt-kaist-academic-research",
+      "status": "monitoring",
+      "deadline": null,
+      "deadline_timezone": "Asia/Seoul",
+      "deadline_precision": "unknown",
+      "eligibility_status": "verify",
+      "main_feed_eligible": false,
+      "curation_override": "review",
+      "automatic_assignment_allowed": false,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "current_application_verified": false,
+      "guaranteed_research_funding": false,
+      "support_kind": "negotiated_partnership_unverified",
+      "evidence": [
+        {
+          "url": "https://news.sktelecom.com/227204",
+          "label": "SKT 공식: KAIST와 InsertAnywhere 영상 합성 공동연구",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        },
+        {
+          "url": "https://news.sktelecom.com/en/2865",
+          "label": "SKT 공식: KAIST·서울대 참여 파운데이션모델 컨소시엄",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        }
+      ],
+      "translations": {
+        "ko": {
+          "title": "SKT–KAIST 생성 AI 공동연구 · 기관 협력 경로 검토",
+          "summary": "SKT는 KAIST와 영상 합성 연구를 수행했고 KAIST가 참여한 파운데이션모델 컨소시엄을 운영한다. 기존 협력의 근거이며 신규 공모는 아니다.",
+          "eligibility": "기존 KAIST 연구팀·컨소시엄 참여 확인; 신규 PI 진입조건 미공개.",
+          "amount": "추가 연구비·지원상한 미공개",
+          "requirements": [
+            "신규 산학 연구수요와 참여 경로 확인 필요",
+            "연구비·IP·공개발표 조건을 별도 확인"
+          ],
+          "next_action": "생성 모델·효율적 AI의 신규 대학 연구수요가 발표되는지 공식 채널을 감시한다.",
+          "topics": [
+            "생성 모델",
+            "컴퓨터비전",
+            "멀티모달",
+            "MoE",
+            "효율적 AI"
+          ],
+          "deadline_note": "새 공모의 일정 미공개; 논문 발표·컨소시엄 단계 일정은 접수마감이 아니다."
+        },
+        "en": {
+          "title": "SKT–KAIST Generative AI Research · Institutional Partnership Lead",
+          "summary": "SKT documents joint video-generation research with KAIST and KAIST participation in its foundation-model consortium. These establish existing collaboration, not a new open call.",
+          "eligibility": "Existing KAIST teams and consortium participation documented; new-PI access undisclosed.",
+          "amount": "Additional research funding and ceiling undisclosed.",
+          "requirements": [
+            "Verify new university research demand and entry route.",
+            "Confirm funding, IP and publication terms separately."
+          ],
+          "next_action": "Monitor official channels for new university projects in generative models and efficient AI.",
+          "topics": [
+            "Generative Models",
+            "Computer Vision",
+            "Multimodal AI",
+            "Mixture of Experts",
+            "Efficient AI"
+          ],
+          "deadline_note": "No new-call schedule disclosed; publication or consortium milestones are not application deadlines."
+        }
+      },
+      "fit_reasons": {
+        "ko": [
+          "공개 생성 모델·비전 연구와 주제상 접점이 있다(연구 적합성 추론).",
+          "기업·대학 공동연구 경로는 실재하지만 현재 공개 PI 접수는 미확인이다."
+        ],
+        "en": [
+          "Potential thematic fit with public generative-model and vision research; this is an inference.",
+          "An industry–university research route exists, but current public PI intake is unverified."
+        ]
+      },
+      "application_verification": {
+        "current_application_verified": false,
+        "normal_browser_verified": false,
+        "checked_at": "2026-12-03",
+        "method": "official_public_page_read",
+        "reason": "Institutional collaboration is verified; no current public PI application round/form, new-participant eligibility, deadline or funding ceiling is published."
+      },
+      "summary": "SKT는 KAIST와 영상 합성 연구를 수행했고 KAIST가 참여한 파운데이션모델 컨소시엄을 운영한다. 기존 협력의 근거이며 신규 공모는 아니다.",
+      "topics": [
+        "생성 모델",
+        "컴퓨터비전",
+        "멀티모달",
+        "MoE",
+        "효율적 AI"
+      ],
+      "amount": "추가 연구비·지원상한 미공개",
+      "eligibility": "기존 KAIST 연구팀·컨소시엄 참여 확인; 신규 PI 진입조건 미공개.",
+      "requirements": [
+        "신규 산학 연구수요와 참여 경로 확인 필요",
+        "연구비·IP·공개발표 조건을 별도 확인"
+      ],
+      "next_action": "생성 모델·효율적 AI의 신규 대학 연구수요가 발표되는지 공식 채널을 감시한다.",
+      "deadline_note": "새 공모의 일정 미공개; 논문 발표·컨소시엄 단계 일정은 접수마감이 아니다."
+    },
+    {
+      "id": "skhynix-dbl-joint-rd-partnership-monitor",
+      "title": "SK하이닉스 DBL 공동R&D · 대학 포함 협력 경로 검토",
+      "sponsor": "SK하이닉스",
+      "country": "KR",
+      "category": "기업 산학",
+      "opportunity_type": "grant",
+      "official_url": "https://sharing.skhynix.com/dbl/platform/coop/coopWorkIntro",
+      "source_id": "skhynix-dbl-joint-rd",
+      "status": "monitoring",
+      "deadline": null,
+      "deadline_timezone": "Asia/Seoul",
+      "deadline_precision": "unknown",
+      "eligibility_status": "verify",
+      "main_feed_eligible": false,
+      "curation_override": "review",
+      "automatic_assignment_allowed": false,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "current_application_verified": false,
+      "guaranteed_research_funding": false,
+      "support_kind": "negotiated_partnership_unverified",
+      "evidence": [
+        {
+          "url": "https://sharing.skhynix.com/dbl/platform/coop/coopWorkIntro",
+          "label": "공식 DBL 소개: 학교 포함·사업부 발의·심의·비용 지원 절차",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        }
+      ],
+      "translations": {
+        "ko": {
+          "title": "SK하이닉스 DBL 공동R&D · 대학 포함 협력 경로 검토",
+          "summary": "DBL 공동과제 소개는 학교를 협력 대상으로 포함한다. 사업부 발의·심의에 따른 경로로 현행 대학 PI 공개공모는 확인되지 않았다.",
+          "eligibility": "학교·기관을 파트너에 포함; 신규 연구실 신청조건 미공개.",
+          "amount": "현행 예산·상한 미공개; 과거 사례 금액은 적용하지 않음",
+          "requirements": [
+            "사업부 연구수요·신규 참여 경로 확인 필요",
+            "AI 연구와 반도체 사업수요의 직접 접점 검토"
+          ],
+          "next_action": "반도체·AI 공동연구 수요와 현행 참여조건이 확인될 때만 준비 대상으로 전환한다.",
+          "topics": [
+            "반도체",
+            "AI 시스템",
+            "산학협력"
+          ],
+          "deadline_note": "현행 모집 일정 미공개; 과거 사례는 현재 공모가 아니다."
+        },
+        "en": {
+          "title": "SK hynix DBL Joint R&D · University Partnership Review",
+          "summary": "The DBL joint-project page includes schools as partners. Its business-unit proposal process does not establish a current public university-PI call.",
+          "eligibility": "Schools and institutions are listed as partners; new-lab application terms undisclosed.",
+          "amount": "Current budget and ceiling undisclosed; historical example amounts are not applied.",
+          "requirements": [
+            "Verify business-unit demand and current entry route.",
+            "Establish direct fit between AI research and semiconductor needs."
+          ],
+          "next_action": "Start preparation only after a relevant research need and current participation terms are confirmed.",
+          "topics": [
+            "Semiconductors",
+            "AI Systems",
+            "Industry–University Collaboration"
+          ],
+          "deadline_note": "No current application schedule disclosed; historical examples are not current calls."
+        }
+      },
+      "fit_reasons": {
+        "ko": [
+          "AI 시스템과 반도체 연구수요의 접점은 별도 검토가 필요하다(연구 적합성 추론).",
+          "학교 참여 근거는 있지만 현재 직접 연구비 공모는 미확인이다."
+        ],
+        "en": [
+          "A direct link between AI systems and semiconductor research demand needs review; this is a fit inference.",
+          "School participation is documented, while a current direct funding call is unverified."
+        ]
+      },
+      "application_verification": {
+        "current_application_verified": false,
+        "normal_browser_verified": false,
+        "checked_at": "2026-12-03",
+        "method": "official_public_page_read",
+        "reason": "Institutional collaboration is verified; no current public PI application round/form, new-participant eligibility, deadline or funding ceiling is published."
+      },
+      "summary": "DBL 공동과제 소개는 학교를 협력 대상으로 포함한다. 사업부 발의·심의에 따른 경로로 현행 대학 PI 공개공모는 확인되지 않았다.",
+      "topics": [
+        "반도체",
+        "AI 시스템",
+        "산학협력"
+      ],
+      "amount": "현행 예산·상한 미공개; 과거 사례 금액은 적용하지 않음",
+      "eligibility": "학교·기관을 파트너에 포함; 신규 연구실 신청조건 미공개.",
+      "requirements": [
+        "사업부 연구수요·신규 참여 경로 확인 필요",
+        "AI 연구와 반도체 사업수요의 직접 접점 검토"
+      ],
+      "next_action": "반도체·AI 공동연구 수요와 현행 참여조건이 확인될 때만 준비 대상으로 전환한다.",
+      "deadline_note": "현행 모집 일정 미공개; 과거 사례는 현재 공모가 아니다."
     }
   ],
   "sources": [
@@ -10195,7 +11072,7 @@
       "country": "KR",
       "category": "industry",
       "check_frequency": "daily",
-      "fetch_status": "discovered",
+      "fetch_status": "error",
       "last_checked_at": "2026-12-02",
       "note": "공식 현대차 뉴스에서 연결된 공모 시스템. 현재 신규 회차 개방 여부 미확인",
       "query": "site:oasis.hyundai-ngv.com (인공지능 OR AI OR 기계학습 OR 로봇 OR 반도체) (공고 OR 산학 OR 연구지원)",
@@ -10206,11 +11083,14 @@
           "checked_at": "2026-12-02"
         }
       ],
-      "method": "official_web_search_and_fetch",
+      "method": "official_web_read_and_normal_browser_attempt",
       "last_checked": null,
       "status": "pending",
-      "notes": "공식 현대차 뉴스에서 연결된 공모 시스템. 현재 신규 회차 개방 여부 미확인",
-      "last_attempt": "2026-12-02"
+      "notes": "OASIS는 웹읽기와 실제 브라우저 모두 오류. 신규2027공모 유무 미확인. 성공확인일을 갱신하지 않으며 대학 산단 원문 공고를 병행 감시.",
+      "last_attempt": "2026-12-03",
+      "normal_browser_checked": false,
+      "notes_en": "OASIS failed in web reading and a normal browser. A new 2027 call is unverified. Do not advance the successful-check date; monitor original guidelines on university research-office sites too.",
+      "normal_browser_attempted": true
     },
     {
       "id": "kr-naverlabs",
@@ -10241,24 +11121,27 @@
       "name": "LG AI Research",
       "url": "https://www.lgresearch.ai/",
       "country": "KR",
-      "category": "industry",
+      "category": "기업 산학",
       "check_frequency": "daily",
       "fetch_status": "readable",
-      "last_checked_at": "2026-12-02",
+      "last_checked_at": "2026-12-03",
       "note": "Advanced Agent·언어·Physical/Bio Intelligence 연구 및 뉴스. 공개 연구비 공모는 이번 확인에서 발견 못함",
       "query": "site:www.lgresearch.ai (인공지능 OR AI OR 기계학습 OR 로봇 OR 반도체) (공고 OR 산학 OR 연구지원)",
       "evidence": [
         {
           "url": "https://www.lgresearch.ai/",
-          "label": "공식 소스 URL",
-          "checked_at": "2026-12-02"
+          "label": "공식 홈페이지 현재 내용 확인; 공개 외부PI 연구비 모집 미확정",
+          "checked_at": "2026-12-03",
+          "method": "official_web_read"
         }
       ],
-      "method": "official_web_search_and_fetch",
-      "last_checked": "2026-12-02",
+      "method": "official_web_read_and_targeted_search",
+      "last_checked": "2026-12-03",
       "status": "verified",
-      "notes": "Advanced Agent·언어·Physical/Bio Intelligence 연구 및 뉴스. 공개 연구비 공모는 이번 확인에서 발견 못함",
-      "last_attempt": "2026-12-02"
+      "notes": "공식 홈페이지와 타깃 검색을 재확인했으나 외부 대학PI 공개연구비 RFP는 확정하지 못함. 기존 연세대 bbSeq35682 링크는 식당 개편 기사로 확인돼 AI 협약 근거에서 제외해야 함.",
+      "last_attempt": "2026-12-03",
+      "enabled": true,
+      "notes_en": "Rechecked the official homepage and targeted searches without verifying an external university-PI funding RFP. Existing Yonsei bbSeq35682 resolves to cafeteria renovation and must not support an AI partnership."
     },
     {
       "id": "kr-sait",
@@ -11678,14 +12561,15 @@
       "name": "LG Display equipment proposals",
       "url": "https://winwin.lgdisplay.com/pgm.PGM10RetrievePage.laf",
       "category": "기업 산학",
-      "country": "국내",
+      "country": "KR",
       "status": "blocked",
-      "method": "official_search_index_then_failed_browser",
+      "method": "targeted_search_only_current_pass",
       "normal_browser_checked": false,
-      "notes": "원문연결실패;현재접수미검증.",
+      "notes": "이전 공식 색인상의 대학·연구기관 상시 신기술장비 제안 경로는 유지하되 현재 원문·접수 유효성 미확인. 이번에는 타깃 검색만 수행, 성공확인일 갱신 안 함.",
       "enabled": true,
-      "last_attempt": "2026-12-02",
-      "check_frequency": "daily"
+      "last_attempt": "2026-12-03",
+      "check_frequency": "daily",
+      "notes_en": "Retain the previously indexed university/research-institution equipment-proposal route, but current primary content and intake are unverified. This pass used targeted search only; do not advance a successful-check date."
     },
     {
       "id": "adobe-research-internships",
@@ -12173,11 +13057,19 @@
     },
     {
       "id": "domestic-20261203-lgchem",
-      "name": "LG Chem open innovation",
+      "name": "LG Chem Sustainable Partnership / GIC",
       "url": "https://www.lgchem.com/company/research-and-development/open-innovation?lang=ko_KR",
       "status": "verified",
-      "method": "official_web_read; normal_browser_read",
-      "last_checked": "2026-12-03"
+      "method": "official_web_read",
+      "last_checked": "2026-12-03",
+      "category": "기업 산학",
+      "country": "KR",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "notes": "상시 연구그룹 협업제안은 기존 항목으로 보존. 현재 GIC는 NEXT GIC COMING SOON; 과거2021 GIC 지원금·일정을2026공모로 재사용하지 않음.",
+      "notes_en": "Retain existing rolling research-group collaboration proposal. Current GIC says next GIC coming soon; do not reuse historical2021 amounts or timing as a2026 call.",
+      "last_checked_at": "2026-12-03"
     },
     {
       "id": "domestic-20261203-lgchemform",
@@ -13213,6 +14105,356 @@
       "status": "monitoring",
       "notes": "분산시스템·ML·연구팀 소개와 채용 경로입니다. 공개 현금 연구비 또는 무료 연산 지원 공모로 표시하지 않습니다.",
       "last_checked": "2026-12-03"
+    },
+    {
+      "id": "hyundai-bridge-company-proposals",
+      "name": "현대차 BRIDGE 기업 기술제안",
+      "name_en": "Hyundai BRIDGE company technology proposals",
+      "url": "https://bridge.hyundai-corp.io/anyone",
+      "category": "기업 기술제안",
+      "source_kind": "official_company_proposal_channel",
+      "normal_browser_checked": true,
+      "notes": "2026-09-02 정식오픈. 국내 사업자등록 국내 업체 소속 인원만 가입. 선행연구·개발 제안으로 대학PI 연구비 공모가 아님.",
+      "notes_en": "Officially opened September 2, 2026. Membership is restricted to staff of domestically registered Korean companies. Pre-research/development proposals; not a university-PI funding call.",
+      "evidence": [
+        {
+          "url": "https://bridge.hyundai-corp.io/anyone",
+          "label": "공식 FAQ·프로세스·정식오픈 공지",
+          "checked_at": "2026-12-03",
+          "method": "official_web_and_normal_browser"
+        },
+        {
+          "url": "https://bridge.hyundai-corp.io/anyone/member/joinMember",
+          "label": "공개 가입안내: 선행연구·선행개발만, 양산 제안 제외",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        }
+      ],
+      "screenshot": "outputs/hyundai-bridge-company-only-2026-12-03.png",
+      "country": "KR",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "status": "checked",
+      "method": "official_public_page_read"
+    },
+    {
+      "id": "hyundai-ngv-academic-partnership-news",
+      "name": "현대엔지비 산학 공동연구 소식",
+      "name_en": "Hyundai NGV university joint-research news",
+      "url": "https://www.hyundai-ngv.com/company/history.jsp",
+      "category": "산학협력 경로",
+      "source_kind": "official_academic_partnership_news",
+      "notes": "미래기술공모·산학협동연구·공동연구실을 추적. MIT Embedded AI 협력은 실제 사례이나 신규 PI 공개 접수는 미확인.",
+      "notes_en": "Track future-technology calls, university cooperative research and joint labs. MIT Embedded AI is a real partnership example; no new public PI intake is verified.",
+      "evidence": [
+        {
+          "url": "https://www.hyundai-ngv.com/board/read.jsp?code=sch&id=15866&page=9",
+          "label": "2024-03-07 현대차-MIT Embedded AI 공동연구실 공식 보고",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        },
+        {
+          "url": "https://www.hyundai-ngv.com/company/history.jsp",
+          "label": "현대엔지비 회사 연혁·산학협력 운영 이력",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        }
+      ],
+      "country": "KR",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "status": "checked",
+      "method": "official_public_page_read"
+    },
+    {
+      "id": "uos-industry-rfp-reposts",
+      "name": "서울시립대 산학협력단 기업 공고 배포",
+      "name_en": "University of Seoul industry RFP reposts",
+      "url": "https://research.uos.ac.kr",
+      "category": "대학 산학공고",
+      "source_kind": "official_university_research_office",
+      "notes": "2026현대차 모집요강 원본 PDF와2025-11-24 15시 마감 확인. 다른 대학 소속 제한이 없는 원문 공모만 중복 제거 후 채택.",
+      "notes_en": "Verified the original 2026 Hyundai guideline PDF and the November 24, 2025 15:00 deadline. Deduplicate and use original sponsor eligibility; do not assume reposting-university-only eligibility.",
+      "evidence": [
+        {
+          "url": "https://research.uos.ac.kr/node/8183",
+          "label": "대학 산단 배포 공고",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        },
+        {
+          "url": "https://research.uos.ac.kr/sites/default/files/2025-11/2026_%ED%98%84%EB%8C%80%EC%B0%A8%EA%B7%B8%EB%A3%B9_%EB%AF%B8%EB%9E%98%EA%B8%B0%EC%88%A0%EA%B3%B5%EB%AA%A8%EA%B3%BC%EC%A0%9C_%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf",
+          "label": "원본 공모요강 PDF",
+          "checked_at": "2026-12-03",
+          "method": "official_guideline_on_university_site"
+        }
+      ],
+      "country": "KR",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "status": "checked",
+      "method": "official_public_page_read"
+    },
+    {
+      "id": "hmg-university-partnership-news",
+      "name": "현대차그룹 공식 대학 공동연구 발표",
+      "name_en": "Hyundai Motor Group official university partnerships",
+      "url": "https://www.hyundaimotorgroup.com/ko/news",
+      "category": "산학협력 경로",
+      "source_kind": "official_company_news",
+      "notes": "KAIST On-Chip LiDAR(2028까지 계획), 전북대 피지컬AI 공동연구 MOU 사례. 계약형 협력의 근거이며 일반 공모나 연구비 상한으로 해석하지 않는다.",
+      "notes_en": "KAIST On-Chip LiDAR (planned through 2028) and Jeonbuk physical-AI MOU are institutional partnership evidence, not public calls or PI award budgets.",
+      "evidence": [
+        {
+          "url": "https://www.hyundai.news/eu/articles/press-releases/hyundai-kia-and-kaist-form-joint-research-laboratory.html",
+          "label": "현대차·기아-KAIST 공동연구실 공식 발표",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        },
+        {
+          "url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-jeonbuk-future-industry-talent",
+          "label": "2026-07-20 현대차-전북대 공동연구 MOU",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        }
+      ],
+      "country": "KR",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "status": "checked",
+      "method": "official_public_page_read"
+    },
+    {
+      "id": "corp-lges",
+      "name": "LGES BIC / BRIDGE",
+      "url": "https://bridge.lgensol.com/contest/status",
+      "category": "기업 산학",
+      "country": "KR",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "status": "verified",
+      "method": "official_web_read_and_normal_browser_public_metadata_read",
+      "notes": "실제 공개 BIC-K 자유 주제26K02·BMS26K07을 확인. 예상1억원·12개월·포털공모종료12/31. 전체공지12/6과 초기 접수 마감 관계 미확인.",
+      "notes_en": "Live domestic BIC-K OpenTopic26K02 and BMS26K07 verified: expected KRW100million/12months, portal end date December31. Relation to December6 initial intake is unresolved.",
+      "last_checked": "2026-12-03",
+      "last_checked_at": "2026-12-03",
+      "normal_browser_checked": true
+    },
+    {
+      "id": "lg-lge-secured-ai",
+      "name": "LG Electronics–SNU Secured AI research partnership",
+      "url": "https://lg.co.kr/media/release/29687",
+      "category": "기업 산학",
+      "country": "KR",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "status": "verified",
+      "method": "official_web_read",
+      "notes": "2025-12-15 서울대 양자간 연구센터 협약. LLM 에이전트 보안·데이터 보호·MLSecOps 연구 방향은 확인되지만 KAIST 외부PI 공개접수·예산 없음.",
+      "notes_en": "December15,2025 bilateral SNU research-center MOU covering LLM-agent security, data protection and MLSecOps. No public KAIST-PI intake or award budget.",
+      "last_checked": "2026-12-03",
+      "last_checked_at": "2026-12-03"
+    },
+    {
+      "id": "lgcns-kaist-research-route",
+      "name": "KAIST–LG CNS academic AI partnership history",
+      "url": "https://news.kaist.ac.kr/news/html/news/?GotoPage=1&list_e_date=&list_s_date=&mng_no=2275&mode=V&skey=keyword&sval=%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8",
+      "category": "기업 산학",
+      "country": "KR",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "status": "verified",
+      "method": "official_web_read",
+      "notes": "2017-11-20 공식 KAIST 공동연구 협약: 스마트팩토리·고객분석·SCM. 협력 선례이며 현재2026/2027 PI공모가 아님. 국내 인턴·취업 항목은 추가하지 않음.",
+      "notes_en": "Official KAIST2017 agreement covers smart factories, customer analytics and SCM. Historical collaboration evidence, not a2026/2027 open PI call. Do not add non-US career entries.",
+      "last_checked": "2026-12-03",
+      "last_checked_at": "2026-12-03"
+    },
+    {
+      "id": "lg-superstart-university-rookie",
+      "name": "LG SUPERSTART university startup route",
+      "url": "https://www.lg.co.kr/media/release/30080",
+      "category": "기업 산학",
+      "country": "KR",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "status": "verified",
+      "method": "official_web_read",
+      "notes": "2026-04-23 발표 대학 창업팀 Rookie는 추천·피칭·사업실증·투자협력 프로그램. 일반 교수 연구비 공개RFP가 아니며 현재 신규모집 아님.",
+      "notes_en": "April23,2026 university-startup Rookie announcement covers nomination, pitching, business validation and investment collaboration; not a general faculty research grant or a verified current intake.",
+      "last_checked": "2026-12-03",
+      "last_checked_at": "2026-12-03"
+    },
+    {
+      "id": "lg-household-joint-research",
+      "name": "LG H&H research / legacy Joint Research Proposal",
+      "url": "https://www.lghnh.com/company/rnd/rnd1.jsp",
+      "category": "기업 산학",
+      "country": "KR",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "status": "blocked",
+      "method": "official_search_index_and_failed_normal_browser",
+      "notes": "검색 색인의 옛 English Joint Research Proposal 링크는 실제 Chrome에서 오류 페이지로 리다이렉트. 현재 홈페이지 연구개발 메뉴도 ERR_EMPTY_RESPONSE. 실제 제안 접수·대학 자격·지원금 미검증.",
+      "notes_en": "Legacy indexed Joint Research Proposal URL redirects to an error page in normal Chrome. The current homepage R&D link returns ERR_EMPTY_RESPONSE. Actual intake, university eligibility and funding are unverified.",
+      "normal_browser_attempted": true
+    },
+    {
+      "id": "kt-kode-academic-research",
+      "name": "KT–KAIST AI 공동연구 공식 발표",
+      "url": "https://kode.kt.com/blog/article/17410",
+      "country": "KR",
+      "source_kind": "official_news",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "method": "official_public_page_read",
+      "normal_browser_checked": false,
+      "notes": "기존 공동연구·후속과제 발굴; 공개 모집 아님.",
+      "notes_en": "Existing joint research and follow-on project discovery; not a public call."
+    },
+    {
+      "id": "kt-kode-research-news",
+      "name": "KT kode 연구 뉴스 목록",
+      "url": "https://kode.kt.com/blog/tech/4",
+      "country": "KR",
+      "source_kind": "official_news",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "method": "official_public_page_read",
+      "normal_browser_checked": false,
+      "notes": "산학 후속 연구수요·새 CFP 감시용 공식 목록.",
+      "notes_en": "Official feed for new academic research demand and calls."
+    },
+    {
+      "id": "kt-kode-ku-academic-research",
+      "name": "KT–고려대 공동연구 공식 발표",
+      "url": "https://kode.kt.com/blog/article/17423",
+      "country": "KR",
+      "source_kind": "official_news",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "method": "official_public_page_read",
+      "normal_browser_checked": false,
+      "notes": "기존 기관협력의 근거; 타 대학 신규 진입 미확인.",
+      "notes_en": "Evidence of an existing institutional partnership; new participant access unverified."
+    },
+    {
+      "id": "skt-kaist-academic-research",
+      "name": "SKT–KAIST 영상 생성 공동연구",
+      "url": "https://news.sktelecom.com/227204",
+      "country": "KR",
+      "source_kind": "official_news",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "method": "official_public_page_read",
+      "normal_browser_checked": false,
+      "notes": "기존 공동연구 결과; 신규 접수 공고 아님.",
+      "notes_en": "Existing research outcome, not a new call."
+    },
+    {
+      "id": "skt-sovereign-ai-consortium",
+      "name": "SKT 파운데이션모델 컨소시엄",
+      "url": "https://news.sktelecom.com/en/2865",
+      "country": "KR",
+      "source_kind": "official_news",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "method": "official_public_page_read",
+      "normal_browser_checked": false,
+      "notes": "기존 선정 컨소시엄; 신규 대학 PI 추가모집 미확인.",
+      "notes_en": "Existing selected consortium; no verified new PI intake."
+    },
+    {
+      "id": "skhynix-dbl-joint-rd",
+      "name": "SK하이닉스 DBL 공동과제 연구개발",
+      "url": "https://sharing.skhynix.com/dbl/platform/coop/coopWorkIntro",
+      "country": "KR",
+      "source_kind": "official_program",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "method": "official_public_page_read",
+      "normal_browser_checked": false,
+      "notes": "학교 포함 협력 모델; 사업부 발의 방식.",
+      "notes_en": "Collaboration model includes schools; projects originate with business units."
+    },
+    {
+      "id": "skax-pnu-academic",
+      "name": "부산대–SK AX AI·AX 협약 공식 발표",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?board_seq=1512463&mCode=MN109&mgr_seq=12&mode=view&page=1",
+      "country": "KR",
+      "source_kind": "official_news",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "method": "official_public_page_read",
+      "normal_browser_checked": false,
+      "notes": "2026-11-20 기관 MOU; 대학 PI 공개 연구비 공모 아님.",
+      "notes_en": "Institutional MoU signed November 20, 2026; not a public PI funding call."
+    },
+    {
+      "id": "skt-cheongju-ai-business-poc",
+      "name": "기업마당 SKT 청주 AI 기업지원",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124732",
+      "country": "KR",
+      "source_kind": "official_aggregator",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "method": "official_public_page_read",
+      "normal_browser_checked": false,
+      "notes": "2026-08-14 종료·청주특구 기업 대상; 일반 KAIST PI 공모에서 제외.",
+      "notes_en": "Closed August 14, 2026; targets Cheongju-zone enterprises, not general KAIST PIs."
+    },
+    {
+      "id": "kt-kpath-2026-public-agency",
+      "name": "국토교통과학기술진흥원 K-PATH 2026 안내",
+      "url": "https://hub.kaia.re.kr/startInsight.do/view?curPage=&noticeId=247",
+      "country": "KR",
+      "source_kind": "official_aggregator",
+      "enabled": true,
+      "check_frequency": "daily",
+      "status": "monitoring",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "method": "official_public_page_read",
+      "normal_browser_checked": false,
+      "notes": "스타트업·기업 모집, 2026-07-12 종료; 대학 PI 직접 연구비와 구분.",
+      "notes_en": "Startup/company program closed July 12, 2026; separate from direct PI research funding."
     }
   ],
   "runs": [],
