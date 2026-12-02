@@ -44,3 +44,6 @@ yarn-error.log*
 
 # OS metadata
 .DS_Store
+
+# Source research working notes; verified public facts are stored in the seed.
+/research/
