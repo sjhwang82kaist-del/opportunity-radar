@@ -1,4 +1,5 @@
 "use client";
+import {careerLocationAllowed} from "../lib/career-policy";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { uiText, uiDataText, localizeOpportunity, localizeStudent, type Lang } from "../lib/ui-i18n";
 import { OpportunityCard, type OpportunityCardView } from "../components/radar/opportunity-card";
@@ -73,7 +74,7 @@ export default function Home(){
     document.addEventListener("keydown",trap);
     return()=>{document.removeEventListener("keydown",trap);document.body.style.overflow=overflow;if(previous?.isConnected)previous.focus({preventScroll:true})};
   },[Boolean(selected),Boolean(preparation),Boolean(proposal),settingsOpen]);
-  const opportunities=useMemo(()=>arr(data.opportunities).map(o=>localizeOpportunity(o,lang)),[data.opportunities,lang]);
+  const opportunities=useMemo(()=>arr(data.opportunities).filter(careerLocationAllowed).map(o=>localizeOpportunity(o,lang)),[data.opportunities,lang]);
   const mailItems=useMemo(()=>arr(data.mail_items).map(m=>({...m,subject:uiDataText(lang,m.translations?.[lang]?.subject||m[lang==="en"?"subject_en":"subject_ko"]||m.subject),summary:uiDataText(lang,m.translations?.[lang]?.summary||m[lang==="en"?"summary_en":"summary_ko"]||m.summary)})),[data.mail_items,lang]);
   useEffect(()=>{setSelected(s=>s?opportunities.find(o=>o.id===s.id)||null:null);},[opportunities]);
   useEffect(()=>{setMailSelection(m=>m?mailItems.find(item=>item.id===m.id)||null:null)},[mailItems]);
