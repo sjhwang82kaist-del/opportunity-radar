@@ -1,4 +1,5 @@
 import {isExpired,assertPreparationAvailable} from "./radar-model";
+import {careerPolicyBlocker} from './career-policy';
 import {safeMaterialUrl,cleanText,extractMaterialLinks,materialResponseIssue,prioritizeMaterialLinks} from "./material-model";
 import {env} from 'cloudflare:workers';
 import intelligenceSeed from './intelligence-seed.json';
@@ -40,6 +41,7 @@ export async function ingestIntelligence(batch:any){
 }
 export async function assignStudents(body:any){
  await initializeIntelligence();const o=await get('opportunities',body.opportunity_id);if(!o)throw new Error('공고 없음');
+ const locationBlocker=careerPolicyBlocker(o);if(locationBlocker)throw new Error(locationBlocker.ko+' / '+locationBlocker.en);
  if(!Array.isArray(body.student_ids)||body.student_ids.length>4)throw new Error('학생은 최대 4명');const students:any[]=[];
  for(const id of body.student_ids){const s=await get('students',id);if(!s||s.status!=='current'||s.assignment_eligible!==true)throw new Error('현재 학생이며 신원·연구 근거가 확인된 후보만 배정할 수 있습니다.');students.push({id:s.id,name:s.name,program:s.program});}
  if(!['assigned','suggested'].includes(body.mode))throw new Error('배정 상태 확인 필요');
