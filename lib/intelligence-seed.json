@@ -20,6 +20,10 @@
         "Robotics",
         "Artificial Intelligence Machine Learning"
       ],
+      "paper_ids": [
+        "mlai-c72",
+        "mlai-c28"
+      ],
       "translations": {
         "ko": {
           "research_summary": "로봇 제어와 강화학습을 중심으로, 메타 강화학습·스킬 기반 정책 학습 및 파운데이션 모델을 활용한 정책 학습을 연구한다.",
@@ -59,10 +63,6 @@
           "url": "https://dblp.org/pid/241/9765.html",
           "scope": "person_profile"
         }
-      ],
-      "paper_ids": [
-        "mlai-c72",
-        "mlai-c28"
       ]
     },
     {
@@ -84,6 +84,18 @@
         "Self-Supervised Learning",
         "Computer Vision",
         "Machine Learning"
+      ],
+      "paper_ids": [
+        "mlai-c174",
+        "mlai-c169",
+        "mlai-c146",
+        "mlai-c143",
+        "mlai-c140",
+        "mlai-c138",
+        "mlai-c127",
+        "mlai-c94",
+        "mlai-c92",
+        "mlai-c79"
       ],
       "translations": {
         "ko": {
@@ -124,18 +136,6 @@
           "url": "https://dblp.org/pid/184/5625.html",
           "scope": "person_profile"
         }
-      ],
-      "paper_ids": [
-        "mlai-c174",
-        "mlai-c169",
-        "mlai-c146",
-        "mlai-c143",
-        "mlai-c140",
-        "mlai-c138",
-        "mlai-c127",
-        "mlai-c94",
-        "mlai-c92",
-        "mlai-c79"
       ]
     },
     {
@@ -154,6 +154,16 @@
         "Drug discovery",
         "Generative Model",
         "Large Language Model"
+      ],
+      "paper_ids": [
+        "mlai-c188",
+        "mlai-c182",
+        "mlai-j6",
+        "mlai-c165",
+        "mlai-c158",
+        "mlai-c130",
+        "mlai-c86",
+        "mlai-c66"
       ],
       "translations": {
         "ko": {
@@ -200,16 +210,6 @@
           "url": "https://dblp.org/rec/conf/iclr/ChoiKBH26",
           "scope": "publication_record"
         }
-      ],
-      "paper_ids": [
-        "mlai-c188",
-        "mlai-c182",
-        "mlai-j6",
-        "mlai-c165",
-        "mlai-c158",
-        "mlai-c130",
-        "mlai-c86",
-        "mlai-c66"
       ]
     },
     {
@@ -228,6 +228,7 @@
         "LLM Reasoning",
         "RAG"
       ],
+      "paper_ids": [],
       "translations": {
         "ko": {
           "research_summary": "공식 PEOPLE에는 LLM 추론과 RAG가 관심분야로 명시되어 있다. KIXLAB·타 전공 동명이인 검색 결과와의 동일인 또는 공동지도 여부를 확인하지 못해 외부 프로필·실적을 합치지 않았다.",
@@ -250,8 +251,7 @@
           "url": "https://www.mlai-kaist.com/people",
           "scope": "official_roster"
         }
-      ],
-      "paper_ids": []
+      ]
     },
     {
       "id": "mlai-heejun-lee",
@@ -270,6 +270,16 @@
         "Computer Vision",
         "Transformers",
         "Efficient Neural Network"
+      ],
+      "paper_ids": [
+        "mlai-c189",
+        "mlai-c183",
+        "mlai-j6",
+        "mlai-c160",
+        "mlai-c143",
+        "mlai-c140",
+        "mlai-c122",
+        "mlai-c94"
       ],
       "translations": {
         "ko": {
@@ -308,16 +318,6 @@
           "url": "https://dblp.org/rec/journals/tmlr/LeeLPKBKWJLBWFHBS26",
           "scope": "publication_record"
         }
-      ],
-      "paper_ids": [
-        "mlai-c189",
-        "mlai-c183",
-        "mlai-j6",
-        "mlai-c160",
-        "mlai-c143",
-        "mlai-c140",
-        "mlai-c122",
-        "mlai-c94"
       ]
     },
     {
@@ -339,6 +339,14 @@
         "AI Safety",
         "Post-training",
         "Alignment"
+      ],
+      "paper_ids": [
+        "mlai-c186",
+        "mlai-c185",
+        "mlai-c184",
+        "mlai-c180",
+        "mlai-j6",
+        "mlai-c156"
       ],
       "translations": {
         "ko": {
@@ -394,14 +402,6 @@
           "url": "https://dblp.org/rec/journals/tmlr/LeeLPKBKWJLBWFHBS26",
           "scope": "publication_record"
         }
-      ],
-      "paper_ids": [
-        "mlai-c186",
-        "mlai-c185",
-        "mlai-c184",
-        "mlai-c180",
-        "mlai-j6",
-        "mlai-c156"
       ]
     },
     {
@@ -419,6 +419,11 @@
       "primary_areas": [
         "Computer Vision",
         "Reinforcement Learning"
+      ],
+      "paper_ids": [
+        "mlai-c155",
+        "mlai-c34",
+        "mlai-w8"
       ],
       "translations": {
         "ko": {
@@ -457,11 +462,6 @@
           "url": "https://dblp.org/rec/journals/corr/abs-2510-21379",
           "scope": "publication_record"
         }
-      ],
-      "paper_ids": [
-        "mlai-c155",
-        "mlai-c34",
-        "mlai-w8"
       ]
     },
     {
@@ -479,6 +479,11 @@
       "primary_areas": [
         "Speech",
         "Generative Models"
+      ],
+      "paper_ids": [
+        "mlai-c98",
+        "mlai-c59",
+        "mlai-c55"
       ],
       "translations": {
         "ko": {
@@ -507,11 +512,6 @@
           "url": "https://kevinmin95.github.io/",
           "scope": "personal_website"
         }
-      ],
-      "paper_ids": [
-        "mlai-c98",
-        "mlai-c59",
-        "mlai-c55"
       ]
     },
     {
@@ -529,6 +529,9 @@
       "primary_areas": [
         "Computer Vision",
         "Multimodal"
+      ],
+      "paper_ids": [
+        "mlai-c111"
       ],
       "translations": {
         "ko": {
@@ -552,9 +555,6 @@
           "url": "https://www.mlai-kaist.com/people",
           "scope": "official_roster"
         }
-      ],
-      "paper_ids": [
-        "mlai-c111"
       ]
     },
     {
@@ -573,6 +573,7 @@
         "Spatial AI",
         "Robotics"
       ],
+      "paper_ids": [],
       "translations": {
         "ko": {
           "research_summary": "Embodied AI와 공간 AI·로보틱스를 연구한다. 공식 PEOPLE의 Embodied AI 표기와 본인 홈페이지에서 연결된 Scholar의 Spatial AI·Robotics 관심분야가 일치한다.",
@@ -603,8 +604,7 @@
           "url": "https://scholar.google.com/citations?user=9Vx4BLgAAAAJ&hl=en",
           "scope": "person_profile"
         }
-      ],
-      "paper_ids": []
+      ]
     },
     {
       "id": "mlai-yukyeong-lee",
@@ -621,6 +621,9 @@
       "primary_areas": [
         "Agentic AI",
         "Self-Evolving AI"
+      ],
+      "paper_ids": [
+        "mlai-c179"
       ],
       "translations": {
         "ko": {
@@ -654,9 +657,6 @@
           "url": "https://dblp.org/rec/journals/corr/abs-2608-29310",
           "scope": "publication_record"
         }
-      ],
-      "paper_ids": [
-        "mlai-c179"
       ]
     },
     {
@@ -678,6 +678,31 @@
         "Distillation",
         "Natural Language Understanding",
         "Deep Learning"
+      ],
+      "paper_ids": [
+        "mlai-c191",
+        "mlai-c190",
+        "mlai-c186",
+        "mlai-c185",
+        "mlai-c181",
+        "mlai-j6",
+        "mlai-c172",
+        "mlai-c161",
+        "mlai-c149",
+        "mlai-c142",
+        "mlai-c136",
+        "mlai-c118",
+        "mlai-c115",
+        "mlai-c110",
+        "mlai-c98",
+        "mlai-c95",
+        "mlai-c94",
+        "mlai-c81",
+        "mlai-c66",
+        "mlai-c57",
+        "mlai-c54",
+        "mlai-c37",
+        "mlai-c24"
       ],
       "translations": {
         "ko": {
@@ -738,31 +763,6 @@
           "url": "https://dblp.org/rec/journals/corr/abs-2605-18864",
           "scope": "publication_record"
         }
-      ],
-      "paper_ids": [
-        "mlai-c191",
-        "mlai-c190",
-        "mlai-c186",
-        "mlai-c185",
-        "mlai-c181",
-        "mlai-j6",
-        "mlai-c172",
-        "mlai-c161",
-        "mlai-c149",
-        "mlai-c142",
-        "mlai-c136",
-        "mlai-c118",
-        "mlai-c115",
-        "mlai-c110",
-        "mlai-c98",
-        "mlai-c95",
-        "mlai-c94",
-        "mlai-c81",
-        "mlai-c66",
-        "mlai-c57",
-        "mlai-c54",
-        "mlai-c37",
-        "mlai-c24"
       ]
     },
     {
@@ -787,6 +787,10 @@
         "Self-Improving Agents",
         "Multimodal AI",
         "Deep Learning"
+      ],
+      "paper_ids": [
+        "mlai-c175",
+        "mlai-c99"
       ],
       "translations": {
         "ko": {
@@ -831,10 +835,6 @@
           "url": "https://dblp.org/pid/264/6398.html",
           "scope": "person_profile"
         }
-      ],
-      "paper_ids": [
-        "mlai-c175",
-        "mlai-c99"
       ]
     },
     {
@@ -855,6 +855,18 @@
         "NLP",
         "IR",
         "LLMs"
+      ],
+      "paper_ids": [
+        "mlai-c171",
+        "mlai-c170",
+        "mlai-c152",
+        "mlai-c150",
+        "mlai-c125",
+        "mlai-c118",
+        "mlai-c116",
+        "mlai-c106",
+        "mlai-c97",
+        "mlai-c80"
       ],
       "translations": {
         "ko": {
@@ -893,18 +905,6 @@
           "url": "https://dblp.org/rec/conf/acl/YeoKJBH26",
           "scope": "publication_record"
         }
-      ],
-      "paper_ids": [
-        "mlai-c171",
-        "mlai-c170",
-        "mlai-c152",
-        "mlai-c150",
-        "mlai-c125",
-        "mlai-c118",
-        "mlai-c116",
-        "mlai-c106",
-        "mlai-c97",
-        "mlai-c80"
       ]
     },
     {
@@ -923,6 +923,14 @@
         "Generative Models",
         "Computer Vision",
         "Machine Learning"
+      ],
+      "paper_ids": [
+        "mlai-c173",
+        "mlai-c167",
+        "mlai-c163",
+        "mlai-c145",
+        "mlai-c135",
+        "mlai-c111"
       ],
       "translations": {
         "ko": {
@@ -956,14 +964,6 @@
           "url": "https://scholar.google.com/citations?user=5SHoqOkAAAAJ&hl",
           "scope": "person_profile"
         }
-      ],
-      "paper_ids": [
-        "mlai-c173",
-        "mlai-c167",
-        "mlai-c163",
-        "mlai-c145",
-        "mlai-c135",
-        "mlai-c111"
       ]
     },
     {
@@ -982,6 +982,12 @@
         "Generative Models",
         "Computer Vision",
         "Machine Learning"
+      ],
+      "paper_ids": [
+        "mlai-c178",
+        "mlai-c173",
+        "mlai-c167",
+        "mlai-c163"
       ],
       "translations": {
         "ko": {
@@ -1025,12 +1031,6 @@
           "url": "https://dblp.org/rec/journals/corr/abs-2605-17873",
           "scope": "publication_record"
         }
-      ],
-      "paper_ids": [
-        "mlai-c178",
-        "mlai-c173",
-        "mlai-c167",
-        "mlai-c163"
       ]
     },
     {
@@ -1048,6 +1048,21 @@
       "primary_areas": [
         "Natural Language Processing",
         "Generative Models"
+      ],
+      "paper_ids": [
+        "mlai-j6",
+        "mlai-c156",
+        "mlai-c155",
+        "mlai-c149",
+        "mlai-c147",
+        "mlai-c142",
+        "mlai-c120",
+        "mlai-c93",
+        "mlai-c59",
+        "mlai-c55",
+        "mlai-c52",
+        "mlai-c45",
+        "mlai-c31"
       ],
       "translations": {
         "ko": {
@@ -1086,21 +1101,6 @@
           "url": "https://dblp.org/rec/journals/corr/abs-2510-21379",
           "scope": "publication_record"
         }
-      ],
-      "paper_ids": [
-        "mlai-j6",
-        "mlai-c156",
-        "mlai-c155",
-        "mlai-c149",
-        "mlai-c147",
-        "mlai-c142",
-        "mlai-c120",
-        "mlai-c93",
-        "mlai-c59",
-        "mlai-c55",
-        "mlai-c52",
-        "mlai-c45",
-        "mlai-c31"
       ]
     },
     {
@@ -1124,6 +1124,13 @@
         "Neural Network Quantization",
         "Efficient Inference",
         "GPU Kernels"
+      ],
+      "paper_ids": [
+        "mlai-c179",
+        "mlai-c146",
+        "mlai-c143",
+        "mlai-c82",
+        "mlai-c69"
       ],
       "translations": {
         "ko": {
@@ -1168,13 +1175,6 @@
           "url": "https://dblp.org/rec/journals/corr/abs-2608-29310",
           "scope": "publication_record"
         }
-      ],
-      "paper_ids": [
-        "mlai-c179",
-        "mlai-c146",
-        "mlai-c143",
-        "mlai-c82",
-        "mlai-c69"
       ]
     },
     {
@@ -1191,6 +1191,7 @@
       "primary_areas": [
         "Continual Learning"
       ],
+      "paper_ids": [],
       "translations": {
         "ko": {
           "research_summary": "공식 PEOPLE에 Continual Learning이 연구분야로 명시되어 있다. Jiongdao Jin으로 표기된 외부 저자와의 동일인 근거가 충분하지 않아 관련 논문을 자동 합치지 않았다.",
@@ -1211,8 +1212,7 @@
           "url": "https://www.mlai-kaist.com/people",
           "scope": "official_roster"
         }
-      ],
-      "paper_ids": []
+      ]
     },
     {
       "id": "mlai-kangsan-kim",
@@ -1230,6 +1230,16 @@
         "Agents",
         "Multimodal",
         "Multimodal LLM"
+      ],
+      "paper_ids": [
+        "mlai-c184",
+        "mlai-c181",
+        "mlai-c176",
+        "mlai-c171",
+        "mlai-c169",
+        "mlai-c168",
+        "mlai-c150",
+        "mlai-c146"
       ],
       "translations": {
         "ko": {
@@ -1283,16 +1293,6 @@
           "url": "https://dblp.org/rec/conf/acl/YeoKJBH26",
           "scope": "publication_record"
         }
-      ],
-      "paper_ids": [
-        "mlai-c184",
-        "mlai-c181",
-        "mlai-c176",
-        "mlai-c171",
-        "mlai-c169",
-        "mlai-c168",
-        "mlai-c150",
-        "mlai-c146"
       ]
     },
     {
@@ -1316,6 +1316,9 @@
         "Drug Discovery",
         "Large Language Model",
         "Artificial Intelligence"
+      ],
+      "paper_ids": [
+        "mlai-c182"
       ],
       "translations": {
         "ko": {
@@ -1351,9 +1354,6 @@
           "url": "https://scholar.google.co.kr/citations?user=ChXZTg4AAAAJ&hl=ko",
           "scope": "person_profile"
         }
-      ],
-      "paper_ids": [
-        "mlai-c182"
       ]
     },
     {
@@ -1369,6 +1369,16 @@
       ],
       "primary_areas": [
         "Large Language Models"
+      ],
+      "paper_ids": [
+        "mlai-c186",
+        "mlai-c185",
+        "mlai-c184",
+        "mlai-c180",
+        "mlai-c179",
+        "mlai-c178",
+        "mlai-c165",
+        "mlai-c157"
       ],
       "translations": {
         "ko": {
@@ -1435,16 +1445,6 @@
           "url": "https://dblp.org/rec/conf/iclr/ChoiKBH26",
           "scope": "publication_record"
         }
-      ],
-      "paper_ids": [
-        "mlai-c186",
-        "mlai-c185",
-        "mlai-c184",
-        "mlai-c180",
-        "mlai-c179",
-        "mlai-c178",
-        "mlai-c165",
-        "mlai-c157"
       ]
     },
     {
@@ -1465,6 +1465,7 @@
         "Agentic AI",
         "Knowledge Distillation"
       ],
+      "paper_ids": [],
       "translations": {
         "ko": {
           "research_summary": "공식 PEOPLE에 언어모델·에이전트 AI·지식 증류가 관심분야로 명시되어 있다. 본인으로 검증된 외부 학술 프로필과 대표 논문은 추가 확인이 필요하다.",
@@ -1489,8 +1490,7 @@
           "url": "https://www.mlai-kaist.com/people",
           "scope": "official_roster"
         }
-      ],
-      "paper_ids": []
+      ]
     },
     {
       "id": "mlai-daegyu-sung",
@@ -1507,6 +1507,9 @@
       "primary_areas": [
         "Coding Agent",
         "Agentic AI"
+      ],
+      "paper_ids": [
+        "mlai-c179"
       ],
       "translations": {
         "ko": {
@@ -1545,9 +1548,6 @@
           "url": "https://dblp.org/rec/journals/corr/abs-2608-29310",
           "scope": "publication_record"
         }
-      ],
-      "paper_ids": [
-        "mlai-c179"
       ]
     },
     {
@@ -1570,6 +1570,7 @@
         "AI4Science",
         "Agents"
       ],
+      "paper_ids": [],
       "translations": {
         "ko": {
           "research_summary": "공식 MS 프로필에 LLM·RAG·AI4Science·에이전트가 관심분야로 명시되어 있다. PhD 동명이인과 저자명이 겹쳐 개별 신원 근거 없는 논문·학술DB 프로필은 합치지 않았다.",
@@ -1596,8 +1597,7 @@
           "url": "https://www.mlai-kaist.com/people",
           "scope": "official_roster"
         }
-      ],
-      "paper_ids": []
+      ]
     },
     {
       "id": "mlai-aoxuan-silvia-zhang",
@@ -1617,6 +1617,10 @@
         "Generative Models",
         "Weight Space Learning",
         "Machine Learning"
+      ],
+      "paper_ids": [
+        "mlai-c166",
+        "mlai-c155"
       ],
       "translations": {
         "ko": {
@@ -1667,10 +1671,6 @@
           "url": "https://dblp.org/rec/journals/corr/abs-2510-21379",
           "scope": "publication_record"
         }
-      ],
-      "paper_ids": [
-        "mlai-c166",
-        "mlai-c155"
       ]
     },
     {
@@ -1691,6 +1691,7 @@
         "Agentic AI",
         "AI for finance"
       ],
+      "paper_ids": [],
       "translations": {
         "ko": {
           "research_summary": "공식 관심분야는 자기진화 AI·에이전트 AI·금융 AI다. 외부 DBLP의 EvolveTrade 저자명은 발견했으나 이번 파일의 대표 논문 ID는 기존 공식 목록에서 확인된 것만 연결한다.",
@@ -1715,8 +1716,7 @@
           "url": "https://www.mlai-kaist.com/people",
           "scope": "official_roster"
         }
-      ],
-      "paper_ids": []
+      ]
     },
     {
       "id": "mlai-woongyeong-yeo",
@@ -1736,6 +1736,13 @@
         "Machine Learning",
         "Natural Language Processing",
         "Large Language Models"
+      ],
+      "paper_ids": [
+        "mlai-c184",
+        "mlai-c178",
+        "mlai-c171",
+        "mlai-c168",
+        "mlai-c146"
       ],
       "translations": {
         "ko": {
@@ -1789,13 +1796,6 @@
           "url": "https://dblp.org/rec/conf/acl/YeoKJBH26",
           "scope": "publication_record"
         }
-      ],
-      "paper_ids": [
-        "mlai-c184",
-        "mlai-c178",
-        "mlai-c171",
-        "mlai-c168",
-        "mlai-c146"
       ]
     },
     {
@@ -1816,6 +1816,7 @@
         "Research Agent",
         "LLMs"
       ],
+      "paper_ids": [],
       "translations": {
         "ko": {
           "research_summary": "공식 PEOPLE에 자기개선 에이전트·연구 에이전트·LLM이 관심분야로 명시되어 있다. 본인 홈페이지가 아닌 중복 링크는 제외했고 외부 학술 프로필은 추가 검토가 필요하다.",
@@ -1840,8 +1841,7 @@
           "url": "https://www.mlai-kaist.com/people",
           "scope": "official_roster"
         }
-      ],
-      "paper_ids": []
+      ]
     },
     {
       "id": "mlai-hanna-lee",
@@ -1859,6 +1859,7 @@
         "Agentic AI",
         "Parameter-Efficient Fine-Tuning"
       ],
+      "paper_ids": [],
       "translations": {
         "ko": {
           "research_summary": "공식 관심분야는 에이전트 AI와 파라미터 효율적 미세조정이다. 본인 홈페이지가 아닌 중복 링크는 제외했고, 별도 학술 프로필·논문 연결은 추가 검토가 필요하다.",
@@ -1881,8 +1882,7 @@
           "url": "https://www.mlai-kaist.com/people",
           "scope": "official_roster"
         }
-      ],
-      "paper_ids": []
+      ]
     },
     {
       "id": "mlai-hyomin-lee",
@@ -1899,6 +1899,10 @@
       "primary_areas": [
         "Safe AI",
         "Trustworthy AI"
+      ],
+      "paper_ids": [
+        "mlai-c184",
+        "mlai-c180"
       ],
       "translations": {
         "ko": {
@@ -1937,10 +1941,6 @@
           "url": "https://dblp.org/rec/conf/emnlp/LeePCALH26",
           "scope": "publication_record"
         }
-      ],
-      "paper_ids": [
-        "mlai-c184",
-        "mlai-c180"
       ]
     },
     {
@@ -1958,6 +1958,9 @@
       "primary_areas": [
         "LLMs",
         "Weight Space Learning"
+      ],
+      "paper_ids": [
+        "mlai-c177"
       ],
       "translations": {
         "ko": {
@@ -1991,9 +1994,6 @@
           "url": "https://dblp.org/rec/journals/corr/abs-2609-09241",
           "scope": "publication_record"
         }
-      ],
-      "paper_ids": [
-        "mlai-c177"
       ]
     },
     {
@@ -2011,6 +2011,9 @@
       "primary_areas": [
         "Generative Models",
         "AI in biology"
+      ],
+      "paper_ids": [
+        "mlai-c187"
       ],
       "translations": {
         "ko": {
@@ -2034,9 +2037,6 @@
           "url": "https://www.mlai-kaist.com/people",
           "scope": "official_roster"
         }
-      ],
-      "paper_ids": [
-        "mlai-c187"
       ]
     },
     {
@@ -2055,6 +2055,7 @@
         "LLMs",
         "Agentic AI"
       ],
+      "paper_ids": [],
       "translations": {
         "ko": {
           "research_summary": "공식 PEOPLE에 LLM과 에이전트 AI가 관심분야로 명시되어 있다. 독립적으로 검증된 개인 홈페이지·Scholar·DBLP 및 대표 논문은 추가 확인이 필요하다.",
@@ -2077,8 +2078,7 @@
           "url": "https://www.mlai-kaist.com/people",
           "scope": "official_roster"
         }
-      ],
-      "paper_ids": []
+      ]
     },
     {
       "id": "mlai-myeongkyun-cho",
@@ -2096,6 +2096,7 @@
         "Self-Evolving AI",
         "Data-Efficient Learning"
       ],
+      "paper_ids": [],
       "translations": {
         "ko": {
           "research_summary": "공식 관심분야는 자기진화 AI와 데이터 효율적 학습이다. 본인으로 검증된 외부 학술 프로필·대표 논문은 추가 확인이 필요하다.",
@@ -2118,8 +2119,7 @@
           "url": "https://www.mlai-kaist.com/people",
           "scope": "official_roster"
         }
-      ],
-      "paper_ids": []
+      ]
     },
     {
       "id": "mlai-taeil-kim",
@@ -2136,6 +2136,10 @@
       "primary_areas": [
         "Agentic AI",
         "Memory"
+      ],
+      "paper_ids": [
+        "mlai-c181",
+        "mlai-c176"
       ],
       "translations": {
         "ko": {
@@ -2164,10 +2168,6 @@
           "url": "https://dblp.org/rec/journals/corr/abs-2604-14004",
           "scope": "publication_record"
         }
-      ],
-      "paper_ids": [
-        "mlai-c181",
-        "mlai-c176"
       ]
     },
     {
@@ -2188,6 +2188,7 @@
         "Natural Language Processing",
         "AI Agent"
       ],
+      "paper_ids": [],
       "translations": {
         "ko": {
           "research_summary": "자연어 처리·LLM·AI 에이전트에 관심이 있으며, 공식 PEOPLE과 본인 홈페이지에서 연결된 Scholar 관심분야가 일치한다.",
@@ -2220,8 +2221,7 @@
           "url": "https://scholar.google.com/citations?user=soDzeokAAAAJ&hl=ko",
           "scope": "person_profile"
         }
-      ],
-      "paper_ids": []
+      ]
     },
     {
       "id": "mlai-dongmin-kim",
@@ -2237,6 +2237,7 @@
       "primary_areas": [
         "Weight-Space Learning"
       ],
+      "paper_ids": [],
       "translations": {
         "ko": {
           "research_summary": "공식 PEOPLE에 Weight-Space Learning이 관심분야로 명시되어 있다. 별도 본인 홈페이지·학술DB 신원과 대표 논문은 추가 검토가 필요하다.",
@@ -2257,8 +2258,7 @@
           "url": "https://www.mlai-kaist.com/people",
           "scope": "official_roster"
         }
-      ],
-      "paper_ids": []
+      ]
     },
     {
       "id": "mlai-chanuk-lee",
@@ -2277,6 +2277,9 @@
         "Reinforcement Learning",
         "LLM Post-Training",
         "Natural Language Understanding"
+      ],
+      "paper_ids": [
+        "mlai-c172"
       ],
       "translations": {
         "ko": {
@@ -2315,9 +2318,6 @@
           "url": "https://dblp.org/rec/journals/corr/abs-2605-18864",
           "scope": "publication_record"
         }
-      ],
-      "paper_ids": [
-        "mlai-c172"
       ]
     },
     {
@@ -2338,6 +2338,7 @@
         "Agentic AI",
         "LLM Application"
       ],
+      "paper_ids": [],
       "translations": {
         "ko": {
           "research_summary": "공식 관심분야는 LLM 추론·에이전트 AI·LLM 응용이다. 공식 연결 홈페이지는 확인했으나 Scholar·DBLP와 대표 논문은 추가 검토가 필요하다.",
@@ -2367,8 +2368,7 @@
           "url": "http://71c1nw00n.github.io",
           "scope": "personal_website"
         }
-      ],
-      "paper_ids": []
+      ]
     },
     {
       "id": "mlai-minjae-kim",
@@ -2388,6 +2388,7 @@
         "Agentic AI",
         "RAG"
       ],
+      "paper_ids": [],
       "translations": {
         "ko": {
           "research_summary": "공식 PEOPLE에 LLM·에이전트 AI·RAG가 관심분야로 명시되어 있다. 본인으로 검증된 외부 학술 프로필·대표 논문은 추가 확인이 필요하다.",
@@ -2412,8 +2413,7 @@
           "url": "https://www.mlai-kaist.com/people",
           "scope": "official_roster"
         }
-      ],
-      "paper_ids": []
+      ]
     },
     {
       "id": "mlai-geunhyoung-kim",
@@ -2435,6 +2435,7 @@
         "Tokenization",
         "Embedding"
       ],
+      "paper_ids": [],
       "translations": {
         "ko": {
           "research_summary": "공식 관심분야는 에이전트 AI, 어텐션 최적화, 토큰화와 임베딩이다. 실제 수행 논문과 본인 학술DB 프로필은 추가 검토가 필요하다.",
@@ -2461,8 +2462,7 @@
           "url": "https://www.mlai-kaist.com/people",
           "scope": "official_roster"
         }
-      ],
-      "paper_ids": []
+      ]
     }
   ],
   "papers": [
@@ -2471,6 +2471,7 @@
       "title": "On the Geometry and Latent-Space Composition of Hypernetwork-Generated LoRAs",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C191",
       "year": 2026,
       "authors": [
@@ -2494,6 +2495,7 @@
       "title": "Agent Explorative Policy Optimization for Multimodal Agentic Reasoning",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2605.28774",
       "lab_code": "C190",
       "year": 2026,
       "authors": [
@@ -2519,14 +2521,14 @@
           "label": "[paper]",
           "url": "https://arxiv.org/abs/2605.28774"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2605.28774"
+      ]
     },
     {
       "id": "mlai-c189",
       "title": "Visual Anchoring for Scenario-Guided Forecasting",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C189",
       "year": 2026,
       "authors": [
@@ -2549,6 +2551,7 @@
       "title": "ES-Merging: Biological MLLM Merging via Embedding Space Signals",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2603.14405",
       "lab_code": "C188",
       "year": 2026,
       "authors": [
@@ -2568,14 +2571,14 @@
           "label": "[paper]",
           "url": "https://arxiv.org/abs/2603.14405"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2603.14405"
+      ]
     },
     {
       "id": "mlai-c187",
       "title": "Synthon Contrastive Learning for Synthesizable 3D Molecule Generation",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C187",
       "year": 2026,
       "authors": [
@@ -2597,6 +2600,7 @@
       "title": "PREPING: Building Agent Memory without Tasks",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2605.13880",
       "lab_code": "C186",
       "year": 2026,
       "authors": [
@@ -2620,14 +2624,14 @@
           "label": "[paper]",
           "url": "https://arxiv.org/abs/2605.13880"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2605.13880"
+      ]
     },
     {
       "id": "mlai-c185",
       "title": "ThinkSafe: Self-Generated Safety Alignment for Reasoning Models",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2601.23143",
       "lab_code": "C185",
       "year": 2026,
       "authors": [
@@ -2656,14 +2660,14 @@
           "label": "[paper]",
           "url": "https://arxiv.org/abs/2601.23143"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2601.23143"
+      ]
     },
     {
       "id": "mlai-c184",
       "title": "It Takes Two: Complementary Self-Distillation for Contextual Integrity in LLMs",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2605.20258",
       "lab_code": "C184",
       "year": 2026,
       "authors": [
@@ -2694,14 +2698,14 @@
           "label": "[paper]",
           "url": "https://arxiv.org/abs/2605.20258"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2605.20258"
+      ]
     },
     {
       "id": "mlai-c183",
       "title": "Multimodal Collaborative Debate for Zero-Shot Time Series Reasoning",
       "venue": "EMNLP",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2601.19151",
       "lab_code": "C183",
       "year": 2026,
       "authors": [
@@ -2722,14 +2726,14 @@
           "label": "[paper]",
           "url": "https://arxiv.org/abs/2601.19151"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2601.19151"
+      ]
     },
     {
       "id": "mlai-c182",
       "title": "AdaPath: Query-Adaptive Path-Finding via Path-Bank for Multi-Hop Implicit Biomedical KGQA",
       "venue": "EMNLP",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=nmTuSpNDjl&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DEMNLP%2F2026%2FConference%2FAuthors%23your-submissions)",
       "lab_code": "C182",
       "year": 2026,
       "authors": [
@@ -2750,14 +2754,14 @@
           "label": "[paper]",
           "url": "https://openreview.net/forum?id=nmTuSpNDjl&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DEMNLP%2F2026%2FConference%2FAuthors%23your-submissions)"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=nmTuSpNDjl&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DEMNLP%2F2026%2FConference%2FAuthors%23your-submissions)"
+      ]
     },
     {
       "id": "mlai-c181",
       "title": "Memory Transfer Learning: How Memories are Transferred Across Domains in Coding Agents",
       "venue": "EMNLP",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2604.14004",
       "lab_code": "C181",
       "year": 2026,
       "authors": [
@@ -2783,14 +2787,14 @@
           "label": "[paper]",
           "url": "https://arxiv.org/abs/2604.14004"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2604.14004"
+      ]
     },
     {
       "id": "mlai-c180",
       "title": "T-MAP: Red-Teaming LLM Agents with Trajectory-aware Evolutionary Search",
       "venue": "EMNLP",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2603.22341",
       "lab_code": "C180",
       "year": 2026,
       "authors": [
@@ -2816,14 +2820,14 @@
           "label": "[paper]",
           "url": "https://arxiv.org/abs/2603.22341"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2603.22341"
+      ]
     },
     {
       "id": "mlai-c179",
       "title": "Super Library Agent: Joint Generation and Maintenance of Multiple Applications Beyond the Single Codebase",
       "venue": "EMNLP Findings",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=2SU5ei7ACC#discussion",
       "lab_code": "C179",
       "year": 2026,
       "authors": [
@@ -2849,14 +2853,14 @@
           "label": "[paper]",
           "url": "https://openreview.net/forum?id=2SU5ei7ACC#discussion"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=2SU5ei7ACC#discussion"
+      ]
     },
     {
       "id": "mlai-c178",
       "title": "HINT-SD: Targeted Hindsight Self-Distillation for Long-Horizon Agents",
       "venue": "EMNLP Findings",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2605.17873",
       "lab_code": "C178",
       "year": 2026,
       "authors": [
@@ -2896,14 +2900,14 @@
           "label": "[paper]",
           "url": "https://arxiv.org/abs/2605.17873"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2605.17873"
+      ]
     },
     {
       "id": "mlai-c177",
       "title": "Distribution-Consistent Inference for Dynamic Sparse Mixture-of-Experts",
       "venue": "EMNLP Findings",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=WrU3d1Ul5Y#discussion",
       "lab_code": "C177",
       "year": 2026,
       "authors": [
@@ -2922,14 +2926,14 @@
           "label": "[paper]",
           "url": "https://openreview.net/forum?id=WrU3d1Ul5Y#discussion"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=WrU3d1Ul5Y#discussion"
+      ]
     },
     {
       "id": "mlai-c176",
       "title": "Agentic Memory Distillation: Empowering Small LLM Agents with Hierarchical Teacher Memory",
       "venue": "EMNLP Findings",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2608.07169",
       "lab_code": "C176",
       "year": 2026,
       "authors": [
@@ -2952,14 +2956,14 @@
           "label": "[paper]",
           "url": "https://arxiv.org/abs/2608.07169"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2608.07169"
+      ]
     },
     {
       "id": "mlai-j6",
       "title": "Rethinking Reward Models for Multi-Domain Test-Time Scaling",
       "venue": "TMLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/pdf/2510.00492",
       "lab_code": "J6",
       "year": 2026,
       "authors": [
@@ -2994,14 +2998,14 @@
           "label": "[paper]",
           "url": "https://arxiv.org/pdf/2510.00492"
         }
-      ],
-      "paper_url": "https://arxiv.org/pdf/2510.00492"
+      ]
     },
     {
       "id": "mlai-c175",
       "title": "Learning from Adversity: Semantic-Aware Mask Refinement through Adversarial Perturbation",
       "venue": "ECCV",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://phoenix-eccv26.github.io/",
       "lab_code": "C175",
       "year": 2026,
       "authors": [
@@ -3019,14 +3023,14 @@
           "label": "[paper]",
           "url": "https://phoenix-eccv26.github.io/"
         }
-      ],
-      "paper_url": "https://phoenix-eccv26.github.io/"
+      ]
     },
     {
       "id": "mlai-c174",
       "title": "MultihopSpatial: Multi-hop Compositional Spatial Reasoning Benchmark for Vision-Language Model",
       "venue": "ECCV",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/pdf/2603.18892",
       "lab_code": "C174",
       "year": 2026,
       "authors": [
@@ -3050,14 +3054,14 @@
           "label": "[paper]",
           "url": "https://arxiv.org/pdf/2603.18892"
         }
-      ],
-      "paper_url": "https://arxiv.org/pdf/2603.18892"
+      ]
     },
     {
       "id": "mlai-c173",
       "title": "Self-Refining Video Sampling",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2601.18577",
       "lab_code": "C173",
       "year": 2026,
       "authors": [
@@ -3081,14 +3085,14 @@
           "label": "[paper]",
           "url": "https://arxiv.org/abs/2601.18577"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2601.18577"
+      ]
     },
     {
       "id": "mlai-c172",
       "title": "SAGE: Shaping Anchors for Guided Exploration in RLVR of LLMs",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2605.18864v1",
       "lab_code": "C172",
       "year": 2026,
       "authors": [
@@ -3110,14 +3114,14 @@
           "label": "[paper]",
           "url": "https://arxiv.org/abs/2605.18864v1"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2605.18864v1"
+      ]
     },
     {
       "id": "mlai-c171",
       "title": "UniversalRAG: Retrieval-Augmented Generation over Corpora of Diverse Modalities and Granularities",
       "venue": "ACL",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2504.20734",
       "lab_code": "C171",
       "year": 2026,
       "authors": [
@@ -3141,14 +3145,14 @@
           "label": "[paper]",
           "url": "https://arxiv.org/abs/2504.20734"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2504.20734"
+      ]
     },
     {
       "id": "mlai-c170",
       "title": "When Thoughts Meet Facts: Reusable Reasoning for Long-Context LMs",
       "venue": "ACL",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2510.07499",
       "lab_code": "C170",
       "year": 2026,
       "authors": [
@@ -3169,14 +3173,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2510.07499"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2510.07499"
+      ]
     },
     {
       "id": "mlai-c169",
       "title": "HoliSafe: Holistic Safety Benchmarking and Modeling for Vision-Language Model",
       "venue": "CVPR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://youngwanlee.github.io/holisafe/",
       "lab_code": "C169",
       "year": 2026,
       "authors": [
@@ -3204,14 +3208,14 @@
           "label": "paper",
           "url": "https://youngwanlee.github.io/holisafe/"
         }
-      ],
-      "paper_url": "https://youngwanlee.github.io/holisafe/"
+      ]
     },
     {
       "id": "mlai-c168",
       "title": "WorldMM: Dynamic Multimodal Memory Agent for Long Video Reasoning",
       "venue": "CVPR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2512.02425",
       "lab_code": "C168",
       "year": 2026,
       "authors": [
@@ -3235,14 +3239,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2512.02425"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2512.02425"
+      ]
     },
     {
       "id": "mlai-c167",
       "title": "Avatar Forcing: Real-Time Interactive Head Avatar Generation for Natural Conversation",
       "venue": "CVPR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2601.00664",
       "lab_code": "C167",
       "year": 2026,
       "authors": [
@@ -3264,14 +3268,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2601.00664"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2601.00664"
+      ]
     },
     {
       "id": "mlai-c166",
       "title": "LS-Merge: Merging Language Models in Latent Space",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=VSDV0SWwOC",
       "lab_code": "C166",
       "year": 2026,
       "authors": [
@@ -3294,14 +3298,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=VSDV0SWwOC"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=VSDV0SWwOC"
+      ]
     },
     {
       "id": "mlai-c165",
       "title": "Multimodal Prompt Optimization: Why Not Leverage Multiple Modalities for MLLMs",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2510.09201",
       "lab_code": "C165",
       "year": 2026,
       "authors": [
@@ -3322,14 +3326,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2510.09201"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2510.09201"
+      ]
     },
     {
       "id": "mlai-c164",
       "title": "Multi-View Encoders for Performance Prediction in LLM-Based Agentic Workflows",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2505.19764",
       "lab_code": "C164",
       "year": 2026,
       "authors": [
@@ -3347,14 +3351,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2505.19764"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2505.19764"
+      ]
     },
     {
       "id": "mlai-c163",
       "title": "Frame Guidance: Training-Free Guidance for Frame-Level Control in Video Diffusion Model",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2506.07177",
       "lab_code": "C163",
       "year": 2026,
       "authors": [
@@ -3380,14 +3384,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2506.07177"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2506.07177"
+      ]
     },
     {
       "id": "mlai-c162",
       "title": "Paper2Code: Automating Code Generation from Scientific Papers in Machine Learning",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2504.17192",
       "lab_code": "C162",
       "year": 2026,
       "authors": [
@@ -3407,14 +3411,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2504.17192"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2504.17192"
+      ]
     },
     {
       "id": "mlai-c161",
       "title": "Distilling LLM Agent into Small Models with Retrieval and Code Tools",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2505.17612",
       "lab_code": "C161",
       "year": 2025,
       "authors": [
@@ -3438,14 +3442,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2505.17612"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2505.17612"
+      ]
     },
     {
       "id": "mlai-c160",
       "title": "Delta Attention: Fast and Accurate Sparse Attention Inference by Delta Correction",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2505.11254",
       "lab_code": "C160",
       "year": 2025,
       "authors": [
@@ -3464,14 +3468,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2505.11254"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2505.11254"
+      ]
     },
     {
       "id": "mlai-c159",
       "title": "Continuous Diffusion Model for Language Modeling",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2502.11564",
       "lab_code": "C159",
       "year": 2025,
       "authors": [
@@ -3488,14 +3492,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2502.11564"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2502.11564"
+      ]
     },
     {
       "id": "mlai-c158",
       "title": "Mol-LLaMA: Towards General Understanding of Molecules in Large Molecular Language Model",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2502.13449",
       "lab_code": "C158",
       "year": 2025,
       "authors": [
@@ -3515,14 +3519,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2502.13449"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2502.13449"
+      ]
     },
     {
       "id": "mlai-c157",
       "title": "System Prompt Optimization with Meta-Learning",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2505.09666",
       "lab_code": "C157",
       "year": 2025,
       "authors": [
@@ -3541,14 +3545,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2505.09666"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2505.09666"
+      ]
     },
     {
       "id": "mlai-c156",
       "title": "FedSVD: Adaptive Orthogonalization for Private Federated Learning with LoRA",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2505.12805",
       "lab_code": "C156",
       "year": 2025,
       "authors": [
@@ -3574,14 +3578,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2505.12805"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2505.12805"
+      ]
     },
     {
       "id": "mlai-c155",
       "title": "Cost-Sensitive Freeze-thaw Bayesian Optimization for Efficient Hyperparameter Tuning",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://neurips.cc/virtual/2025/poster/117353",
       "lab_code": "C155",
       "year": 2025,
       "authors": [
@@ -3608,14 +3612,14 @@
           "label": "paper",
           "url": "https://neurips.cc/virtual/2025/poster/117353"
         }
-      ],
-      "paper_url": "https://neurips.cc/virtual/2025/poster/117353"
+      ]
     },
     {
       "id": "mlai-c154",
       "title": "Sketch-of-Thought: Efficient LLM Reasoning with Adaptive Cognitive-Inspired Sketching",
       "venue": "EMNLP",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2503.05179",
       "lab_code": "C154",
       "year": 2025,
       "authors": [
@@ -3633,14 +3637,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2503.05179"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2503.05179"
+      ]
     },
     {
       "id": "mlai-c153",
       "title": "Efficient Real-time Refinement of Language Model Text Generation",
       "venue": "EMNLP",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2501.07824",
       "lab_code": "C153",
       "year": 2025,
       "authors": [
@@ -3659,14 +3663,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2501.07824"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2501.07824"
+      ]
     },
     {
       "id": "mlai-c152",
       "title": "Database-Augmented Query Representation for Information Retrieval",
       "venue": "EMNLP",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=u2QnYxsbow#discussion",
       "lab_code": "C152",
       "year": 2025,
       "authors": [
@@ -3687,14 +3691,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=u2QnYxsbow#discussion"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=u2QnYxsbow#discussion"
+      ]
     },
     {
       "id": "mlai-c151",
       "title": "Efficient Long Context Language Model Retrieval with Compression",
       "venue": "ACL",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2412.18232",
       "lab_code": "C151",
       "year": 2025,
       "authors": [
@@ -3714,14 +3718,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2412.18232"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2412.18232"
+      ]
     },
     {
       "id": "mlai-c150",
       "title": "VideoRAG: Retrieval-Augmented Generation over Video Corpus",
       "venue": "ACL Findings",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2501.05874",
       "lab_code": "C150",
       "year": 2025,
       "authors": [
@@ -3745,14 +3749,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2501.05874"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2501.05874"
+      ]
     },
     {
       "id": "mlai-c149",
       "title": "SafeRoute: Adaptive Model Selection for Efficient and Accurate Safety Guardrails in Large Language Models",
       "venue": "ACL Findings",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2502.12464",
       "lab_code": "C149",
       "year": 2025,
       "authors": [
@@ -3779,14 +3783,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2502.12464"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2502.12464"
+      ]
     },
     {
       "id": "mlai-c148",
       "title": "AutoML-Agent: A Multi-Agent LLM Framework for Full-Pipeline AutoML",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2410.02958",
       "lab_code": "C148",
       "year": 2025,
       "authors": [
@@ -3804,14 +3808,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2410.02958"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2410.02958"
+      ]
     },
     {
       "id": "mlai-c147",
       "title": "Bayesian Neural Scaling Laws Extrapolation with Prior-Fitted Networks",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2505.23032",
       "lab_code": "C147",
       "year": 2025,
       "authors": [
@@ -3835,14 +3839,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2505.23032"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2505.23032"
+      ]
     },
     {
       "id": "mlai-c146",
       "title": "VideoICL: Confidence-based Iterative In-context Learning for Out-of-Distribution Video Understanding",
       "venue": "CVPR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2412.02186",
       "lab_code": "C146",
       "year": 2025,
       "authors": [
@@ -3868,14 +3872,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2412.02186"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2412.02186"
+      ]
     },
     {
       "id": "mlai-c145",
       "title": "Silent Branding Attack: Trigger-free Data Poisoning Attack on Text-to-Image Diffusion Models",
       "venue": "CVPR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C145",
       "year": 2025,
       "authors": [
@@ -3901,6 +3905,7 @@
       "title": "ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models",
       "venue": "NAACL",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2404.07738",
       "lab_code": "C144",
       "year": 2025,
       "authors": [
@@ -3921,14 +3926,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2404.07738"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2404.07738"
+      ]
     },
     {
       "id": "mlai-c143",
       "title": "A Training-Free Sub-quadratic Cost Transformer Model Serving Framework with Hierarchically Pruned Attention",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=PTcMzQgKmn",
       "lab_code": "C143",
       "year": 2025,
       "authors": [
@@ -3956,14 +3961,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=PTcMzQgKmn"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=PTcMzQgKmn"
+      ]
     },
     {
       "id": "mlai-c142",
       "title": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=y3zswp3gek",
       "lab_code": "C142",
       "year": 2025,
       "authors": [
@@ -3990,14 +3995,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=y3zswp3gek"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=y3zswp3gek"
+      ]
     },
     {
       "id": "mlai-c141",
       "title": "Learning Diverse Attacks on Large Language Models for Robust Red-Teaming and Safety Tuning",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=1mXufFuv95",
       "lab_code": "C141",
       "year": 2025,
       "authors": [
@@ -4023,14 +4028,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=1mXufFuv95"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=1mXufFuv95"
+      ]
     },
     {
       "id": "mlai-c140",
       "title": "Training Free Exponential Context Extension via Cascading KV Cache",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=dSneEp59yX",
       "lab_code": "C140",
       "year": 2025,
       "authors": [
@@ -4052,14 +4057,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=dSneEp59yX"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=dSneEp59yX"
+      ]
     },
     {
       "id": "mlai-c139",
       "title": "Diffusion-based Neural Network Weights Generation",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=j8WHjM9aMm",
       "lab_code": "C139",
       "year": 2025,
       "authors": [
@@ -4081,14 +4086,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=j8WHjM9aMm"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=j8WHjM9aMm"
+      ]
     },
     {
       "id": "mlai-c138",
       "title": "KOALA: Empirical Lessons Toward Memory-Efficient and Fast Diffusion Models for Text-to-Image Synthesis",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2312.04005",
       "lab_code": "C138",
       "year": 2024,
       "authors": [
@@ -4113,14 +4118,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2312.04005"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2312.04005"
+      ]
     },
     {
       "id": "mlai-c137",
       "title": "Set-based Neural Network Encoding Without Weight Tying",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C137",
       "year": 2024,
       "authors": [
@@ -4140,6 +4145,7 @@
       "title": "Latent Paraphrasing: Perturbation on Layers Improves Knowledge Injection in Language Models",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C136",
       "year": 2024,
       "authors": [
@@ -4161,6 +4167,7 @@
       "title": "Identity Decoupling for Multi-Subject Personalization of Text-to-Image Models",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2404.04243",
       "lab_code": "C135",
       "year": 2024,
       "authors": [
@@ -4181,14 +4188,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2404.04243"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2404.04243"
+      ]
     },
     {
       "id": "mlai-c134",
       "title": "Rethinking Code Refinement: Learning to Judge Code Efficiency",
       "venue": "EMNLP",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C134",
       "year": 2024,
       "authors": [
@@ -4207,6 +4214,7 @@
       "title": "Concept-skill Transferability-based Data Selection for Large Vision-Language Models",
       "venue": "EMNLP",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2406.10995",
       "lab_code": "C133",
       "year": 2024,
       "authors": [
@@ -4225,14 +4233,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2406.10995"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2406.10995"
+      ]
     },
     {
       "id": "mlai-c132",
       "title": "STELLA: Continual Audio-Video Pre-training with SpatioTemporal Localized Alignment",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2310.08204",
       "lab_code": "C132",
       "year": 2024,
       "authors": [
@@ -4254,14 +4262,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2310.08204"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2310.08204"
+      ]
     },
     {
       "id": "mlai-c131",
       "title": "Generative Modeling on Manifolds Through Mixture of Riemannian Diffusion Processes",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2310.07216",
       "lab_code": "C131",
       "year": 2024,
       "authors": [
@@ -4277,14 +4285,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2310.07216"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2310.07216"
+      ]
     },
     {
       "id": "mlai-c130",
       "title": "Graph Generation with Diffusion Mixture",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2302.03596",
       "lab_code": "C130",
       "year": 2024,
       "authors": [
@@ -4303,14 +4311,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2302.03596"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2302.03596"
+      ]
     },
     {
       "id": "mlai-c129",
       "title": "Drug Discovery with Dynamic Goal-aware Fragments",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2310.00841",
       "lab_code": "C129",
       "year": 2024,
       "authors": [
@@ -4328,14 +4336,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2310.00841"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2310.00841"
+      ]
     },
     {
       "id": "mlai-c128",
       "title": "BECoTTA: Input-dependent Online Blending of Experts for Continual Test-time Adaptation",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2402.08712",
       "lab_code": "C128",
       "year": 2024,
       "authors": [
@@ -4352,14 +4360,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2402.08712"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2402.08712"
+      ]
     },
     {
       "id": "mlai-c127",
       "title": "EVEREST: Efficient Masked Video Autoencoder by Removing Redundant Spatiotemporal Tokens",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/html/2211.10636v4",
       "lab_code": "C127",
       "year": 2024,
       "authors": [
@@ -4381,14 +4389,14 @@
           "label": "paper",
           "url": "https://arxiv.org/html/2211.10636v4"
         }
-      ],
-      "paper_url": "https://arxiv.org/html/2211.10636v4"
+      ]
     },
     {
       "id": "mlai-c126",
       "title": "One Prompt is not Enough: Automated Construction off a Mixture-of-Experts Prompts",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://icml.cc/virtual/2024/poster/33485",
       "lab_code": "C126",
       "year": 2024,
       "authors": [
@@ -4408,14 +4416,14 @@
           "label": "paper",
           "url": "https://icml.cc/virtual/2024/poster/33485"
         }
-      ],
-      "paper_url": "https://icml.cc/virtual/2024/poster/33485"
+      ]
     },
     {
       "id": "mlai-c125",
       "title": "Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity",
       "venue": "NAACL",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C125",
       "year": 2024,
       "authors": [
@@ -4439,6 +4447,7 @@
       "title": "Carpe diem: On the Evaluation of World Knowledge in Lifelong Language Models",
       "venue": "NAACL",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/pdf/2311.08106.pdf",
       "lab_code": "C124",
       "year": 2024,
       "authors": [
@@ -4459,14 +4468,14 @@
           "label": "paper",
           "url": "https://arxiv.org/pdf/2311.08106.pdf"
         }
-      ],
-      "paper_url": "https://arxiv.org/pdf/2311.08106.pdf"
+      ]
     },
     {
       "id": "mlai-c123",
       "title": "ECLIPSE: Efficient Continual Learning in Panoptic Segmentation with Visual Prompt Tuning",
       "venue": "CVPR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/pdf/2403.20126.pdf",
       "lab_code": "C123",
       "year": 2024,
       "authors": [
@@ -4486,14 +4495,14 @@
           "label": "paper",
           "url": "https://arxiv.org/pdf/2403.20126.pdf"
         }
-      ],
-      "paper_url": "https://arxiv.org/pdf/2403.20126.pdf"
+      ]
     },
     {
       "id": "mlai-c122",
       "title": "SEA: Sparse Linear Attention with Estimated Attention Mask",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C122",
       "year": 2024,
       "authors": [
@@ -4515,6 +4524,7 @@
       "title": "DiffusionNAG: Predictor-guided Neural Architecture Generation with Diffusion Models",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2305.16943",
       "lab_code": "C121",
       "year": 2024,
       "authors": [
@@ -4533,14 +4543,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2305.16943"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2305.16943"
+      ]
     },
     {
       "id": "mlai-c120",
       "title": "Self-Supervised Dataset Distillation for Transfer Learning",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/pdf/2310.06511.pdf",
       "lab_code": "C120",
       "year": 2024,
       "authors": [
@@ -4562,14 +4572,14 @@
           "label": "paper",
           "url": "https://arxiv.org/pdf/2310.06511.pdf"
         }
-      ],
-      "paper_url": "https://arxiv.org/pdf/2310.06511.pdf"
+      ]
     },
     {
       "id": "mlai-c119",
       "title": "Progressive Fourier Neural Representation for Sequential Video Compilation",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=rGFrRMBbOq",
       "lab_code": "C119",
       "year": 2024,
       "authors": [
@@ -4589,14 +4599,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=rGFrRMBbOq"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=rGFrRMBbOq"
+      ]
     },
     {
       "id": "mlai-c118",
       "title": "Learning to Verify Knowledge-Augmented Language Models",
       "venue": "EMNLP",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C118",
       "year": 2023,
       "authors": [
@@ -4620,6 +4630,7 @@
       "title": "Co-training and Co-distillation for Quality Improvement and Compression of Language Models",
       "venue": "EMNLP",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2311.02849",
       "lab_code": "C117",
       "year": 2023,
       "authors": [
@@ -4643,14 +4654,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2311.02849"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2311.02849"
+      ]
     },
     {
       "id": "mlai-c116",
       "title": "Test-Time Self-Adaptive Small Language Models for Question Answering",
       "venue": "EMNLP",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/pdf/2310.13307v1.pdf",
       "lab_code": "C116",
       "year": 2023,
       "authors": [
@@ -4672,14 +4683,14 @@
           "label": "paper",
           "url": "https://arxiv.org/pdf/2310.13307v1.pdf"
         }
-      ],
-      "paper_url": "https://arxiv.org/pdf/2310.13307v1.pdf"
+      ]
     },
     {
       "id": "mlai-c115",
       "title": "Knowledge-Augmented Reasoning Distillation for Small Language Models in Knowledge-Intensive Tasks",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2305.18395",
       "lab_code": "C115",
       "year": 2023,
       "authors": [
@@ -4701,14 +4712,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2305.18395"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2305.18395"
+      ]
     },
     {
       "id": "mlai-c114",
       "title": "Generalizable Lightweight Proxy for Robust NAS against Diverse Perturbations",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2306.05031",
       "lab_code": "C114",
       "year": 2023,
       "authors": [
@@ -4726,14 +4737,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2306.05031"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2306.05031"
+      ]
     },
     {
       "id": "mlai-c113",
       "title": "Effective Targeted Attacks for Adversarial Self-Supervised Learning",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=2f0dlMZlNb",
       "lab_code": "C113",
       "year": 2023,
       "authors": [
@@ -4751,14 +4762,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=2f0dlMZlNb"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=2f0dlMZlNb"
+      ]
     },
     {
       "id": "mlai-c112",
       "title": "STXD: Structural and Temporal Cross-Modal Distillation for Multi-View 3D Object Detection",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=Grz2ijKrWI",
       "lab_code": "C112",
       "year": 2023,
       "authors": [
@@ -4779,14 +4790,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=Grz2ijKrWI"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=Grz2ijKrWI"
+      ]
     },
     {
       "id": "mlai-c111",
       "title": "Text-Conditioned Sampling Framework for Text-to-Image Generation with Masked Generative Models",
       "venue": "ICCV",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/pdf/2304.01515.pdf",
       "lab_code": "C111",
       "year": 2023,
       "authors": [
@@ -4813,14 +4824,14 @@
           "label": "paper",
           "url": "https://arxiv.org/pdf/2304.01515.pdf"
         }
-      ],
-      "paper_url": "https://arxiv.org/pdf/2304.01515.pdf"
+      ]
     },
     {
       "id": "mlai-c110",
       "title": "ZET-Speech: Zero-shot adaptive Emotion-controllable Text-to-Speech Synthesis with Diffusion and Style-based Models",
       "venue": "Interspeech",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/pdf/2305.13831.pdf",
       "lab_code": "C110",
       "year": 2023,
       "authors": [
@@ -4841,14 +4852,14 @@
           "label": "paper",
           "url": "https://arxiv.org/pdf/2305.13831.pdf"
         }
-      ],
-      "paper_url": "https://arxiv.org/pdf/2305.13831.pdf"
+      ]
     },
     {
       "id": "mlai-c109",
       "title": "Direct Fact Retrieval from Knowledge Graphs without Entity Linking",
       "venue": "ACL",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C109",
       "year": 2023,
       "authors": [
@@ -4868,6 +4879,7 @@
       "title": "Language Detoxification with Attribute-Discriminative Latent Space",
       "venue": "ACL",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2210.10329",
       "lab_code": "C108",
       "year": 2023,
       "authors": [
@@ -4884,14 +4896,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2210.10329"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2210.10329"
+      ]
     },
     {
       "id": "mlai-c107",
       "title": "A Study on Knowledge Distillation from Weak Teacher for Scaling Up Pre-trained Language Model",
       "venue": "ACL",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C107",
       "year": 2023,
       "authors": [
@@ -4915,6 +4927,7 @@
       "title": "Phrase Retrieval for Open Domain Conversational Question Answering with Conversational Dependency Modeling via Contrastive Learning",
       "venue": "ACL",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C106",
       "year": 2023,
       "authors": [
@@ -4937,6 +4950,7 @@
       "title": "Exploring Chemical Space with Score-based Out-of-distribution Generation",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C105",
       "year": 2023,
       "authors": [
@@ -4957,6 +4971,7 @@
       "title": "Scalable Set Encoding with Universal Mini-Batch Consistency and Unbiased Full Set Gradient Approximation",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2208.12401",
       "lab_code": "C104",
       "year": 2023,
       "authors": [
@@ -4976,14 +4991,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2208.12401"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2208.12401"
+      ]
     },
     {
       "id": "mlai-c103",
       "title": "Personalized Subgraph Federated Learning",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2206.10206",
       "lab_code": "C103",
       "year": 2023,
       "authors": [
@@ -5002,14 +5017,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2206.10206"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2206.10206"
+      ]
     },
     {
       "id": "mlai-c102",
       "title": "Margin-based Neural Network Watermarking",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2303.15062",
       "lab_code": "C102",
       "year": 2023,
       "authors": [
@@ -5028,14 +5043,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2303.15062"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2303.15062"
+      ]
     },
     {
       "id": "mlai-c101",
       "title": "Continual Learners are Incremental Model Generalizers",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C101",
       "year": 2023,
       "authors": [
@@ -5054,6 +5069,7 @@
       "title": "DAPPER: Label-Free Performance Estimation after Personalization for Heterogeneous Mobile Sensing",
       "venue": "UbiComp (IMWUT)",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2111.11053",
       "lab_code": "C100",
       "year": 2023,
       "authors": [
@@ -5072,14 +5088,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2111.11053"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2111.11053"
+      ]
     },
     {
       "id": "mlai-c99",
       "title": "The Devil is in the Points: Weakly Semi-Supervised Instance Segmentation via Point-Guided Mask Representation",
       "venue": "CVPR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C99",
       "year": 2023,
       "authors": [
@@ -5101,6 +5117,7 @@
       "title": "Any-speaker Adaptive Text-To-Speech Synthesis with Diffusion Models",
       "venue": "ICASSP",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2211.09383",
       "lab_code": "C98",
       "year": 2023,
       "authors": [
@@ -5121,14 +5138,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2211.09383"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2211.09383"
+      ]
     },
     {
       "id": "mlai-c97",
       "title": "Realistic Conversational Question Answering with Answer Selection based on Calibrated Confidence and Uncertainty Measurement",
       "venue": "EACL",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C97",
       "year": 2023,
       "authors": [
@@ -5150,6 +5167,7 @@
       "title": "Meta-prediction Model for Distillation-Aware NAS on Unseen Datasets",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C96",
       "year": 2023,
       "authors": [
@@ -5169,6 +5187,7 @@
       "title": "Self-Distillation for Further Pre-training of Transformers",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=kj6oK_Hj40",
       "lab_code": "C95",
       "year": 2023,
       "authors": [
@@ -5189,14 +5208,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=kj6oK_Hj40"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=kj6oK_Hj40"
+      ]
     },
     {
       "id": "mlai-c94",
       "title": "Sparse Token Transformers with Attention Back Tracking",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=VV0hSE8AxCw",
       "lab_code": "C94",
       "year": 2023,
       "authors": [
@@ -5218,14 +5237,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=VV0hSE8AxCw"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=VV0hSE8AxCw"
+      ]
     },
     {
       "id": "mlai-c93",
       "title": "Self-Supervised Set Representation Learning for Unsupervised Meta-Learning",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=kIAx30hYi_p",
       "lab_code": "C93",
       "year": 2023,
       "authors": [
@@ -5248,14 +5267,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=kIAx30hYi_p"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=kIAx30hYi_p"
+      ]
     },
     {
       "id": "mlai-c92",
       "title": "Exploring the Role of Mean Teacher in Self-supervised Masked Auto-Encoders",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=7sn6Vxp92xV",
       "lab_code": "C92",
       "year": 2023,
       "authors": [
@@ -5277,14 +5296,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=7sn6Vxp92xV"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=7sn6Vxp92xV"
+      ]
     },
     {
       "id": "mlai-c91",
       "title": "On the Soft-Subnetwork for Few-Shot Class Incremental Learning",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=z57WK5lGeHd",
       "lab_code": "C91",
       "year": 2023,
       "authors": [
@@ -5305,14 +5324,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=z57WK5lGeHd"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=z57WK5lGeHd"
+      ]
     },
     {
       "id": "mlai-c90",
       "title": "Rethinking the Entropy of Instance in Adversarial Training",
       "venue": "SaTML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=DdSI8i31ef",
       "lab_code": "C90",
       "year": 2023,
       "authors": [
@@ -5330,14 +5349,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=DdSI8i31ef"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=DdSI8i31ef"
+      ]
     },
     {
       "id": "mlai-c89",
       "title": "Learning to Generate Inversion-Resistant Model Explanations",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2204.10555",
       "lab_code": "C89",
       "year": 2022,
       "authors": [
@@ -5355,14 +5374,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2204.10555"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2204.10555"
+      ]
     },
     {
       "id": "mlai-c88",
       "title": "Set-based Meta-Interpolation for Few-Task Meta-Learning",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2205.09990",
       "lab_code": "C88",
       "year": 2022,
       "authors": [
@@ -5381,14 +5400,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2205.09990"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2205.09990"
+      ]
     },
     {
       "id": "mlai-c87",
       "title": "Factorized-FL: Personalized Federated Learning with Parameter Factorization & Similarity Matching",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2202.00270",
       "lab_code": "C87",
       "year": 2022,
       "authors": [
@@ -5404,14 +5423,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2202.00270"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2202.00270"
+      ]
     },
     {
       "id": "mlai-c86",
       "title": "Graph Self-supervised Learning with Accurate Discrepancy Learning",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=SgZ-glWWUlq",
       "lab_code": "C86",
       "year": 2022,
       "authors": [
@@ -5430,14 +5449,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=SgZ-glWWUlq"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=SgZ-glWWUlq"
+      ]
     },
     {
       "id": "mlai-c85",
       "title": "Set Based Stochastic Subsampling",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C85",
       "year": 2022,
       "authors": [
@@ -5459,6 +5478,7 @@
       "title": "Score-based Generative Modeling of Graphs via the System of Stochastic Differential Equations",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2202.02514",
       "lab_code": "C84",
       "year": 2022,
       "authors": [
@@ -5475,14 +5495,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2202.02514"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2202.02514"
+      ]
     },
     {
       "id": "mlai-c83",
       "title": "Forget-free Continual Learning with Winning Subnetworks",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C83",
       "year": 2022,
       "authors": [
@@ -5505,6 +5525,7 @@
       "title": "Bitwidth Heterogeneous Federated Learning with Progressive Weight Dequantization",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2202.11453",
       "lab_code": "C82",
       "year": 2022,
       "authors": [
@@ -5526,14 +5547,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2202.11453"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2202.11453"
+      ]
     },
     {
       "id": "mlai-c81",
       "title": "KALA: Knowledge-Augmented Language Model Adaptation",
       "venue": "NAACL",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C81",
       "year": 2022,
       "authors": [
@@ -5554,6 +5575,7 @@
       "title": "Augmenting Document Representations for Dense Retrieval with Interpolation and Perturbation",
       "venue": "ACL",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C80",
       "year": 2022,
       "authors": [
@@ -5576,6 +5598,7 @@
       "title": "MPViT : Multi-Path Vision Transformer for Dense Prediction",
       "venue": "CVPR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/pdf/2112.11010.pdf",
       "lab_code": "C79",
       "year": 2022,
       "authors": [
@@ -5595,14 +5618,14 @@
           "label": "paper",
           "url": "https://arxiv.org/pdf/2112.11010.pdf"
         }
-      ],
-      "paper_url": "https://arxiv.org/pdf/2112.11010.pdf"
+      ]
     },
     {
       "id": "mlai-c78",
       "title": "Rethinking the Representational Continuity: Towards Unsupervised Continual Learning",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C78",
       "year": 2022,
       "authors": [
@@ -5623,6 +5646,7 @@
       "title": "Online Hyperparameter Meta-Learning with Hypergradient Distillation",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=01AMRlen9wJ",
       "lab_code": "C77",
       "year": 2022,
       "authors": [
@@ -5644,14 +5668,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=01AMRlen9wJ"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=01AMRlen9wJ"
+      ]
     },
     {
       "id": "mlai-c76",
       "title": "Model-augmented Prioritized Experience Replay",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=WuEiafqdy9H",
       "lab_code": "C76",
       "year": 2022,
       "authors": [
@@ -5669,14 +5693,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=WuEiafqdy9H"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=WuEiafqdy9H"
+      ]
     },
     {
       "id": "mlai-c75",
       "title": "Online Coreset Selection for Rehearsal-based Continual Learning",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=f9D-5WNG4Nv",
       "lab_code": "C75",
       "year": 2022,
       "authors": [
@@ -5694,14 +5718,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=f9D-5WNG4Nv"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=f9D-5WNG4Nv"
+      ]
     },
     {
       "id": "mlai-c74",
       "title": "Meta Learning Low Rank Covariance Factors for Energy Based Deterministic Uncertainty",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=GQd7mXSPua",
       "lab_code": "C74",
       "year": 2022,
       "authors": [
@@ -5720,14 +5744,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=GQd7mXSPua"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=GQd7mXSPua"
+      ]
     },
     {
       "id": "mlai-c73",
       "title": "Sequential Reptile: Inter-Task Gradient Alignment for Multilingual Learning",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=ivQruZvXxtz",
       "lab_code": "C73",
       "year": 2022,
       "authors": [
@@ -5745,14 +5769,14 @@
           "label": "paper",
           "url": "https://openreview.net/forum?id=ivQruZvXxtz"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=ivQruZvXxtz"
+      ]
     },
     {
       "id": "mlai-c72",
       "title": "Skill-based Meta-Reinforcement Learning",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/forum?id=jeLW-Fh9bV",
       "lab_code": "C72",
       "year": 2022,
       "authors": [
@@ -5777,14 +5801,14 @@
           "label": "project page",
           "url": "https://namsan96.github.io/SiMPL/"
         }
-      ],
-      "paper_url": "https://openreview.net/forum?id=jeLW-Fh9bV"
+      ]
     },
     {
       "id": "mlai-c71",
       "title": "Consistency Regularization for Adversarial Robustness",
       "venue": "AAAI",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2103.01495",
       "lab_code": "C71",
       "year": 2022,
       "authors": [
@@ -5804,14 +5828,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2103.01495"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2103.01495"
+      ]
     },
     {
       "id": "mlai-c70",
       "title": "Saliency Grafting: Innocuous Attribution-Guided Mixup with Calibrated Label Mixing",
       "venue": "AAAI",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C70",
       "year": 2022,
       "authors": [
@@ -5832,6 +5856,7 @@
       "title": "Task-Adaptive Neural Network Search with Meta-Contrastive Learning",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C69",
       "year": 2021,
       "authors": [
@@ -5855,6 +5880,7 @@
       "title": "Hardware-adaptive Efficient Latency Prediction for NAS via Meta-Learning",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2106.08630",
       "lab_code": "C68",
       "year": 2021,
       "authors": [
@@ -5873,14 +5899,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2106.08630"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2106.08630"
+      ]
     },
     {
       "id": "mlai-c67",
       "title": "Mini-Batch Consistent Slot Set Encoder for Scalable Set Encoding",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/pdf/2103.01615.pdf",
       "lab_code": "C67",
       "year": 2021,
       "authors": [
@@ -5898,14 +5924,14 @@
           "label": "paper",
           "url": "https://arxiv.org/pdf/2103.01615.pdf"
         }
-      ],
-      "paper_url": "https://arxiv.org/pdf/2103.01615.pdf"
+      ]
     },
     {
       "id": "mlai-c66",
       "title": "Edge Representation Learning with Hypergraphs",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/pdf/2106.15845.pdf",
       "lab_code": "C66",
       "year": 2021,
       "authors": [
@@ -5928,14 +5954,14 @@
           "label": "paper",
           "url": "https://arxiv.org/pdf/2106.15845.pdf"
         }
-      ],
-      "paper_url": "https://arxiv.org/pdf/2106.15845.pdf"
+      ]
     },
     {
       "id": "mlai-c65",
       "title": "Hit and Lead Discovery with Explorative RL and Fragment-based Molecule Generation",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2110.01219",
       "lab_code": "C65",
       "year": 2021,
       "authors": [
@@ -5957,14 +5983,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2110.01219"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2110.01219"
+      ]
     },
     {
       "id": "mlai-c64",
       "title": "Cluster-Promoting Quantization with Bit-Drop for Minimizing Network Quantization Loss",
       "venue": "ICCV",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2109.02100",
       "lab_code": "C64",
       "year": 2021,
       "authors": [
@@ -5982,14 +6008,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2109.02100"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2109.02100"
+      ]
     },
     {
       "id": "mlai-c63",
       "title": "Multi-domain Knowledge Distillation via Uncertainty-Matching for End-to-End ASR Models",
       "venue": "INTERSPEECH",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://www.isca-speech.org/archive/pdfs/interspeech_2021/kim21g_interspeech.pdf",
       "lab_code": "C63",
       "year": 2021,
       "authors": [
@@ -6011,14 +6037,14 @@
           "label": "paper",
           "url": "https://www.isca-speech.org/archive/pdfs/interspeech_2021/kim21g_interspeech.pdf"
         }
-      ],
-      "paper_url": "https://www.isca-speech.org/archive/pdfs/interspeech_2021/kim21g_interspeech.pdf"
+      ]
     },
     {
       "id": "mlai-c62",
       "title": "Adversarial Purification with Score-based Generative Models",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C62",
       "year": 2021,
       "authors": [
@@ -6038,6 +6064,7 @@
       "title": "Large-Scale Meta-Learning with Continual Trajectory Shifting",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C61",
       "year": 2021,
       "authors": [
@@ -6058,6 +6085,7 @@
       "title": "Learning to Generate Noise for Robustness Against Multiple Perturbations",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2006.12135",
       "lab_code": "C60",
       "year": 2021,
       "authors": [
@@ -6087,14 +6115,14 @@
           "label": "paper]",
           "url": "https://arxiv.org/abs/2006.12135"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2006.12135"
+      ]
     },
     {
       "id": "mlai-c59",
       "title": "Meta-StyleSpeech : Multi-Speaker Adaptive Text-to-Speech Generation",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C59",
       "year": 2021,
       "authors": [
@@ -6118,6 +6146,7 @@
       "title": "Federated Continual Learning with Weighted Inter-client Transfer",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2003.03196",
       "lab_code": "C58",
       "year": 2021,
       "authors": [
@@ -6138,14 +6167,14 @@
           "label": "paper]",
           "url": "https://arxiv.org/abs/2003.03196"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2003.03196"
+      ]
     },
     {
       "id": "mlai-c57",
       "title": "Learning to Perturb Word Embeddings for Out-of-distribution QA",
       "venue": "ACL",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C57",
       "year": 2021,
       "authors": [
@@ -6167,6 +6196,7 @@
       "title": "RetCL: A Selection-based Approach for Retrosynthesis via Contrastive Learning",
       "venue": "IJCAI",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/pdf?id=3u3ny6UYmjy",
       "lab_code": "C56",
       "year": 2021,
       "authors": [
@@ -6187,14 +6217,14 @@
           "label": "paper",
           "url": "https://openreview.net/pdf?id=3u3ny6UYmjy"
         }
-      ],
-      "paper_url": "https://openreview.net/pdf?id=3u3ny6UYmjy"
+      ]
     },
     {
       "id": "mlai-c55",
       "title": "Meta-GMVAE: Mixture of Gaussian VAE for Unsupervised Meta-Learning",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C55",
       "year": 2021,
       "authors": [
@@ -6217,6 +6247,7 @@
       "title": "Accurate Learning of Graph Representations with Graph Multiset Pooling",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/pdf?id=JHcqXGaqiGn",
       "lab_code": "C54",
       "year": 2021,
       "authors": [
@@ -6235,14 +6266,14 @@
           "label": "paper",
           "url": "https://openreview.net/pdf?id=JHcqXGaqiGn"
         }
-      ],
-      "paper_url": "https://openreview.net/pdf?id=JHcqXGaqiGn"
+      ]
     },
     {
       "id": "mlai-c53",
       "title": "Rapid Neural Architecture Search by Learning to Generate Graphs from Datasets",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/pdf?id=rkQuFUmUOg3",
       "lab_code": "C53",
       "year": 2021,
       "authors": [
@@ -6259,14 +6290,14 @@
           "label": "paper",
           "url": "https://openreview.net/pdf?id=rkQuFUmUOg3"
         }
-      ],
-      "paper_url": "https://openreview.net/pdf?id=rkQuFUmUOg3"
+      ]
     },
     {
       "id": "mlai-c52",
       "title": "Contrastive Learning with Adversarial Perturbations for Conditional Text Generation",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/pdf?id=Wga_hrCa3P3",
       "lab_code": "C52",
       "year": 2021,
       "authors": [
@@ -6286,14 +6317,14 @@
           "label": "paper",
           "url": "https://openreview.net/pdf?id=Wga_hrCa3P3"
         }
-      ],
-      "paper_url": "https://openreview.net/pdf?id=Wga_hrCa3P3"
+      ]
     },
     {
       "id": "mlai-c51",
       "title": "Federated Semi-Supervised Learning with Inter-Client Consistency & Disjoint Learning",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/pdf?id=ce6CFXBh30h",
       "lab_code": "C51",
       "year": 2021,
       "authors": [
@@ -6311,14 +6342,14 @@
           "label": "paper",
           "url": "https://openreview.net/pdf?id=ce6CFXBh30h"
         }
-      ],
-      "paper_url": "https://openreview.net/pdf?id=ce6CFXBh30h"
+      ]
     },
     {
       "id": "mlai-c50",
       "title": "Learning to Sample with Local and Global Contexts from Experience Replay Buffers",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/pdf?id=gJYlaqL8i8",
       "lab_code": "C50",
       "year": 2021,
       "authors": [
@@ -6336,14 +6367,14 @@
           "label": "paper",
           "url": "https://openreview.net/pdf?id=gJYlaqL8i8"
         }
-      ],
-      "paper_url": "https://openreview.net/pdf?id=gJYlaqL8i8"
+      ]
     },
     {
       "id": "mlai-c49",
       "title": "FedMix: Approximation of Mixup under Mean Augmented Federated Learning",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/pdf?id=Ogga20D2HO-",
       "lab_code": "C49",
       "year": 2021,
       "authors": [
@@ -6361,14 +6392,14 @@
           "label": "paper",
           "url": "https://openreview.net/pdf?id=Ogga20D2HO-"
         }
-      ],
-      "paper_url": "https://openreview.net/pdf?id=Ogga20D2HO-"
+      ]
     },
     {
       "id": "mlai-c48",
       "title": "Clinical Risk Prediction with Temporal Probabilistic Asymmetric Multi-Task Learning",
       "venue": "AAAI",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C48",
       "year": 2021,
       "authors": [
@@ -6388,6 +6419,7 @@
       "title": "GTA: Graph Truncated Attention for Retrosynthesis",
       "venue": "AAAI",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "C47",
       "year": 2021,
       "authors": [
@@ -6412,6 +6444,7 @@
       "title": "Adversarial Self-Supervised Contrastive Learning",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2006.07589",
       "lab_code": "C46",
       "year": 2020,
       "authors": [
@@ -6432,14 +6465,14 @@
           "label": "code",
           "url": "https://github.com/Kim-Minseon/RoCL"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2006.07589"
+      ]
     },
     {
       "id": "mlai-c45",
       "title": "Learning to Extrapolate Knowledge: Transductive Few-shot Out-of-Graph Link Prediction",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2006.06648",
       "lab_code": "C45",
       "year": 2020,
       "authors": [
@@ -6462,14 +6495,14 @@
           "label": "code",
           "url": "https://github.com/JinheonBaek/GEN"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2006.06648"
+      ]
     },
     {
       "id": "mlai-c44",
       "title": "MetaPerturb: Transferable Regularizer for Heterogeneous Tasks and Architectures",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2006.07540",
       "lab_code": "C44",
       "year": 2020,
       "authors": [
@@ -6487,14 +6520,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2006.07540"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2006.07540"
+      ]
     },
     {
       "id": "mlai-c43",
       "title": "Time-Reversal Symmetric ODE Network",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2007.11362",
       "lab_code": "C43",
       "year": 2020,
       "authors": [
@@ -6512,14 +6545,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2007.11362"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2007.11362"
+      ]
     },
     {
       "id": "mlai-c42",
       "title": "Bootstrapping Neural Processes",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2008.02956",
       "lab_code": "C42",
       "year": 2020,
       "authors": [
@@ -6539,14 +6572,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2008.02956"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2008.02956"
+      ]
     },
     {
       "id": "mlai-c41",
       "title": "Few-shot Visual Reasoning with Meta-Analogical Contrastive Learning",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2007.12020",
       "lab_code": "C41",
       "year": 2020,
       "authors": [
@@ -6566,14 +6599,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2007.12020"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2007.12020"
+      ]
     },
     {
       "id": "mlai-c40",
       "title": "Neural Complexity Measures",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2008.02953",
       "lab_code": "C40",
       "year": 2020,
       "authors": [
@@ -6592,14 +6625,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2008.02953"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2008.02953"
+      ]
     },
     {
       "id": "mlai-c39",
       "title": "Attribution Preservation in Network Compression for Reliable Network Interpretation",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2010.15054",
       "lab_code": "C39",
       "year": 2020,
       "authors": [
@@ -6617,14 +6650,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2010.15054"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2010.15054"
+      ]
     },
     {
       "id": "mlai-c38",
       "title": "Distribution Aligning Refinery of Pseudo-label for Imbalanced Semi-supervised Learning",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2007.08844",
       "lab_code": "C38",
       "year": 2020,
       "authors": [
@@ -6644,14 +6677,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2007.08844"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2007.08844"
+      ]
     },
     {
       "id": "mlai-c37",
       "title": "Neural Mask Generator: Learning to Generate Adaptive Word Maskings for Language Model Adaptation",
       "venue": "EMNLP",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2010.02705",
       "lab_code": "C37",
       "year": 2020,
       "authors": [
@@ -6675,14 +6708,14 @@
           "label": "bibtex",
           "url": "https://dblp.org/rec/conf/emnlp/KangHH20.html?view=bibtex"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2010.02705"
+      ]
     },
     {
       "id": "mlai-c36",
       "title": "Meta-Learning for Short Utterance Speaker Recognition with Imbalance Length Pairs",
       "venue": "INTERSPEECH",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2004.02863",
       "lab_code": "C36",
       "year": 2020,
       "authors": [
@@ -6702,14 +6735,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2004.02863"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2004.02863"
+      ]
     },
     {
       "id": "mlai-a13",
       "title": "Learning to Sample with Local and Global Contexts in Experience Replay Buffer",
       "venue": "arXiv preprint",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2007.07358",
       "lab_code": "A13",
       "year": 2020,
       "authors": [
@@ -6728,14 +6761,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2007.07358"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2007.07358"
+      ]
     },
     {
       "id": "mlai-a12",
       "title": "Few-shot Visual Reasoningz with Meta-analogical Contrastive Learning",
       "venue": "arXiv preprint",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2007.12020",
       "lab_code": "A12",
       "year": 2020,
       "authors": [
@@ -6755,14 +6788,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2007.12020"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2007.12020"
+      ]
     },
     {
       "id": "mlai-w11",
       "title": "Federated Continual Learning with Adaptive Parameter Communication",
       "venue": "ICML Workshop on Lifelong Learning",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2003.03196",
       "lab_code": "W11",
       "year": 2020,
       "authors": [
@@ -6782,14 +6815,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2003.03196"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2003.03196"
+      ]
     },
     {
       "id": "mlai-a11",
       "title": "Learning to Generate Noise for Robustness against Multiple Perturbations",
       "venue": "arXiv preprint",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2006.12135",
       "lab_code": "A11",
       "year": 2020,
       "authors": [
@@ -6807,14 +6840,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2006.12135"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2006.12135"
+      ]
     },
     {
       "id": "mlai-a10",
       "title": "Transductive Few-shot Learning with Meta-Learned Confidence",
       "venue": "arXiv preprint",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2002.12017",
       "lab_code": "A10",
       "year": 2020,
       "authors": [
@@ -6832,14 +6865,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2002.12017"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2002.12017"
+      ]
     },
     {
       "id": "mlai-a9",
       "title": "Clinical Risk Prediction with Temporal Probabilistic Asymmetric Multi-Task Learning",
       "venue": "arXiv preprint",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2006.12777",
       "lab_code": "A9",
       "year": 2020,
       "authors": [
@@ -6857,14 +6890,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2006.12777"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2006.12777"
+      ]
     },
     {
       "id": "mlai-w12",
       "title": "Federated Semi-Supervised Learning with Inter-Client Consistency",
       "venue": "ICML Workshop on Federated Learning",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2006.12097",
       "lab_code": "W12",
       "year": 2020,
       "authors": [
@@ -6882,14 +6915,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2006.12097"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2006.12097"
+      ]
     },
     {
       "id": "mlai-a8",
       "title": "Rapid Structural Pruning of Neural Networks with Set-based Task Adaptive Meta-Pruning",
       "venue": "arXiv preprint",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2006.12139",
       "lab_code": "A8",
       "year": 2020,
       "authors": [
@@ -6907,14 +6940,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2006.12139"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2006.12139"
+      ]
     },
     {
       "id": "mlai-a7",
       "title": "Stochastic Subset Selection",
       "venue": "arXiv preprint",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2006.14222",
       "lab_code": "A7",
       "year": 2020,
       "authors": [
@@ -6933,14 +6966,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2006.14222"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2006.14222"
+      ]
     },
     {
       "id": "mlai-c35",
       "title": "Adversarial Neural Pruning with Latent Vulnerability Suppression",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/1908.04355",
       "lab_code": "C35",
       "year": 2020,
       "authors": [
@@ -6958,14 +6991,14 @@
           "label": "[paper]",
           "url": "https://arxiv.org/abs/1908.04355"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/1908.04355"
+      ]
     },
     {
       "id": "mlai-c34",
       "title": "Cost-effective Interactive Attention Learning with Neural Attention Process",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2006.05419",
       "lab_code": "C34",
       "year": 2020,
       "authors": [
@@ -6988,14 +7021,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/2006.05419"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2006.05419"
+      ]
     },
     {
       "id": "mlai-c33",
       "title": "Meta Variance Transfer: Learning to Augment from the Others",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://proceedings.icml.cc/static/paper_files/icml/2020/2222-Paper.pdf",
       "lab_code": "C33",
       "year": 2020,
       "authors": [
@@ -7017,14 +7050,14 @@
           "label": "paper",
           "url": "https://proceedings.icml.cc/static/paper_files/icml/2020/2222-Paper.pdf"
         }
-      ],
-      "paper_url": "https://proceedings.icml.cc/static/paper_files/icml/2020/2222-Paper.pdf"
+      ]
     },
     {
       "id": "mlai-c32",
       "title": "Self-supervised Label Augmentation via Input Transformations",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/1910.05872",
       "lab_code": "C32",
       "year": 2020,
       "authors": [
@@ -7041,14 +7074,14 @@
           "label": "paper",
           "url": "https://arxiv.org/abs/1910.05872"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/1910.05872"
+      ]
     },
     {
       "id": "mlai-c31",
       "title": "Generating Diverse and Consistent QA pairs from Contexts with Information-Maximizing Hierarchical Conditional VAEs",
       "venue": "ACL",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/2005.13837",
       "lab_code": "C31",
       "year": 2020,
       "authors": [
@@ -7073,14 +7106,14 @@
           "label": "bibtex",
           "url": "https://dblp.org/rec/conf/acl/LeeLJKH20.html?view=bibtex"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/2005.13837"
+      ]
     },
     {
       "id": "mlai-c30",
       "title": "Segmenting 2K-Videos at 36.5 FPS with 24.3 GFLOPs: Accurate and Lightweight Realtime Semantic Segmentation Networks",
       "venue": "ICRA",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://www.mlai-kaist.com/_files/ugd/a9665d_ab41579b4bdd4faabb62d9a10f92361f.pdf",
       "lab_code": "C30",
       "year": 2020,
       "authors": [
@@ -7102,14 +7135,14 @@
           "label": "paper",
           "url": "https://www.mlai-kaist.com/_files/ugd/a9665d_ab41579b4bdd4faabb62d9a10f92361f.pdf"
         }
-      ],
-      "paper_url": "https://www.mlai-kaist.com/_files/ugd/a9665d_ab41579b4bdd4faabb62d9a10f92361f.pdf"
+      ]
     },
     {
       "id": "mlai-c29",
       "title": "Learning to Balance: Bayesian Meta-Learning for Imbalanced and Out-of-distribution Tasks",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/pdf?id=rkeZIJBYvr",
       "lab_code": "C29",
       "year": 2020,
       "authors": [
@@ -7144,14 +7177,14 @@
           "label": "bibtex",
           "url": "https://dblp.org/rec/bibtex/conf/iclr/LeeLNKPYH20"
         }
-      ],
-      "paper_url": "https://openreview.net/pdf?id=rkeZIJBYvr"
+      ]
     },
     {
       "id": "mlai-c28",
       "title": "Meta Dropout: Learning to Perturb Latent Features for Generalization",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/pdf?id=BJgd81SYwr",
       "lab_code": "C28",
       "year": 2020,
       "authors": [
@@ -7183,14 +7216,14 @@
           "label": "bibtex",
           "url": "https://dblp.org/rec/bibtex/conf/iclr/LeeNYH20"
         }
-      ],
-      "paper_url": "https://openreview.net/pdf?id=BJgd81SYwr"
+      ]
     },
     {
       "id": "mlai-c27",
       "title": "Scalable and Order-robust Continual Learning with Additive Parameter Decomposition",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/pdf?id=r1gdj2EKPB",
       "lab_code": "C27",
       "year": 2020,
       "authors": [
@@ -7217,14 +7250,14 @@
           "label": "bibtex",
           "url": "https://dblp.org/rec/bibtex/conf/iclr/YoonKYH20"
         }
-      ],
-      "paper_url": "https://openreview.net/pdf?id=r1gdj2EKPB"
+      ]
     },
     {
       "id": "mlai-c26",
       "title": "Why Not to Use Zero Imputation? Correcting Sparsity Bias in Training Neural Networks",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/pdf?id=BylsKkHYvH",
       "lab_code": "C26",
       "year": 2020,
       "authors": [
@@ -7246,14 +7279,14 @@
           "label": "bibtex",
           "url": "https://dblp.org/rec/bibtex/conf/aaai/ChungKLKHY20"
         }
-      ],
-      "paper_url": "https://openreview.net/pdf?id=BylsKkHYvH"
+      ]
     },
     {
       "id": "mlai-c25",
       "title": "Deep Mixed Effect Model using Gaussian Processes: A Personalized and Reliable Prediction for Healthcare",
       "venue": "AAAI",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/1806.01551",
       "lab_code": "C25",
       "year": 2020,
       "authors": [
@@ -7280,14 +7313,14 @@
           "label": "bibtex",
           "url": "https://dblp.org/rec/bibtex/conf/aaai/ChungKLKHY20"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/1806.01551"
+      ]
     },
     {
       "id": "mlai-w10",
       "title": "Adversarial Neural Pruning",
       "venue": "NeurIPS Workshop on Safety and Robustness in Decision Making",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://drive.google.com/file/d/0B3mY6u_lryzdWVpLckNsZF9jdDFidkY3Yk9zWU9vNDR4RXdB/view",
       "lab_code": "W10",
       "year": 2019,
       "authors": [
@@ -7305,14 +7338,14 @@
           "label": "[paper]",
           "url": "https://drive.google.com/file/d/0B3mY6u_lryzdWVpLckNsZF9jdDFidkY3Yk9zWU9vNDR4RXdB/view"
         }
-      ],
-      "paper_url": "https://drive.google.com/file/d/0B3mY6u_lryzdWVpLckNsZF9jdDFidkY3Yk9zWU9vNDR4RXdB/view"
+      ]
     },
     {
       "id": "mlai-w9",
       "title": "Uncertainty-Aware Deep Temporal Asymmetric Multi-task Learning",
       "venue": "NeurIPS Women in Machine Learning Workshop",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://drive.google.com/file/d/0B3mY6u_lryzdWVpLckNsZF9jdDFidkY3Yk9zWU9vNDR4RXdB/view",
       "lab_code": "W9",
       "year": 2019,
       "authors": [
@@ -7330,14 +7363,14 @@
           "label": "[",
           "url": "https://drive.google.com/file/d/0B3mY6u_lryzdWVpLckNsZF9jdDFidkY3Yk9zWU9vNDR4RXdB/view"
         }
-      ],
-      "paper_url": "https://drive.google.com/file/d/0B3mY6u_lryzdWVpLckNsZF9jdDFidkY3Yk9zWU9vNDR4RXdB/view"
+      ]
     },
     {
       "id": "mlai-a6",
       "title": "Semi-Relaxed Quantization with DropBits: Training Low-Bit Neural Networks via Bit-wise Regularization",
       "venue": "arXiv preprint",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/1911.12990",
       "lab_code": "A6",
       "year": 2019,
       "authors": [
@@ -7359,14 +7392,14 @@
           "label": "Paper",
           "url": "https://arxiv.org/abs/1911.12990"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/1911.12990"
+      ]
     },
     {
       "id": "mlai-a5",
       "title": "Learning to Disentangle Robust and Vulnerable Features for Adversarial Detection",
       "venue": "arXiv preprint",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/1909.04311",
       "lab_code": "A5",
       "year": 2019,
       "authors": [
@@ -7392,14 +7425,14 @@
           "label": "Paper",
           "url": "https://arxiv.org/abs/1909.04311"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/1909.04311"
+      ]
     },
     {
       "id": "mlai-w8",
       "title": "Interactive Attention Learning for Action Recognition",
       "venue": "ICCV Workshop on Interpreting and Explaining Visual Artificial Intelligence Models",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "W8",
       "year": 2019,
       "authors": [
@@ -7423,6 +7456,7 @@
       "title": "Reliable Estimation of Individual Treatment Effect with Causal Information Bottleneck",
       "venue": "arXiv preprint",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/1906.03118",
       "lab_code": "A4",
       "year": 2019,
       "authors": [
@@ -7448,14 +7482,14 @@
           "label": "]",
           "url": "https://arxiv.org/abs/1906.03118"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/1906.03118"
+      ]
     },
     {
       "id": "mlai-c24",
       "title": "Episodic Memory Reader: Learning What to Remember for Question Answering from Streaming Data",
       "venue": "ACL",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/1903.06164",
       "lab_code": "C24",
       "year": 2019,
       "authors": [
@@ -7483,14 +7517,14 @@
           "label": "bibtex",
           "url": "https://dblp.org/rec/bibtex/conf/acl/HanKJH19"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/1903.06164"
+      ]
     },
     {
       "id": "mlai-c23",
       "title": "Learning What and Where to Transfer",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://proceedings.mlr.press/v97/jang19b/jang19b.pdf",
       "lab_code": "C23",
       "year": 2019,
       "authors": [
@@ -7520,14 +7554,14 @@
           "label": "bibtex",
           "url": "https://dblp.org/rec/bibtex/conf/icml/JangLHS19"
         }
-      ],
-      "paper_url": "http://proceedings.mlr.press/v97/jang19b/jang19b.pdf"
+      ]
     },
     {
       "id": "mlai-c22",
       "title": "Learning to Quantize Deep Networks by Optimizing Quantization Intervals with Task Loss",
       "venue": "CVPR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/1808.05779",
       "lab_code": "C22",
       "year": 2019,
       "authors": [
@@ -7561,14 +7595,14 @@
           "label": "]",
           "url": "https://dblp.org/rec/bibtex/conf/acl/HanKJH19"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/1808.05779"
+      ]
     },
     {
       "id": "mlai-c21",
       "title": "Learning to Propagate Labels: Transductive Propagation Networks for Few-shot Learning",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/pdf?id=SyVuRiC5K7",
       "lab_code": "C21",
       "year": 2019,
       "authors": [
@@ -7601,14 +7635,14 @@
           "label": "bibtex",
           "url": "https://dblp.org/rec/bibtex/conf/nips/ShimHY18"
         }
-      ],
-      "paper_url": "https://openreview.net/pdf?id=SyVuRiC5K7"
+      ]
     },
     {
       "id": "mlai-a3",
       "title": "Learning to Separate Domains in Generalized Zero-Shot and Open Set Learning: a probabilistic perspective",
       "venue": "arXiv preprint",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/1810.07368",
       "lab_code": "A3",
       "year": 2018,
       "authors": [
@@ -7628,14 +7662,14 @@
           "label": "[paper]",
           "url": "https://arxiv.org/abs/1810.07368"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/1810.07368"
+      ]
     },
     {
       "id": "mlai-c20",
       "title": "DropMax: Adaptive Variational Softmax",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/1712.07834",
       "lab_code": "C20",
       "year": 2018,
       "authors": [
@@ -7666,14 +7700,14 @@
           "label": "bibtex",
           "url": "https://dblp.org/rec/bibtex/conf/nips/LeeLKYH18"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/1712.07834"
+      ]
     },
     {
       "id": "mlai-c19",
       "title": "Uncertainty-Aware Attention for Reliable Interpretation and Prediction",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/1805.09653",
       "lab_code": "C19",
       "year": 2018,
       "authors": [
@@ -7703,14 +7737,14 @@
           "label": "bibtex",
           "url": "https://dblp.org/rec/bibtex/conf/nips/HeoLKLKYH18"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/1805.09653"
+      ]
     },
     {
       "id": "mlai-c18",
       "title": "Joint Active Feature Acquisition and Classification with Variable-Size Set Encoding",
       "venue": "NeurIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/1709.05964",
       "lab_code": "C18",
       "year": 2018,
       "authors": [
@@ -7739,14 +7773,14 @@
           "label": "bibtex",
           "url": "https://dblp.org/rec/bibtex/conf/nips/ShimHY18"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/1709.05964"
+      ]
     },
     {
       "id": "mlai-a2",
       "title": "Adaptive Network Sparsification with Dependent Beta-Bernoulli Dropout",
       "venue": "arXiv preprint",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://arxiv.org/abs/1805.10896",
       "lab_code": "A2",
       "year": 2018,
       "authors": [
@@ -7766,14 +7800,14 @@
           "label": "[paper]",
           "url": "https://arxiv.org/abs/1805.10896"
         }
-      ],
-      "paper_url": "https://arxiv.org/abs/1805.10896"
+      ]
     },
     {
       "id": "mlai-c17",
       "title": "Deep Asymmetric Multi-task Feature Learning",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://proceedings.mlr.press/v80/lee18d/lee18d.pdf",
       "lab_code": "C17",
       "year": 2018,
       "authors": [
@@ -7798,14 +7832,14 @@
           "label": "bibtex",
           "url": "https://dblp.org/rec/bibtex/conf/icml/LeeYH18"
         }
-      ],
-      "paper_url": "http://proceedings.mlr.press/v80/lee18d/lee18d.pdf"
+      ]
     },
     {
       "id": "mlai-c16",
       "title": "Lifelong Learning with Dynamically Expandable Networks",
       "venue": "ICLR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://openreview.net/pdf?id=Sk7KsfW0-",
       "lab_code": "C16",
       "year": 2018,
       "authors": [
@@ -7831,14 +7865,14 @@
           "label": "bibtex",
           "url": "https://dblp.org/rec/bibtex/conf/iclr/YoonYLH18"
         }
-      ],
-      "paper_url": "https://openreview.net/pdf?id=Sk7KsfW0-"
+      ]
     },
     {
       "id": "mlai-c15",
       "title": "SplitNet: Learning to Semantically Split Deep Networks for Parameter Reduction and Model Parallelization",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://proceedings.mlr.press/v70/kim17b/kim17b.pdf",
       "lab_code": "C15",
       "year": 2017,
       "authors": [
@@ -7868,14 +7902,14 @@
           "label": "bibtex",
           "url": "https://dblp.org/rec/bibtex/conf/icml/KimPKH17"
         }
-      ],
-      "paper_url": "http://proceedings.mlr.press/v70/kim17b/kim17b.pdf"
+      ]
     },
     {
       "id": "mlai-c14",
       "title": "Combined Group and Exclusive Sparsity for Deep Neural Networks",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://proceedings.mlr.press/v70/yoon17a/yoon17a.pdf",
       "lab_code": "C14",
       "year": 2017,
       "authors": [
@@ -7899,14 +7933,14 @@
           "label": "bibtex",
           "url": "https://dblp.org/rec/bibtex/conf/icml/YoonH17"
         }
-      ],
-      "paper_url": "http://proceedings.mlr.press/v70/yoon17a/yoon17a.pdf"
+      ]
     },
     {
       "id": "mlai-c13",
       "title": "Taxonomy-Regularized Semantic Deep Convolutional Neural Networks",
       "venue": "ECCV",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://www.sungjuhwang.com/files/deepsemantic.pdf",
       "lab_code": "C13",
       "year": 2016,
       "authors": [
@@ -7932,14 +7966,14 @@
           "label": "bibtex",
           "url": "https://dblp.org/rec/bibtex/conf/eccv/GooKKH16"
         }
-      ],
-      "paper_url": "http://www.sungjuhwang.com/files/deepsemantic.pdf"
+      ]
     },
     {
       "id": "mlai-c12",
       "title": "Asymmetric Multi-task Learning Based on Task Relatedness and Loss",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://www.sungjuhwang.com/files/amtl.pdf",
       "lab_code": "C12",
       "year": 2016,
       "authors": [
@@ -7968,14 +8002,14 @@
           "label": "bibtex",
           "url": "https://dblp.org/rec/bibtex/conf/icml/LeeYH16"
         }
-      ],
-      "paper_url": "http://www.sungjuhwang.com/files/amtl.pdf"
+      ]
     },
     {
       "id": "mlai-c11",
       "title": "Knowledge Transfer with Interactive Learning of Semantic Relationships",
       "venue": "AAAI",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://www.sungjuhwang.com/files/choi16.pdf",
       "lab_code": "C11",
       "year": 2016,
       "authors": [
@@ -8001,14 +8035,14 @@
           "label": "bibtex",
           "url": "https://dblp.org/rec/bibtex/conf/aaai/ChoiHSD16"
         }
-      ],
-      "paper_url": "http://www.sungjuhwang.com/files/choi16.pdf"
+      ]
     },
     {
       "id": "mlai-c10",
       "title": "Exploiting View-Specific Appearance Similarities Across Classes for Zero-shot Pose Prediction: A Metric Learning Approach",
       "venue": "AAAI",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "https://www.aaai.org/ocs/index.php/AAAI/AAAI16/paper/view/12438",
       "lab_code": "C10",
       "year": 2016,
       "authors": [
@@ -8034,14 +8068,14 @@
           "label": "bibtex",
           "url": "https://dblp.org/rec/bibtex/conf/aaai/KuznetsovaHRS16"
         }
-      ],
-      "paper_url": "https://www.aaai.org/ocs/index.php/AAAI/AAAI16/paper/view/12438"
+      ]
     },
     {
       "id": "mlai-c9",
       "title": "Expanding Object Detector’s Horizon: Incremental Learning Framework for Object Detection in Videos",
       "venue": "CVPR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://www.sungjuhwang.com/files/kuznetsova15.pdf",
       "lab_code": "C9",
       "year": 2015,
       "authors": [
@@ -8077,14 +8111,14 @@
           "label": "]",
           "url": "https://dblp.org/rec/bibtex/conf/cvpr/KuznetsovaHRS15"
         }
-      ],
-      "paper_url": "http://www.sungjuhwang.com/files/kuznetsova15.pdf"
+      ]
     },
     {
       "id": "mlai-w6",
       "title": "A Metric Learning Approach for Multi-View Object Recognition and Zero-shot Pose Estimation",
       "venue": "ICCV Workshop on Object Understanding for Interaction",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": null,
       "lab_code": "W6",
       "year": 2015,
       "authors": [
@@ -8104,6 +8138,7 @@
       "title": "Interactive Semantics for Knowledge Transfer",
       "venue": "ICML Active Learning Workshop",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://www.sungjuhwang.com/files/choi15.pdf",
       "lab_code": "W5",
       "year": 2015,
       "authors": [
@@ -8121,14 +8156,14 @@
           "label": "[paper]",
           "url": "http://www.sungjuhwang.com/files/choi15.pdf"
         }
-      ],
-      "paper_url": "http://www.sungjuhwang.com/files/choi15.pdf"
+      ]
     },
     {
       "id": "mlai-w4",
       "title": "A Unified Semantic Embedding: Relating Taxonomies and Attributes",
       "venue": "AAAI Spring Symposium on Knowledge Representation and Reasoning (KRR)",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://www.sungjuhwang.com/files/aaai_use.pdf",
       "lab_code": "W4",
       "year": 2015,
       "authors": [
@@ -8144,14 +8179,14 @@
           "label": "[paper]",
           "url": "http://www.sungjuhwang.com/files/aaai_use.pdf"
         }
-      ],
-      "paper_url": "http://www.sungjuhwang.com/files/aaai_use.pdf"
+      ]
     },
     {
       "id": "mlai-a1",
       "title": "Hierarchical Maximum-Margin Clustering",
       "venue": "arXiv preprint",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://arxiv.org/abs/1502.01827",
       "lab_code": "A1",
       "year": 2015,
       "authors": [
@@ -8170,14 +8205,14 @@
           "label": "[paper]",
           "url": "http://arxiv.org/abs/1502.01827"
         }
-      ],
-      "paper_url": "http://arxiv.org/abs/1502.01827"
+      ]
     },
     {
       "id": "mlai-w3",
       "title": "A Unified Semantic Embedding: Relating Taxonomies and Attributes",
       "venue": "NIPS Workshop on Learning Semantics",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://www.sungjuhwang.com/files/use_workshop.pdf",
       "lab_code": "W3",
       "year": 2014,
       "authors": [
@@ -8193,14 +8228,14 @@
           "label": "[paper]",
           "url": "http://www.sungjuhwang.com/files/use_workshop.pdf"
         }
-      ],
-      "paper_url": "http://www.sungjuhwang.com/files/use_workshop.pdf"
+      ]
     },
     {
       "id": "mlai-c8",
       "title": "A Unified Semantic Embedding: Relating Taxonomies with Attributes",
       "venue": "NIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://www.sungjuhwang.com/files/use.pdf",
       "lab_code": "C8",
       "year": 2014,
       "authors": [
@@ -8232,14 +8267,14 @@
           "label": "]",
           "url": "https://dblp.org/rec/bibtex/conf/nips/HwangS14"
         }
-      ],
-      "paper_url": "http://www.sungjuhwang.com/files/use.pdf"
+      ]
     },
     {
       "id": "mlai-c7",
       "title": "Analogy-preserving Semantic Embedding for Visual Object Categorization",
       "venue": "ICML",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://www.sungjuhwang.com/files/ase.pdf",
       "lab_code": "C7",
       "year": 2013,
       "authors": [
@@ -8257,14 +8292,14 @@
           "label": "[paper]",
           "url": "http://www.sungjuhwang.com/files/ase.pdf"
         }
-      ],
-      "paper_url": "http://www.sungjuhwang.com/files/ase.pdf"
+      ]
     },
     {
       "id": "mlai-j2",
       "title": "Learning the Relative Importance of Objects from Tagged Images for Retrieval and Cross-Modal Search",
       "venue": "International Journal of Computer Vision (IJCV)",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://link.springer.com/article/10.1007%2Fs11263-011-0494-3#page-1",
       "lab_code": "J2",
       "year": 2012,
       "authors": [
@@ -8286,14 +8321,14 @@
           "label": "[codes&data]",
           "url": "http://www.sungjuhwang.com/files/bmvc_twkim.zip"
         }
-      ],
-      "paper_url": "http://link.springer.com/article/10.1007%2Fs11263-011-0494-3#page-1"
+      ]
     },
     {
       "id": "mlai-j1",
       "title": "Reading Between the Lines: Object Localization Using Implicit Cues from Image Tags",
       "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (PAMI)",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6030877",
       "lab_code": "J1",
       "year": 2012,
       "authors": [
@@ -8310,14 +8345,14 @@
           "label": "paper",
           "url": "http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6030877"
         }
-      ],
-      "paper_url": "http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6030877"
+      ]
     },
     {
       "id": "mlai-w2",
       "title": "Semantic Kernel Forests from Multiple Taxonomies",
       "venue": "NIPS Big Data Meets Computer Vision: International Workshop on Large Scale Visual Recognition and Retrieval (BigVision)",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://www.sungjuhwang.com/files/bigvision.pdf",
       "lab_code": "W2",
       "year": 2012,
       "authors": [
@@ -8334,14 +8369,14 @@
           "label": "[paper]",
           "url": "http://www.sungjuhwang.com/files/bigvision.pdf"
         }
-      ],
-      "paper_url": "http://www.sungjuhwang.com/files/bigvision.pdf"
+      ]
     },
     {
       "id": "mlai-c6",
       "title": "Semantic Kernel Forests from Multiple Taxonomies",
       "venue": "NIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://www.sungjuhwang.com/files/skf.pdf",
       "lab_code": "C6",
       "year": 2012,
       "authors": [
@@ -8358,14 +8393,14 @@
           "label": "[paper]",
           "url": "http://www.sungjuhwang.com/files/skf.pdf"
         }
-      ],
-      "paper_url": "http://www.sungjuhwang.com/files/skf.pdf"
+      ]
     },
     {
       "id": "mlai-c5",
       "title": "Context-Based Automatic Local Image Enhancement",
       "venue": "ECCV",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://www.sungjuhwang.com/files/hwang12a.pdf",
       "lab_code": "C5",
       "year": 2012,
       "authors": [
@@ -8387,14 +8422,14 @@
           "label": "[bibtex]",
           "url": "https://dblp.org/rec/bibtex/conf/nips/HwangGS12"
         }
-      ],
-      "paper_url": "http://www.sungjuhwang.com/files/hwang12a.pdf"
+      ]
     },
     {
       "id": "mlai-c4",
       "title": "Learning a Tree of Metrics with Disjoint Visual Features",
       "venue": "NIPS",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://www.sungjuhwang.com/files/hwang11b.pdf",
       "lab_code": "C4",
       "year": 2011,
       "authors": [
@@ -8420,14 +8455,14 @@
           "label": "[bibtex]",
           "url": "https://dblp.org/rec/bibtex/conf/cvpr/HwangSG11"
         }
-      ],
-      "paper_url": "http://www.sungjuhwang.com/files/hwang11b.pdf"
+      ]
     },
     {
       "id": "mlai-w1",
       "title": "Sharing Features Between Visual Tasks at Different Levels of Granularity",
       "venue": "CVPR Fine-Grained Visual Categorization Workshop (FGVC)",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://www.sungjuhwang.com/files/fgvc_hwang_2011.pdf",
       "lab_code": "W1",
       "year": 2011,
       "authors": [
@@ -8445,14 +8480,14 @@
           "label": "[paper]",
           "url": "http://www.sungjuhwang.com/files/fgvc_hwang_2011.pdf"
         }
-      ],
-      "paper_url": "http://www.sungjuhwang.com/files/fgvc_hwang_2011.pdf"
+      ]
     },
     {
       "id": "mlai-c3",
       "title": "Sharing Features Between Objects and Their Attributes",
       "venue": "CVPR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://www.sungjuhwang.com/files/hwang11a.pdf",
       "lab_code": "C3",
       "year": 2011,
       "authors": [
@@ -8473,14 +8508,14 @@
           "label": "Paper",
           "url": "http://www.sungjuhwang.com/files/hwang11a.pdf"
         }
-      ],
-      "paper_url": "http://www.sungjuhwang.com/files/hwang11a.pdf"
+      ]
     },
     {
       "id": "mlai-c2",
       "title": "Accounting for the Relative Importance of Objects in Image Retrieval",
       "venue": "BMVC",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://www.sungjuhwang.com/files/hwang10b.pdf",
       "lab_code": "C2",
       "year": 2010,
       "authors": [
@@ -8510,14 +8545,14 @@
           "label": "[bibtex]",
           "url": "https://dblp.org/rec/bibtex/conf/bmvc/HwangG10"
         }
-      ],
-      "paper_url": "http://www.sungjuhwang.com/files/hwang10b.pdf"
+      ]
     },
     {
       "id": "mlai-c1",
       "title": "Reading Between The Lines: Object Localization Using Implicit Cues from Image Tags",
       "venue": "CVPR",
       "url": "https://www.mlai-kaist.com/publication",
+      "paper_url": "http://www.sungjuhwang.com/files/hwang10a.pdf",
       "lab_code": "C1",
       "year": 2010,
       "authors": [
@@ -8538,8 +8573,7 @@
           "label": "bibtex",
           "url": "http://www.sungjuhwang.com/files/choi16.pdf"
         }
-      ],
-      "paper_url": "http://www.sungjuhwang.com/files/hwang10a.pdf"
+      ]
     }
   ],
   "corporate_coverage": [
@@ -8574,6 +8608,7 @@
     {
       "id": "corp-amazon-ara",
       "name": "Amazon Research Awards",
+      "name_en": "Amazon Research Awards",
       "company": "Amazon / AWS",
       "region": "해외",
       "sector": "클라우드·AI",
@@ -8583,8 +8618,7 @@
       "program_type": "academic_research_support",
       "coverage_status": "monitoring",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-03",
-      "name_en": "Amazon Research Awards"
+      "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-meta-research",
@@ -8729,19 +8763,19 @@
     {
       "id": "corp-cisco-research",
       "name": "Research Gifts · 실제 Open RFP 목록",
+      "name_en": "Research Gifts and actual open RFP list",
       "company": "Cisco",
       "region": "글로벌 대학·비영리",
+      "region_en": "Universities and nonprofits worldwide",
       "sector": "양자네트워크·반도체 신뢰성 / AI 연구 모니터",
+      "sector_en": "Quantum networks and semiconductor reliability; AI-call watch",
       "country": "해외",
       "category": "기업 산학",
       "url": "https://research.cisco.com/open-rfps",
       "program_type": "open_research_rfps",
       "coverage_status": "verified_program",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-02",
-      "name_en": "Research Gifts and actual open RFP list",
-      "region_en": "Universities and nonprofits worldwide",
-      "sector_en": "Quantum networks and semiconductor reliability; AI-call watch"
+      "last_attempt": "2026-12-02"
     },
     {
       "id": "corp-sap",
@@ -8872,6 +8906,7 @@
     {
       "id": "corp-databricks",
       "name": "Databricks Research · University Alliance",
+      "name_en": "Databricks Research · University Alliance",
       "company": "Databricks",
       "region": "Global",
       "sector": "AI·연구협력",
@@ -8881,8 +8916,7 @@
       "program_type": "academic_research_collaboration",
       "coverage_status": "monitoring",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-03",
-      "name_en": "Databricks Research · University Alliance"
+      "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-kr-sait",
@@ -8909,6 +8943,7 @@
       "url": "https://www.sait.samsung.co.kr/saithome/about/collabo_overview.do",
       "program_type": "global_research_outreach",
       "coverage_status": "blocked",
+      "last_checked": null,
       "last_attempt": "2026-12-02"
     },
     {
@@ -8927,7 +8962,7 @@
     },
     {
       "id": "corp-kr-lg-ai",
-      "name": "LG AI연구원 학술연구 협력 감시",
+      "name": "LG AI연구원 산학연구 협력 감시",
       "company": "LG AI연구원",
       "region": "국내",
       "sector": "대기업",
@@ -8936,29 +8971,29 @@
       "url": "https://www.lgresearch.ai/",
       "program_type": "research_collaboration",
       "coverage_status": "monitoring",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-lges",
-      "name": "LG에너지솔루션 학술연구 협력 감시",
+      "name": "LG에너지솔루션 산학연구 협력 감시",
       "company": "LG에너지솔루션",
       "region": "국내",
       "sector": "대기업",
       "country": "KR",
       "category": "기업 산학",
-      "url": "https://bridge.lgensol.com",
+      "url": "https://bridge.lgensol.com/contest/status",
       "program_type": "battery_innovation_contest",
       "coverage_status": "verified_program",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-lgchem",
-      "name": "LG화학 Sustainable Partnership / GIC 산학연구 공모 감시",
-      "company": "LG화학 Sustainable Partnership / GIC",
+      "name": "LG화학 산학연구 협력 감시",
+      "company": "LG화학",
       "region": "국내",
-      "sector": "대기업 / AI research",
+      "sector": "대기업",
       "country": "KR",
       "category": "기업 산학",
       "url": "https://www.lgchem.com/company/research-and-development/open-innovation?lang=ko_KR",
@@ -8969,7 +9004,7 @@
     },
     {
       "id": "corp-lge",
-      "name": "LG전자 2027 대학배포 RFP 추가점검",
+      "name": "LG전자 산학연구 협력 감시",
       "company": "LG전자",
       "region": "국내",
       "sector": "대기업",
@@ -8978,7 +9013,7 @@
       "url": "https://ksme-lg.ksme.or.kr",
       "program_type": "university_joint_research",
       "coverage_status": "monitoring",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "last_attempt": "2026-12-03"
     },
     {
@@ -9011,30 +9046,30 @@
     },
     {
       "id": "corp-skhynix",
-      "name": "SK하이닉스 2027 대학배포 RFP 추가점검",
+      "name": "SK하이닉스 · DBL 대학 포함 공동R&D",
       "company": "SK하이닉스",
       "region": "국내",
       "sector": "대기업",
       "country": "KR",
       "category": "기업 산학",
-      "url": "https://news.skhynix.co.kr/excellent-industry-academic-research-2025/",
-      "program_type": "university_joint_research",
+      "url": "https://sharing.skhynix.com/dbl/platform/coop/coopWorkIntro",
+      "program_type": "business_unit_joint_rd",
       "coverage_status": "monitoring",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-skt",
-      "name": "SK텔레콤 학술연구 협력 감시",
+      "name": "SKT · KAIST 생성 AI·파운데이션모델 공동연구",
       "company": "SK텔레콤",
       "region": "국내",
       "sector": "대기업",
       "country": "KR",
       "category": "기업 산학",
-      "url": "https://news.sktelecom.com/223976",
-      "program_type": "university_consortium_research",
+      "url": "https://news.sktelecom.com/227204",
+      "program_type": "university_joint_research",
       "coverage_status": "monitoring",
-      "last_checked": "2026-12-02",
+      "last_checked": "2026-12-03",
       "last_attempt": "2026-12-03"
     },
     {
@@ -9208,6 +9243,7 @@
     {
       "id": "corp-sony-research",
       "name": "Sony Research Award Program",
+      "name_en": "Sony Research Award Program",
       "company": "Sony",
       "region": "Global",
       "sector": "AI·연구협력",
@@ -9217,8 +9253,7 @@
       "program_type": "research_awards",
       "coverage_status": "monitoring",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-03",
-      "name_en": "Sony Research Award Program"
+      "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-toyota",
@@ -9377,19 +9412,19 @@
     {
       "id": "corp-nokia",
       "name": "Bell Labs DAP·Prize · 현재 공모 미확인",
+      "name_en": "Bell Labs DAP/Prize · no current call verified",
       "company": "Nokia",
       "region": "글로벌",
+      "region_en": "Global",
       "sector": "AI·소프트웨어·통신 연구협력",
+      "sector_en": "AI, software and communications research",
       "country": "해외",
       "category": "기업 산학",
       "url": "https://www.nokia.com/bell-labs/collaboration-opportunities/d-a-p/",
       "program_type": "distinguished_academic_partners",
       "coverage_status": "monitoring",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-02",
-      "name_en": "Bell Labs DAP/Prize · no current call verified",
-      "region_en": "Global",
-      "sector_en": "AI, software and communications research"
+      "last_attempt": "2026-12-02"
     },
     {
       "id": "corp-bmw",
@@ -9422,53 +9457,53 @@
     {
       "id": "corp-alibaba",
       "name": "AIR-AI Research · 글로벌 9개 AI 산학 주제",
+      "name_en": "AIR-AI Research · nine worldwide AI RFPs",
       "company": "Alibaba",
       "region": "중국·글로벌",
+      "region_en": "China / worldwide academic institutions",
       "sector": "에이전트·후학습·AI인프라",
+      "sector_en": "Agents, post-training and AI infrastructure",
       "country": "해외",
       "category": "기업 산학",
       "url": "https://tech.alibabagroup.com/",
       "program_type": "innovative_research_and_university_labs",
       "coverage_status": "verified_program",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-02",
-      "name_en": "AIR-AI Research · nine worldwide AI RFPs",
-      "region_en": "China / worldwide academic institutions",
-      "sector_en": "Agents, post-training and AI infrastructure"
+      "last_attempt": "2026-12-02"
     },
     {
       "id": "corp-tencent",
       "name": "Robotics X–CIE · 2026 현재 공모 / WeChat 차기 회차",
+      "name_en": "Robotics X–CIE current call / WeChat next-round watch",
       "company": "Tencent",
       "region": "중국 · 해외 기관 자격 미확인",
+      "region_en": "China; overseas institutional eligibility unverified",
       "sector": "멀티모달 에이전트·로봇 일반화",
+      "sector_en": "Multimodal agents and robot generalization",
       "country": "해외",
       "category": "기업 산학",
       "url": "https://www.cie.org.cn/list_43/17057.html",
       "program_type": "rhino_bird_research_program",
       "coverage_status": "verified_program",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-02",
-      "name_en": "Robotics X–CIE current call / WeChat next-round watch",
-      "region_en": "China; overseas institutional eligibility unverified",
-      "sector_en": "Multimodal agents and robot generalization"
+      "last_attempt": "2026-12-02"
     },
     {
       "id": "corp-bytedance",
       "name": "Seed STEM Fellows · 차기 회차 감시",
+      "name_en": "Seed STEM Fellows · next-intake watch",
       "company": "ByteDance",
       "region": "중국·베이징 현장",
+      "region_en": "On-site in Beijing, China",
       "sector": "AI for Science·박사 인턴·교수 자문",
+      "sector_en": "AI for Science, PhD internships and academic advice",
       "country": "해외",
       "category": "기업 산학",
       "url": "https://seed.bytedance.com/en/seedstem",
       "program_type": "stem_fellows_and_scientific_advisors",
       "coverage_status": "monitoring",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-02",
-      "name_en": "Seed STEM Fellows · next-intake watch",
-      "region_en": "On-site in Beijing, China",
-      "sector_en": "AI for Science, PhD internships and academic advice"
+      "last_attempt": "2026-12-02"
     },
     {
       "id": "corp-baidu",
@@ -9487,6 +9522,7 @@
     {
       "id": "corp-huawei",
       "name": "Huawei 연구협력 채널",
+      "name_en": "Huawei research collaboration channel",
       "company": "Huawei",
       "region": "글로벌",
       "sector": "ICT 연구협력",
@@ -9496,8 +9532,7 @@
       "program_type": "innovation_research_program",
       "coverage_status": "monitoring",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-02",
-      "name_en": "Huawei research collaboration channel"
+      "last_attempt": "2026-12-02"
     },
     {
       "id": "corp-kr-samsung-sds",
@@ -9568,26 +9603,27 @@
       "region": "국내",
       "sector": "대기업",
       "country": "KR",
-      "url": "https://sktch.sktelecom.com/ko/noticeView.do?cSeq=46adb7ce5e7fb1158d01c0f46279cbd3&intCurrentPageNo=1&strSearchText=",
-      "coverage_status": "monitoring",
-      "last_checked": "2026-12-02",
+      "url": "https://www.skinnovation.com/",
+      "coverage_status": "needs_review",
+      "last_checked": null,
       "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-kr-sk-ax",
-      "name": "SK AX 학술연구 협력 감시",
+      "name": "SK AX · 대학 AI·AX 협력 감시",
       "company": "SK AX",
       "region": "국내",
       "sector": "대기업",
       "country": "KR",
-      "url": "https://www.skax.com/",
-      "coverage_status": "no_public_call_found",
-      "last_checked": "2026-12-02",
+      "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?board_seq=1512463&mCode=MN109&mgr_seq=12&mode=view&page=1",
+      "program_type": "institutional_mou_and_project_discovery",
+      "coverage_status": "monitoring",
+      "last_checked": "2026-12-03",
       "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-kr-lg-display",
-      "name": "LG디스플레이 학술연구 협력 감시",
+      "name": "LG디스플레이 산학연구 협력 감시",
       "company": "LG디스플레이",
       "region": "국내",
       "sector": "대기업",
@@ -9599,8 +9635,8 @@
     },
     {
       "id": "corp-kr-lg-uplus",
-      "name": "LG U+ 학술연구 협력 감시",
-      "company": "LG U+",
+      "name": "LG유플러스 산학연구 협력 감시",
+      "company": "LG유플러스",
       "region": "국내",
       "sector": "대기업",
       "country": "KR",
@@ -9635,13 +9671,13 @@
     },
     {
       "id": "corp-kr-kt",
-      "name": "KT융합연구 2027 대학배포 RFP 추가점검",
+      "name": "KT AX미래기술원 · 대학 AI 공동연구",
       "company": "KT융합연구",
       "region": "국내",
       "sector": "대기업 / AI research",
       "country": "KR",
-      "url": "https://www.kpath.ai.kr/",
-      "program_type": "academic_research_support",
+      "url": "https://kode.kt.com/blog/article/17410",
+      "program_type": "university_joint_research",
       "coverage_status": "monitoring",
       "last_checked": "2026-12-03",
       "last_attempt": "2026-12-03"
@@ -9817,33 +9853,33 @@
     {
       "id": "corp-openai-research",
       "name": "OpenAI Research Grants · Cybersecurity · API · Academic",
+      "name_en": "Research grants, API credits and academic access",
       "company": "OpenAI",
+      "company_en": "OpenAI",
       "region": "해외",
+      "region_en": "Global; verify round-specific Korean eligibility",
       "sector": "연구비·API 크레딧·연구 도구",
+      "sector_en": "Research grants, API credits and research-tool access",
       "country": "해외",
       "category": "기업 산학",
       "url": "https://openai.com/index/openai-cybersecurity-grant-program/",
       "program_type": "research_support",
       "coverage_status": "verified_program",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-03",
-      "name_en": "Research grants, API credits and academic access",
-      "company_en": "OpenAI",
-      "region_en": "Global; verify round-specific Korean eligibility",
-      "sector_en": "Research grants, API credits and research-tool access"
+      "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-ant-research",
       "name": "CCF·CAAI 산학 연구기금",
+      "name_en": "CCF/CAAI academic research funds",
       "company": "Ant Group",
       "region": "중국·글로벌",
+      "region_en": "China / worldwide",
       "sector": "효율적 추론·에이전트·시스템",
+      "sector_en": "Efficient inference, agents and systems",
       "url": "https://www.antresearch.com/cooperation/Funds",
       "coverage_status": "verified_program",
-      "last_checked": "2026-12-03",
-      "name_en": "CCF/CAAI academic research funds",
-      "region_en": "China / worldwide",
-      "sector_en": "Efficient inference, agents and systems"
+      "last_checked": "2026-12-03"
     },
     {
       "id": "corp-google-deepmind",
@@ -9862,6 +9898,7 @@
     {
       "id": "corp-aws-research-credit",
       "name": "AWS Cloud Credit for Research",
+      "name_en": "AWS Cloud Credit for Research",
       "company": "Amazon / AWS",
       "region": "해외",
       "sector": "클라우드·AI",
@@ -9871,8 +9908,7 @@
       "program_type": "academic_research_support",
       "coverage_status": "verified_program",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-03",
-      "name_en": "AWS Cloud Credit for Research"
+      "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-kr-samsung-electronics-research",
@@ -10147,19 +10183,20 @@
     {
       "id": "corp-nsfocus",
       "name": "CCF Kunpeng Fund · 중국 기관 한정",
+      "name_en": "CCF Kunpeng Fund · Chinese institutions only",
       "company": "NSFOCUS",
       "region": "중국 국내 기관",
+      "region_en": "Domestic Chinese institutions",
       "sector": "AI 안전·보안",
+      "sector_en": "AI safety and cybersecurity",
       "url": "https://www.ccf.org.cn/Collaboration/Enterprise_Fund/News/lm/2026-11-25/951839.shtml",
       "coverage_status": "verified_program",
-      "last_checked": "2026-12-03",
-      "name_en": "CCF Kunpeng Fund · Chinese institutions only",
-      "region_en": "Domestic Chinese institutions",
-      "sector_en": "AI safety and cybersecurity"
+      "last_checked": "2026-12-03"
     },
     {
       "id": "corp-amazon-scholars",
       "name": "Amazon Scholars · Faculty Collaboration",
+      "name_en": "Amazon Scholars · Faculty Collaboration",
       "company": "Amazon / AWS",
       "region": "해외",
       "sector": "클라우드·AI",
@@ -10168,12 +10205,12 @@
       "program_type": "academic_research_support",
       "coverage_status": "verified_program",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-03",
-      "name_en": "Amazon Scholars · Faculty Collaboration"
+      "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-amazon-nova-ai-challenge",
       "name": "Amazon Nova AI Challenge · Rules",
+      "name_en": "Amazon Nova AI Challenge · Rules",
       "company": "Amazon / AWS",
       "region": "해외",
       "sector": "클라우드·AI",
@@ -10182,12 +10219,12 @@
       "program_type": "academic_research_support",
       "coverage_status": "monitoring",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-03",
-      "name_en": "Amazon Nova AI Challenge · Rules"
+      "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-aws-trainium-frontier",
       "name": "AWS Trainium Frontier Competition",
+      "name_en": "AWS Trainium Frontier Competition",
       "company": "Amazon / AWS",
       "region": "해외",
       "sector": "클라우드·AI",
@@ -10196,12 +10233,12 @@
       "program_type": "academic_research_support",
       "coverage_status": "monitoring",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-03",
-      "name_en": "AWS Trainium Frontier Competition"
+      "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-amazon-ai-phd-fellowship",
       "name": "Amazon AI PhD Fellowship · Partner Universities",
+      "name_en": "Amazon AI PhD Fellowship · Partner Universities",
       "company": "Amazon / AWS",
       "region": "해외",
       "sector": "클라우드·AI",
@@ -10210,12 +10247,12 @@
       "program_type": "academic_research_support",
       "coverage_status": "restricted",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-03",
-      "name_en": "Amazon AI PhD Fellowship · Partner Universities"
+      "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-amazon-build-trainium",
       "name": "Build on Trainium · Agentic Kernels/Frameworks",
+      "name_en": "Build on Trainium · Agentic Kernels/Frameworks",
       "company": "Amazon / AWS",
       "region": "해외",
       "sector": "클라우드·AI",
@@ -10224,8 +10261,7 @@
       "program_type": "academic_research_support",
       "coverage_status": "monitoring",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-03",
-      "name_en": "Build on Trainium · Agentic Kernels/Frameworks"
+      "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-google-research-direct-grant",
@@ -10328,66 +10364,67 @@
     {
       "id": "corp-ibm-goldstine",
       "name": "Goldstine Postdoctoral Fellowship",
+      "name_en": "Goldstine Postdoctoral Fellowship",
       "company": "IBM",
       "region": "미국",
+      "region_en": "United States",
       "url": "https://research.ibm.com/labs/yorktown-heights/goldstine",
       "coverage_status": "monitoring",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-03",
-      "name_en": "Goldstine Postdoctoral Fellowship",
-      "region_en": "United States"
+      "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-imc-phd",
       "name": "IMC PhD Fellowship · 전 세계 박사 지원",
+      "name_en": "IMC PhD Fellowship · Global Doctoral Funding",
       "company": "IMC Trading",
       "region": "전 세계",
+      "region_en": "Global",
       "url": "https://www.imc.com/ap/careers/students-graduates/programs/phd-fellowship",
       "coverage_status": "monitoring",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-03",
-      "name_en": "IMC PhD Fellowship · Global Doctoral Funding",
-      "region_en": "Global"
+      "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-anthropic-claude-corps",
       "name": "Claude Corps · 미국 무후원 취업허가 필요",
+      "name_en": "Claude Corps · US Authorization Without Sponsorship",
       "company": "Anthropic / CodePath",
       "region": "미국",
+      "region_en": "United States",
       "url": "https://www.anthropic.com/claude-corps/fellow",
       "coverage_status": "restricted",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-03",
-      "name_en": "Claude Corps · US Authorization Without Sponsorship",
-      "region_en": "United States"
+      "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-anthropic-ml-systems-rl-fellows-jan2027",
       "name": "Anthropic Fellows · ML Systems & Reinforcement Learning · 2027년 1월 코호트",
+      "name_en": "Anthropic Fellows · ML Systems & Reinforcement Learning · January 2027 Cohort",
       "company": "Anthropic",
       "region": "미국·영국·캐나다",
+      "region_en": "US,UK,Canada",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
       "coverage_status": "verified_program",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-03",
-      "name_en": "Anthropic Fellows · ML Systems & Reinforcement Learning · January 2027 Cohort",
-      "region_en": "US,UK,Canada"
+      "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-anthropic-institute-econ-policy-fellows-jan2027",
       "name": "Anthropic Institute Fellows · Economics & Policy · 2027년1월 코호트",
+      "name_en": "Anthropic Institute Fellows · Economics & Policy · January2027Cohort",
       "company": "Anthropic",
       "region": "미국·영국·캐나다",
+      "region_en": "US,UK,Canada",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008",
       "coverage_status": "restricted",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-03",
-      "name_en": "Anthropic Institute Fellows · Economics & Policy · January2027Cohort",
-      "region_en": "US,UK,Canada"
+      "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-cohere-labs",
       "name": "Catalyst Grants · 공지 구독 상태",
+      "name_en": "Cohere Catalyst Grants · program-updates only",
       "company": "Cohere Labs",
       "region": "Global",
       "sector": "AI·연구협력",
@@ -10395,12 +10432,12 @@
       "url": "https://cohere.com/research/grants",
       "coverage_status": "monitoring",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-03",
-      "name_en": "Cohere Catalyst Grants · program-updates only"
+      "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-perplexity-research-fellowship",
       "name": "Research Fellowship · 개인 전일제 연구 고용",
+      "name_en": "Research Fellowship · individual full-time research employment",
       "company": "Perplexity",
       "region": "Global",
       "sector": "AI·연구협력",
@@ -10408,24 +10445,24 @@
       "url": "https://jobs.ashbyhq.com/perplexity/ab076e26-adf1-414f-a006-7b1bdc9247c8/",
       "coverage_status": "monitoring",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-03",
-      "name_en": "Research Fellowship · individual full-time research employment"
+      "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-snap-research",
       "name": "Snap Research · 펠로십 현행 공고 확인 필요",
+      "name_en": "Snap Research · current fellowship intake unverified",
       "company": "Snap",
       "region": "Global",
       "sector": "AI·연구협력",
       "country": "해외",
       "url": "https://research.snap.com/",
       "coverage_status": "monitoring",
-      "last_attempt": "2026-12-03",
-      "name_en": "Snap Research · current fellowship intake unverified"
+      "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-spotify-research",
       "name": "Spotify Research · 공개 PI 공모 미확인",
+      "name_en": "Spotify Research · no open PI call verified",
       "company": "Spotify",
       "region": "Global",
       "sector": "AI·연구협력",
@@ -10433,12 +10470,12 @@
       "url": "https://research.atspotify.com/",
       "coverage_status": "monitoring",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-03",
-      "name_en": "Spotify Research · no open PI call verified"
+      "last_attempt": "2026-12-03"
     },
     {
       "id": "corp-bytedance-seed-edge",
       "name": "Seed Edge · 장기 AI 연구 인력",
+      "name_en": "Seed Edge · long-term AI research talent",
       "company": "ByteDance",
       "region": "Global",
       "sector": "AI·연구협력",
@@ -10446,8 +10483,83 @@
       "url": "https://seed.bytedance.com/en/seed-edge",
       "coverage_status": "monitoring",
       "last_checked": "2026-12-03",
-      "last_attempt": "2026-12-03",
-      "name_en": "Seed Edge · long-term AI research talent"
+      "last_attempt": "2026-12-03"
+    },
+    {
+      "id": "corp-hyundai-bridge-company-channel",
+      "name": "현대차 BRIDGE · 기업전용 기술제안 경로",
+      "name_en": "Hyundai BRIDGE · company-only proposal channel",
+      "company": "현대자동차",
+      "region": "국내",
+      "sector": "대기업",
+      "country": "KR",
+      "url": "https://bridge.hyundai-corp.io/anyone",
+      "program_type": "company_technology_proposal",
+      "coverage_status": "verified_program",
+      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-03"
+    },
+    {
+      "id": "corp-hyundai-embedded-ai-partnership-lead",
+      "name": "현대차 Embedded AI · 대학 공동연구 파트너십 경로",
+      "name_en": "Hyundai Embedded AI · university partnership lead",
+      "company": "현대자동차 / 현대엔지비",
+      "region": "국내",
+      "sector": "대기업",
+      "country": "KR",
+      "url": "https://www.hyundai-ngv.com/board/read.jsp?code=sch&id=15866&page=9",
+      "program_type": "negotiated_university_joint_research",
+      "coverage_status": "monitoring",
+      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-03"
+    },
+    {
+      "id": "corp-lgcns",
+      "name": "LG CNS 산학연구 협력 감시",
+      "company": "LG CNS",
+      "region": "국내",
+      "sector": "대기업",
+      "country": "KR",
+      "url": "https://www.lgcns.com",
+      "coverage_status": "monitoring",
+      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-03"
+    },
+    {
+      "id": "corp-lg-household",
+      "name": "LG생활건강 산학연구 협력 감시",
+      "company": "LG생활건강",
+      "region": "국내",
+      "sector": "대기업",
+      "country": "KR",
+      "url": "https://www.lghnh.com/company/rnd/rnd1.jsp",
+      "coverage_status": "blocked",
+      "last_attempt": "2026-12-03"
+    },
+    {
+      "id": "corp-lg-superstart",
+      "name": "LG사이언스파크 SUPERSTART 산학연구 협력 감시",
+      "company": "LG사이언스파크 SUPERSTART",
+      "region": "국내",
+      "sector": "대기업",
+      "country": "KR",
+      "url": "https://www.lgsuperstart.com",
+      "coverage_status": "monitoring",
+      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-03"
+    },
+    {
+      "id": "corp-kt-kpath-startup",
+      "name": "KT K-PATH · 스타트업 오픈이노베이션",
+      "company": "KT",
+      "region": "국내",
+      "sector": "AI·스타트업",
+      "country": "KR",
+      "url": "https://www.kpath.ai.kr/",
+      "program_type": "startup_open_innovation",
+      "coverage_status": "monitoring",
+      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-03"
     }
   ],
   "mail_items": []
