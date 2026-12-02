@@ -2,7 +2,7 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {curate,enrichOpportunity,relatedPapers,studentCandidates} from '../lib/intelligence-model.ts';
 import {safeMaterialUrl,extractMaterialLinks,materialResponseIssue,prioritizeMaterialLinks} from '../lib/material-model.ts';
-const base={id:'grant',title:'Efficient LLM inference research',summary:'Sparse speculative decoding and distributed inference',topics:['LLM','inference'],category:'기업 산학',status:'open',eligibility_status:'verify',relevance_score:90,amount:'기관별 검토'};
+const base={location:'Seattle, WA, United States',id:'grant',title:'Efficient LLM inference research',summary:'Sparse speculative decoding and distributed inference',topics:['LLM','inference'],category:'기업 산학',status:'open',eligibility_status:'verify',relevance_score:90,amount:'기관별 검토'};
 test('personal basic-research tracks stay out of the main recommendations',()=>{assert.equal(curate({...base,title:'2027 개인기초연구 핵심연구 유형C'}).visibility,'archive');});
 test('low-value grants and small credits go to review, not the default list',()=>{assert.equal(curate({...base,amount:'USD 1,000'}).visibility,'review');assert.equal(curate({...base,opportunity_type:'gpu_compute',title:'Cloud Credit for Research',amount:'$1,000',summary:'cloud credits'}).visibility,'review');});
 test('compute support and student jobs are not judged using research-cash thresholds',()=>{assert.equal(curate({...base,opportunity_type:'gpu_compute',amount:'GPU node-hours, allocated by proposal'}).visibility,'main');assert.equal(curate({...base,opportunity_type:'internship',amount:'월 200만원 인턴 급여'}).visibility,'main');});
