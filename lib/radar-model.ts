@@ -1,3 +1,4 @@
+import {careerPolicyBlocker} from './career-policy.ts';
 export function isExpired(o:any, at=new Date()) {
  if(!o.deadline)return false;
  if(/^\d{4}-\d{2}-\d{2}$/.test(o.deadline)){
@@ -25,6 +26,7 @@ export function sameContent(a:any,b:any){const ignore=new Set(["workflow","first
 
 export function preparationBlocker(opportunity:any, at=new Date()):{ko:string;en:string}|null {
  if(!opportunity)return {ko:"공고를 찾을 수 없습니다.",en:"The opportunity could not be found."};
+ const locationBlocker=careerPolicyBlocker(opportunity);if(locationBlocker)return locationBlocker;
  if(opportunity.eligibility_status==="ineligible")return {ko:"지원 제한이 확인된 공고입니다. 준비 작업을 시작하지 않습니다.",en:"An eligibility restriction is confirmed. Preparation cannot start."};
  if(opportunity.status==="closed"||isExpired(opportunity,at))return {ko:"접수가 마감된 공고입니다. 기존 자료는 보존하지만 새 준비 작업은 시작하지 않습니다.",en:"Applications have closed. Existing materials are retained, but a new preparation cannot start."};
  if(opportunity.status==="monitoring"||opportunity.application_verification?.current_application_verified===false)return {ko:"현재 유효한 신청 경로가 확인되지 않았습니다. 접수 여부를 재확인한 후 준비를 재개하세요.",en:"A current application route has not been verified. Reconfirm availability before resuming preparation."};
