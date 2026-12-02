@@ -22,3 +22,14 @@ export function validateOpportunity(o:any){
  if(o.deadline&&/^\d{4}-\d{2}-\d{2}T/.test(o.deadline)&&!/(Z|[+-]\d{2}:\d{2})$/.test(o.deadline))throw new Error("시간대가 포함된 마감일 필요");
 }
 export function sameContent(a:any,b:any){const ignore=new Set(["workflow","first_seen","last_seen","updated_at","checked_at","last_checked","last_attempt","relevance_score","match_reasons","matched_topics"]);const norm=(o:any):any=>Array.isArray(o)?o.map(norm):o&&typeof o==="object"?Object.fromEntries(Object.entries(o).filter(([k])=>!ignore.has(k)).sort(([a],[b])=>a.localeCompare(b)).map(([k,v])=>[k,norm(v)])):o;return JSON.stringify(norm(a))===JSON.stringify(norm(b));}
+
+export function preparationBlocker(opportunity:any, at=new Date()):{ko:string;en:string}|null {
+ if(!opportunity)return {ko:"공고를 찾을 수 없습니다.",en:"The opportunity could not be found."};
+ if(opportunity.eligibility_status==="ineligible")return {ko:"지원 제한이 확인된 공고입니다. 준비 작업을 시작하지 않습니다.",en:"An eligibility restriction is confirmed. Preparation cannot start."};
+ if(opportunity.status==="closed"||isExpired(opportunity,at))return {ko:"접수가 마감된 공고입니다. 기존 자료는 보존하지만 새 준비 작업은 시작하지 않습니다.",en:"Applications have closed. Existing materials are retained, but a new preparation cannot start."};
+ if(opportunity.status==="monitoring"||opportunity.application_verification?.current_application_verified===false)return {ko:"현재 유효한 신청 경로가 확인되지 않았습니다. 접수 여부를 재확인한 후 준비를 재개하세요.",en:"A current application route has not been verified. Reconfirm availability before resuming preparation."};
+ return null;
+}
+export function assertPreparationAvailable(opportunity:any,at=new Date()) {
+ const blocker=preparationBlocker(opportunity,at);if(blocker)throw new Error(blocker.ko+" / "+blocker.en);
+}
