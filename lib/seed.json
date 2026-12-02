@@ -1171,9 +1171,9 @@
       "official_url": "https://www.amazon.science/research-awards/call-for-proposals",
       "source_id": "amazon-ara",
       "status": "closed",
-      "deadline": "2026-11-11",
+      "deadline": "2026-11-11T23:59:00-08:00",
       "deadline_timezone": "America/Los_Angeles",
-      "deadline_precision": "date",
+      "deadline_precision": "datetime",
       "summary": "2026 가을 모집은 종료. Agentic AI, Trainium 커널·프레임워크, 다국어 평가, 온디바이스 멀티모달·합성데이터 등 9개 분야를 다음 공모의 참고자료로 보존.",
       "topics": [
         "agents",
@@ -1202,10 +1202,22 @@
           "url": "https://www.amazon.science/research-awards/program-rules",
           "label": "공식 자격 및 제출 규칙",
           "checked_at": "2026-12-02"
+        },
+        {
+          "url": "https://www.amazon.science/research-awards/call-for-proposals",
+          "label": "공식 목록 Fall2026 Closed,11월11일 종료",
+          "checked_at": "2026-12-03",
+          "method": "official_page_read"
+        },
+        {
+          "url": "https://www.amazon.science/research-awards/latest-news/amazon-research-awards-opens-fall-2026-call-for-proposals",
+          "label": "공식 연장 마감11월11일23:59Pacific 및9개 주제",
+          "checked_at": "2026-12-03",
+          "method": "official_page_read"
         }
       ],
       "next_action": "다음 공모 개시만 감시. 이번 회차의 접수 가능 과제로 알리지 않음.",
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-03",
       "translations": {
         "ko": {
           "title": "Amazon Research Awards — Fall 2026",
@@ -1263,7 +1275,8 @@
           ],
           "sponsor": "Amazon"
         }
-      }
+      },
+      "last_seen": "2026-12-03"
     },
     {
       "id": "microsoft-fellowship-2026",
@@ -1633,10 +1646,10 @@
     },
     {
       "id": "aws-cloud-credit-rolling",
-      "title": "AWS Cloud Credit for Research",
+      "title": "AWS Cloud Credit for Research · 교수·연구직 클라우드 자원 신청",
       "sponsor": "Amazon Web Services",
       "country": "해외",
-      "category": "기업 연구지원",
+      "category": "GPU·컴퓨팅 지원",
       "official_url": "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/",
       "source_id": "aws-research-credit",
       "status": "rolling",
@@ -1651,14 +1664,15 @@
         "open source",
         "training"
       ],
-      "amount": "학생 최대 USD 5,000; 교수·연구직 상한 없음(승인액은 심사)",
+      "amount": "교수·연구직 요청 크레딧 상한 미공표; 심사로 금액 결정. 현금 연구비가 아닌 AWS 크레딧.",
       "eligibility": "공인 연구기관 정규 교원·연구직·대학원생. 신청계정과 지역/서비스 약관 확인 필요.",
       "requirements": [
         "AWS 계정 ID·기관 이메일·요청 크레딧 금액",
         "AWS Pricing Calculator URL과 서비스별 비용·기간 산출",
         "프로젝트 제안서·일정·마일스톤·공개 산출물",
         "2026-02-16부터 Free Tier 계정은 프로모션 크레딧 대상 아님",
-        "크레딧 유효 12개월·소진 또는 만료 후 요금 발생·Billing Alerts 조건 검토"
+        "크레딧 유효 12개월·소진 또는 만료 후 요금 발생·Billing Alerts 조건 검토",
+        "대학원생 별도 경로는 최대 USD5,000; 교수·연구직 요청과 분리"
       ],
       "eligibility_status": "verify",
       "evidence": [
@@ -1678,23 +1692,30 @@
           "checked_at": "2026-12-03",
           "method": "normal_chrome_navigation",
           "verified_at": "2026-12-03T00:46:08+09:00"
+        },
+        {
+          "url": "https://pages.awscloud.com/aws-cloud-credit-for-research.html",
+          "label": "교수상한 미설정·학생5000달러·FreeTier제외·12개월 재확인; 기존 당일 실제폼 검증 보존",
+          "checked_at": "2026-12-03",
+          "method": "official_page_read"
         }
       ],
       "next_action": "실제 신청 양식과 한국 국가 선택지를 확인했다. 서비스별 견적 URL·공개 성과계획을 준비하고 Free Tier 계정 제외·크레딧 만료 후 과금 조건을 검토한다. 심사기간은 신청 페이지 30–60일과 프로그램 본문 90–120일이 달라 일정에 여유를 둔다.",
       "checked_at": "2026-12-03",
       "translations": {
         "ko": {
-          "title": "AWS Cloud Credit for Research",
+          "title": "AWS Cloud Credit for Research · 교수·연구직 클라우드 자원 신청",
           "summary": "연중 수시 접수하는 연구용 AWS 크레딧. 공개 연구 도구·클라우드 벤치마크·커뮤니티 교육 등과 접점. 현금 연구비와 구분.",
           "eligibility": "공인 연구기관 정규 교원·연구직·대학원생. 신청계정과 지역/서비스 약관 확인 필요.",
-          "amount": "학생 최대 USD 5,000; 교수·연구직 상한 없음(승인액은 심사)",
+          "amount": "교수·연구직 요청 크레딧 상한 미공표; 심사로 금액 결정. 현금 연구비가 아닌 AWS 크레딧.",
           "duration": "",
           "requirements": [
             "AWS 계정 ID·기관 이메일·요청 크레딧 금액",
             "AWS Pricing Calculator URL과 서비스별 비용·기간 산출",
             "프로젝트 제안서·일정·마일스톤·공개 산출물",
             "2026-02-16부터 Free Tier 계정은 프로모션 크레딧 대상 아님",
-            "크레딧 유효 12개월·소진 또는 만료 후 요금 발생·Billing Alerts 조건 검토"
+            "크레딧 유효 12개월·소진 또는 만료 후 요금 발생·Billing Alerts 조건 검토",
+            "대학원생 별도 경로는 최대 USD5,000; 교수·연구직 요청과 분리"
           ],
           "next_action": "실제 신청 양식과 한국 국가 선택지를 확인했다. 서비스별 견적 URL·공개 성과계획을 준비하고 Free Tier 계정 제외·크레딧 만료 후 과금 조건을 검토한다. 심사기간은 신청 페이지 30–60일과 프로그램 본문 90–120일이 달라 일정에 여유를 둔다.",
           "deadline_note": "",
@@ -1712,17 +1733,18 @@
           "sponsor": "Amazon Web Services"
         },
         "en": {
-          "title": "AWS Cloud Credit for Research",
+          "title": "AWS Cloud Credit for Research — faculty/staff compute request",
           "summary": "Research-use AWS credits accepting applications throughout the year. Potential fit includes public research tools, cloud benchmarks, and community education. Distinct from a cash research grant.",
           "eligibility": "Full-time faculty, research staff, and graduate students at accredited research institutions. Check account eligibility and regional/service terms.",
-          "amount": "Students: up to USD 5,000. Faculty/research staff: no stated ceiling; the approved amount is reviewed.",
+          "amount": "No published faculty/staff request ceiling; amount reviewed. AWS credits, not cash.",
           "duration": "",
           "requirements": [
             "AWS account ID, institutional email and requested amount.",
             "AWS Pricing Calculator URL, service costs and duration.",
             "Proposal, milestones and public outcomes.",
             "Free Tier accounts are ineligible for promotional credits from February 16, 2026.",
-            "Review 12-month validity, billing after exhaustion/expiry, and Billing Alerts."
+            "Review 12-month validity, billing after exhaustion/expiry, and Billing Alerts.",
+            "Graduate-student route separately caps support at USD 5, 000."
           ],
           "next_action": "Live form and South Korea option verified. Prepare service estimates and public deliverables; review account restrictions and billing. Allow for the conflicting 30–60/90–120-day review guidance.",
           "deadline_note": "",
@@ -1754,6 +1776,31 @@
         "verified_at": "2026-12-03T00:46:08+09:00",
         "final_url": "https://pages.awscloud.com/aws-cloud-credit-for-research.html",
         "limitation": "No application, account eligibility or awarded credit was tested."
+      },
+      "opportunity_type": "gpu_compute",
+      "support_kind": "cloud_credits",
+      "main_feed_eligible": true,
+      "curation_override": "include",
+      "funding": {
+        "kind": "cloud_credits",
+        "faculty_research_staff_cap": null,
+        "faculty_cap_status": "no_published_maximum",
+        "student_cap_usd": 5000,
+        "guaranteed_award": false,
+        "currency": "USD",
+        "validity_months": 12
+      },
+      "fit_reasons": {
+        "ko": [
+          "교수·연구직은 학생5000달러 상한과 구분되며 연구용 클라우드 비용을 견적으로 요청할 수 있습니다.",
+          "효율적 추론·분산 시스템의 공개 벤치마크와 도구에 접점이 있습니다.",
+          "승인액·서비스 가용성은 심사 대상이며 Free Tier 제외·만료 후 과금을 확인해야 합니다."
+        ],
+        "en": [
+          "Faculty/staff requests are separate from the student USD5000 cap and can use a costed research proposal.",
+          "Public benchmarks/tools for efficient inference and distributed systems fit the program.",
+          "Awards and service availability are reviewed;check FreeTier exclusion and billing after expiry."
+        ]
       }
     },
     {
@@ -8177,6 +8224,1500 @@
         "신뢰성·안전",
         "사람의 감독"
       ]
+    },
+    {
+      "id": "amazon-science-intern-10564586",
+      "job_code": "10564586",
+      "sponsor": "Amazon",
+      "country": "해외",
+      "category": "학생 인턴십",
+      "opportunity_type": "internship",
+      "official_url": "https://www.amazon.jobs/en/jobs/10564586/2027-applied-science-internship-united-states-master-s-student-science-recruiting",
+      "official_application_url": "https://www.amazon.jobs/en/jobs/10564586/2027-applied-science-internship-united-states-master-s-student-science-recruiting",
+      "source_id": "amazon-careers-science",
+      "status": "open",
+      "deadline": null,
+      "deadline_timezone": null,
+      "deadline_precision": "unknown",
+      "deadline_note": "종료일 미공개; 충원 시 종료 가능.",
+      "eligibility_status": "verify",
+      "support_kind": "paid_employment",
+      "location": "미국 Seattle 및 배정팀 근무지",
+      "career_level": "student",
+      "degree_requirements": "MS",
+      "allowed_student_programs": [
+        "MS"
+      ],
+      "excluded_student_programs": [
+        "PhD"
+      ],
+      "work_authorization": "해외 현지 근무·취업허가·비자 지원은 학생별 확인 필요.",
+      "checked_at": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "fit_reasons": {
+        "ko": [
+          "실제 팀 설명의 연구 분야와 연구실 공개 논문·프로젝트의 접점을 검토할 수 있습니다.",
+          "학위·근무지·취업허가가 맞아야 하며 특정 팀 매칭을 보장하지 않습니다."
+        ],
+        "en": [
+          "Named team topics connect to public lab papers and projects.",
+          "Degree,location and authorization must match;team assignment is not promised."
+        ]
+      },
+      "translations": {
+        "ko": {
+          "title": "Amazon 2027 Applied Science Intern · 미국 석사 · ML/NLP/비전",
+          "summary": "ML·NLP·컴퓨터비전·자동추론·로보틱스 실험과 시스템 개발 인턴. 석사 재학과 현지 이전이 필요합니다.",
+          "eligibility": "MS 재학·관련 프로그래밍·연구 경험. 현지 근무·취업허가·비자 지원을 학생별 확인.",
+          "amount": "유급; Seattle 연환산 USD129,200이며 인턴 총보수가 아님",
+          "duration": "주40시간 현지 전일제; 구체 기간 확인",
+          "requirements": [
+            "연구 CV·논문·프로젝트 정리",
+            "학위·현지 이전·근무기간 확인",
+            "팀·보수·취업허가는 채용 담당자 확인"
+          ],
+          "next_action": "학위와 연구가 맞는 학생의 CV를 준비하고 현지 근무·비자를 확인합니다.",
+          "topics": [
+            "machine learning",
+            "NLP",
+            "computer vision",
+            "multimodal"
+          ]
+        },
+        "en": {
+          "title": "Amazon 2027 Applied Science Intern — US Masters — ML/NLP/Vision",
+          "summary": "A Masters internship in ML, NLP, vision, reasoning and robotics, requiring relocation and full-time availability.",
+          "eligibility": "MS enrollment, relevant coding/research. Confirm on-site availability, work authorization and visa sponsorship individually.",
+          "amount": "Paid; Seattle USD 129, 200 annualized, not total internship pay.",
+          "duration": "Full-time on site, 40 hours/week; confirm duration.",
+          "requirements": [
+            "Research CV, papers and projects.",
+            "Confirm degree, relocation and availability.",
+            "Confirm team, compensation and work authorization."
+          ],
+          "next_action": "Prepare degree/research-matched CVs; verify on-site availability and visa conditions.",
+          "topics": [
+            "machine learning",
+            "NLP",
+            "computer vision",
+            "multimodal"
+          ]
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.amazon.jobs/en/jobs/10564586/2027-applied-science-internship-united-states-master-s-student-science-recruiting",
+          "label": "구체 job ID·자격·Apply now를 실제 브라우저에서 확인",
+          "checked_at": "2026-12-03",
+          "method": "normal_browser_navigation"
+        }
+      ],
+      "application_verification": {
+        "normal_browser_verified": true,
+        "current_application_verified": true,
+        "apply_button_visible": true,
+        "apply_href": "https://www.amazon.jobs/applicant/jobs/10564586/apply",
+        "checked_at": "2026-12-03",
+        "final_url": "https://www.amazon.jobs/en/jobs/10564586/2027-applied-science-internship-united-states-master-s-student-science-recruiting",
+        "submitted": false,
+        "limitation": "지원 버튼과 공개 자격 확인; 로그인 후 지원서·비자·개인 적격성은 검증하지 않음."
+      },
+      "title": "Amazon 2027 Applied Science Intern · 미국 석사 · ML/NLP/비전",
+      "summary": "ML·NLP·컴퓨터비전·자동추론·로보틱스 실험과 시스템 개발 인턴. 석사 재학과 현지 이전이 필요합니다.",
+      "eligibility": "MS 재학·관련 프로그래밍·연구 경험. 현지 근무·취업허가·비자 지원을 학생별 확인.",
+      "amount": "유급; Seattle 연환산 USD129,200이며 인턴 총보수가 아님",
+      "duration": "주40시간 현지 전일제; 구체 기간 확인",
+      "requirements": [
+        "연구 CV·논문·프로젝트 정리",
+        "학위·현지 이전·근무기간 확인",
+        "팀·보수·취업허가는 채용 담당자 확인"
+      ],
+      "next_action": "학위와 연구가 맞는 학생의 CV를 준비하고 현지 근무·비자를 확인합니다.",
+      "topics": [
+        "machine learning",
+        "NLP",
+        "computer vision",
+        "multimodal"
+      ]
+    },
+    {
+      "id": "amazon-science-intern-10584990",
+      "job_code": "10584990",
+      "sponsor": "Amazon",
+      "country": "해외",
+      "category": "학생 인턴십",
+      "opportunity_type": "internship",
+      "official_url": "https://www.amazon.jobs/en/jobs/10584990/2027-applied-scientist-internship-masters-amazon-university-talent-acquisition",
+      "official_application_url": "https://www.amazon.jobs/en/jobs/10584990/2027-applied-scientist-internship-masters-amazon-university-talent-acquisition",
+      "source_id": "amazon-careers-science",
+      "status": "open",
+      "deadline": null,
+      "deadline_timezone": null,
+      "deadline_precision": "unknown",
+      "deadline_note": "종료일 미공개; 충원 시 종료 가능.",
+      "eligibility_status": "verify",
+      "support_kind": "paid_employment",
+      "location": "이스라엘 Haifa·Tel Aviv; 다른 EMEA 희망 지역은 실제 매칭 시 확인",
+      "career_level": "student",
+      "degree_requirements": "MS",
+      "allowed_student_programs": [
+        "MS"
+      ],
+      "excluded_student_programs": [
+        "PhD"
+      ],
+      "work_authorization": "해외 현지 근무·취업허가·비자 지원은 학생별 확인 필요.",
+      "checked_at": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "fit_reasons": {
+        "ko": [
+          "실제 팀 설명의 연구 분야와 연구실 공개 논문·프로젝트의 접점을 검토할 수 있습니다.",
+          "학위·근무지·취업허가가 맞아야 하며 특정 팀 매칭을 보장하지 않습니다."
+        ],
+        "en": [
+          "Named team topics connect to public lab papers and projects.",
+          "Degree,location and authorization must match;team assignment is not promised."
+        ]
+      },
+      "translations": {
+        "ko": {
+          "title": "Amazon 2027 Applied Science Intern · 석사 · Agentic AI/멀티모달 · 이스라엘",
+          "summary": "Agentic AI·Textract·비전·추천팀의 수시 매칭 인턴. RAG·다중 에이전트·장기 메모리·평가가 명시돼 있습니다.",
+          "eligibility": "MS 재학·관련 프로그래밍·연구 경험. 현지 근무·취업허가·비자 지원을 학생별 확인.",
+          "amount": "유급; 정확한 보수 미공개·오퍼 확인",
+          "duration": "팀별 전일제3–6개월 또는50–60%근무8–12개월; 원격 없음",
+          "requirements": [
+            "연구 CV·논문·프로젝트 정리",
+            "학위·현지 이전·근무기간 확인",
+            "팀·보수·취업허가는 채용 담당자 확인"
+          ],
+          "next_action": "학위와 연구가 맞는 학생의 CV를 준비하고 현지 근무·비자를 확인합니다.",
+          "topics": [
+            "agents",
+            "agent memory",
+            "RAG",
+            "multimodal"
+          ]
+        },
+        "en": {
+          "title": "Amazon 2027 Applied Science Intern — Masters — Agentic AI/Multimodal, Israel",
+          "summary": "A rolling Masters pool with agentic AI, Textract, vision and recommendations; explicitly covers RAG, multi-agent workflows, long-term memory and evaluation.",
+          "eligibility": "MS enrollment, relevant coding/research. Confirm on-site availability, work authorization and visa sponsorship individually.",
+          "amount": "Paid; compensation unpublished, confirm with an offer.",
+          "duration": "Depending on team, full-time3–6 months or50–60% for8–12 months; no remote.",
+          "requirements": [
+            "Research CV, papers and projects.",
+            "Confirm degree, relocation and availability.",
+            "Confirm team, compensation and work authorization."
+          ],
+          "next_action": "Prepare degree/research-matched CVs; verify on-site availability and visa conditions.",
+          "topics": [
+            "agents",
+            "agent memory",
+            "RAG",
+            "multimodal"
+          ]
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.amazon.jobs/en/jobs/10584990/2027-applied-scientist-internship-masters-amazon-university-talent-acquisition",
+          "label": "구체 job ID·자격·Apply now를 실제 브라우저에서 확인",
+          "checked_at": "2026-12-03",
+          "method": "normal_browser_navigation"
+        }
+      ],
+      "application_verification": {
+        "normal_browser_verified": true,
+        "current_application_verified": true,
+        "apply_button_visible": true,
+        "apply_href": "https://www.amazon.jobs/applicant/jobs/10584990/apply",
+        "checked_at": "2026-12-03",
+        "final_url": "https://www.amazon.jobs/en/jobs/10584990/2027-applied-scientist-internship-masters-amazon-university-talent-acquisition",
+        "submitted": false,
+        "limitation": "지원 버튼과 공개 자격 확인; 로그인 후 지원서·비자·개인 적격성은 검증하지 않음."
+      },
+      "title": "Amazon 2027 Applied Science Intern · 석사 · Agentic AI/멀티모달 · 이스라엘",
+      "summary": "Agentic AI·Textract·비전·추천팀의 수시 매칭 인턴. RAG·다중 에이전트·장기 메모리·평가가 명시돼 있습니다.",
+      "eligibility": "MS 재학·관련 프로그래밍·연구 경험. 현지 근무·취업허가·비자 지원을 학생별 확인.",
+      "amount": "유급; 정확한 보수 미공개·오퍼 확인",
+      "duration": "팀별 전일제3–6개월 또는50–60%근무8–12개월; 원격 없음",
+      "requirements": [
+        "연구 CV·논문·프로젝트 정리",
+        "학위·현지 이전·근무기간 확인",
+        "팀·보수·취업허가는 채용 담당자 확인"
+      ],
+      "next_action": "학위와 연구가 맞는 학생의 CV를 준비하고 현지 근무·비자를 확인합니다.",
+      "topics": [
+        "agents",
+        "agent memory",
+        "RAG",
+        "multimodal"
+      ]
+    },
+    {
+      "id": "amazon-science-intern-10574920",
+      "job_code": "10574920",
+      "sponsor": "Amazon",
+      "country": "해외",
+      "category": "학생 인턴십",
+      "opportunity_type": "internship",
+      "official_url": "https://www.amazon.jobs/en/jobs/10574920/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition",
+      "official_application_url": "https://www.amazon.jobs/en/jobs/10574920/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition",
+      "source_id": "amazon-careers-science",
+      "status": "open",
+      "deadline": null,
+      "deadline_timezone": null,
+      "deadline_precision": "unknown",
+      "deadline_note": "종료일 미공개; 충원 시 종료 가능.",
+      "eligibility_status": "verify",
+      "support_kind": "paid_employment",
+      "location": "Luxembourg; 다른 EMEA 희망 지역은 실제 매칭 시 확인",
+      "career_level": "student",
+      "degree_requirements": "PhD",
+      "allowed_student_programs": [
+        "PhD"
+      ],
+      "excluded_student_programs": [
+        "BS",
+        "MS"
+      ],
+      "work_authorization": "해외 현지 근무·취업허가·비자 지원은 학생별 확인 필요.",
+      "checked_at": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "fit_reasons": {
+        "ko": [
+          "실제 팀 설명의 연구 분야와 연구실 공개 논문·프로젝트의 접점을 검토할 수 있습니다.",
+          "학위·근무지·취업허가가 맞아야 하며 특정 팀 매칭을 보장하지 않습니다."
+        ],
+        "en": [
+          "Named team topics connect to public lab papers and projects.",
+          "Degree,location and authorization must match;team assignment is not promised."
+        ]
+      },
+      "translations": {
+        "ko": {
+          "title": "Amazon 2027 Applied Science Intern · 박사 · 에이전트/검색/최적화 · Luxembourg",
+          "summary": "Luxembourg의 최적화·검색·자율 쇼핑 에이전트팀을 포함한 박사 연구 인턴 풀. 단일 지원으로 연구 관심사에 따라 팀을 매칭합니다.",
+          "eligibility": "PhD 재학·관련 프로그래밍·연구 경험. 현지 근무·취업허가·비자 지원을 학생별 확인.",
+          "amount": "유급; 정확한 보수 미공개·오퍼 확인",
+          "duration": "현지3–6개월; 수시 팀 매칭, 원격 없음",
+          "requirements": [
+            "연구 CV·논문·프로젝트 정리",
+            "학위·현지 이전·근무기간 확인",
+            "팀·보수·취업허가는 채용 담당자 확인"
+          ],
+          "next_action": "학위와 연구가 맞는 학생의 CV를 준비하고 현지 근무·비자를 확인합니다.",
+          "topics": [
+            "agents",
+            "machine learning",
+            "NLP",
+            "optimization",
+            "search"
+          ]
+        },
+        "en": {
+          "title": "Amazon 2027 Applied Science Intern — PhD — Agents/Search/Optimization, Luxembourg",
+          "summary": "A PhD pool including Luxembourg optimization, search and autonomous-shopping agents; one application supports research-based team matching.",
+          "eligibility": "PhD enrollment, relevant coding/research. Confirm on-site availability, work authorization and visa sponsorship individually.",
+          "amount": "Paid; compensation unpublished, confirm with an offer.",
+          "duration": "On-site3–6 months; rolling matching, no remote.",
+          "requirements": [
+            "Research CV, papers and projects.",
+            "Confirm degree, relocation and availability.",
+            "Confirm team, compensation and work authorization."
+          ],
+          "next_action": "Prepare degree/research-matched CVs; verify on-site availability and visa conditions.",
+          "topics": [
+            "agents",
+            "machine learning",
+            "NLP",
+            "optimization",
+            "search"
+          ]
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.amazon.jobs/en/jobs/10574920/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition",
+          "label": "구체 job ID·자격·Apply now를 실제 브라우저에서 확인",
+          "checked_at": "2026-12-03",
+          "method": "normal_browser_navigation"
+        }
+      ],
+      "application_verification": {
+        "normal_browser_verified": true,
+        "current_application_verified": true,
+        "apply_button_visible": true,
+        "apply_href": "https://www.amazon.jobs/applicant/jobs/10574920/apply",
+        "checked_at": "2026-12-03",
+        "final_url": "https://www.amazon.jobs/en/jobs/10574920/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition",
+        "submitted": false,
+        "limitation": "지원 버튼과 공개 자격 확인; 로그인 후 지원서·비자·개인 적격성은 검증하지 않음."
+      },
+      "title": "Amazon 2027 Applied Science Intern · 박사 · 에이전트/검색/최적화 · Luxembourg",
+      "summary": "Luxembourg의 최적화·검색·자율 쇼핑 에이전트팀을 포함한 박사 연구 인턴 풀. 단일 지원으로 연구 관심사에 따라 팀을 매칭합니다.",
+      "eligibility": "PhD 재학·관련 프로그래밍·연구 경험. 현지 근무·취업허가·비자 지원을 학생별 확인.",
+      "amount": "유급; 정확한 보수 미공개·오퍼 확인",
+      "duration": "현지3–6개월; 수시 팀 매칭, 원격 없음",
+      "requirements": [
+        "연구 CV·논문·프로젝트 정리",
+        "학위·현지 이전·근무기간 확인",
+        "팀·보수·취업허가는 채용 담당자 확인"
+      ],
+      "next_action": "학위와 연구가 맞는 학생의 CV를 준비하고 현지 근무·비자를 확인합니다.",
+      "topics": [
+        "agents",
+        "machine learning",
+        "NLP",
+        "optimization",
+        "search"
+      ]
+    },
+    {
+      "id": "amazon-science-intern-10564597",
+      "job_code": "10564597",
+      "sponsor": "Amazon",
+      "country": "해외",
+      "category": "학생 인턴십",
+      "opportunity_type": "internship",
+      "official_url": "https://www.amazon.jobs/en/jobs/10564597/2027-applied-science-internship-reinforcement-learning-optimization-machine-learning-united-states-phd-student-science-recruiting",
+      "official_application_url": "https://www.amazon.jobs/en/jobs/10564597/2027-applied-science-internship-reinforcement-learning-optimization-machine-learning-united-states-phd-student-science-recruiting",
+      "source_id": "amazon-careers-science",
+      "status": "open",
+      "deadline": null,
+      "deadline_timezone": null,
+      "deadline_precision": "unknown",
+      "deadline_note": "종료일 미공개; 충원 시 종료 가능.",
+      "eligibility_status": "verify",
+      "support_kind": "paid_employment",
+      "location": "미국 Seattle·Boston·Santa Clara 등 배정팀 근무지",
+      "career_level": "student",
+      "degree_requirements": "PhD",
+      "allowed_student_programs": [
+        "PhD"
+      ],
+      "excluded_student_programs": [
+        "BS",
+        "MS"
+      ],
+      "work_authorization": "해외 현지 근무·취업허가·비자 지원은 학생별 확인 필요.",
+      "checked_at": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "fit_reasons": {
+        "ko": [
+          "실제 팀 설명의 연구 분야와 연구실 공개 논문·프로젝트의 접점을 검토할 수 있습니다.",
+          "학위·근무지·취업허가가 맞아야 하며 특정 팀 매칭을 보장하지 않습니다."
+        ],
+        "en": [
+          "Named team topics connect to public lab papers and projects.",
+          "Degree,location and authorization must match;team assignment is not promised."
+        ]
+      },
+      "translations": {
+        "ko": {
+          "title": "Amazon 2027 Applied Science Intern · 강화학습·최적화 · 미국 박사",
+          "summary": "강화학습·베이지안 최적화·밴딧·인과추론·LLM·시계열 연구 인턴. 박사 재학, 연구 실적과 PyTorch/JAX 등 경험을 확인합니다.",
+          "eligibility": "PhD 재학·관련 프로그래밍·연구 경험. 현지 근무·취업허가·비자 지원을 학생별 확인.",
+          "amount": "유급; Seattle 연환산 USD135,660이며 인턴 총보수가 아님",
+          "duration": "주40시간 현지 전일제; 구체 기간 확인",
+          "requirements": [
+            "연구 CV·논문·프로젝트 정리",
+            "학위·현지 이전·근무기간 확인",
+            "팀·보수·취업허가는 채용 담당자 확인"
+          ],
+          "next_action": "학위와 연구가 맞는 학생의 CV를 준비하고 현지 근무·비자를 확인합니다.",
+          "topics": [
+            "reinforcement learning",
+            "optimization",
+            "LLM",
+            "causal inference",
+            "time series"
+          ]
+        },
+        "en": {
+          "title": "Amazon 2027 Applied Science Intern — RL/Optimization — US PhD",
+          "summary": "A PhD internship in RL, Bayesian optimization, bandits, causal inference, LLMs and time series, requiring research depth and relevant programming.",
+          "eligibility": "PhD enrollment, relevant coding/research. Confirm on-site availability, work authorization and visa sponsorship individually.",
+          "amount": "Paid; Seattle USD 135, 660 annualized, not total internship pay.",
+          "duration": "Full-time on site, 40 hours/week; confirm duration.",
+          "requirements": [
+            "Research CV, papers and projects.",
+            "Confirm degree, relocation and availability.",
+            "Confirm team, compensation and work authorization."
+          ],
+          "next_action": "Prepare degree/research-matched CVs; verify on-site availability and visa conditions.",
+          "topics": [
+            "reinforcement learning",
+            "optimization",
+            "LLM",
+            "causal inference",
+            "time series"
+          ]
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.amazon.jobs/en/jobs/10564597/2027-applied-science-internship-reinforcement-learning-optimization-machine-learning-united-states-phd-student-science-recruiting",
+          "label": "구체 job ID·자격·Apply now를 실제 브라우저에서 확인",
+          "checked_at": "2026-12-03",
+          "method": "normal_browser_navigation"
+        }
+      ],
+      "application_verification": {
+        "normal_browser_verified": true,
+        "current_application_verified": true,
+        "apply_button_visible": true,
+        "apply_href": "https://www.amazon.jobs/applicant/jobs/10564597/apply",
+        "checked_at": "2026-12-03",
+        "final_url": "https://www.amazon.jobs/en/jobs/10564597/2027-applied-science-internship-reinforcement-learning-optimization-machine-learning-united-states-phd-student-science-recruiting",
+        "submitted": false,
+        "limitation": "지원 버튼과 공개 자격 확인; 로그인 후 지원서·비자·개인 적격성은 검증하지 않음."
+      },
+      "title": "Amazon 2027 Applied Science Intern · 강화학습·최적화 · 미국 박사",
+      "summary": "강화학습·베이지안 최적화·밴딧·인과추론·LLM·시계열 연구 인턴. 박사 재학, 연구 실적과 PyTorch/JAX 등 경험을 확인합니다.",
+      "eligibility": "PhD 재학·관련 프로그래밍·연구 경험. 현지 근무·취업허가·비자 지원을 학생별 확인.",
+      "amount": "유급; Seattle 연환산 USD135,660이며 인턴 총보수가 아님",
+      "duration": "주40시간 현지 전일제; 구체 기간 확인",
+      "requirements": [
+        "연구 CV·논문·프로젝트 정리",
+        "학위·현지 이전·근무기간 확인",
+        "팀·보수·취업허가는 채용 담당자 확인"
+      ],
+      "next_action": "학위와 연구가 맞는 학생의 CV를 준비하고 현지 근무·비자를 확인합니다.",
+      "topics": [
+        "reinforcement learning",
+        "optimization",
+        "LLM",
+        "causal inference",
+        "time series"
+      ]
+    },
+    {
+      "id": "amazon-scholars-faculty-interest",
+      "title": "Amazon Scholars · 교수 파트타임·안식년 연구협력 문의",
+      "summary": "전 세계 학자의 파트타임·안식년 협업 관심 표명 창구입니다. 재직 유지와 협업은 채용팀 수요에 따르며 현금 연구비 공모가 아닙니다.",
+      "eligibility": "관련 PhD·현재 학술/연구기관 소속. KAIST 겸직·이해상충·IP·계약 승인은 별도 확인.",
+      "amount": "보수·연구비·기간 미공개; 협의 대상이며 보장 없음",
+      "duration": "채용팀과 협의",
+      "requirements": [
+        "연구 관심사·현재 연구",
+        "관련 홈페이지·CV",
+        "KAIST 겸직·IP·계약 검토"
+      ],
+      "next_action": "공개 연구 CV·관심사를 내부 준비하고 외부 문의는 별도 결정합니다.",
+      "topics": [
+        "machine learning",
+        "agents",
+        "computer vision",
+        "NLP",
+        "optimization",
+        "AI systems"
+      ],
+      "sponsor": "Amazon",
+      "country": "해외",
+      "category": "기업 연구협력",
+      "opportunity_type": "faculty_collaboration",
+      "status": "monitoring",
+      "deadline": null,
+      "deadline_timezone": null,
+      "deadline_precision": "unknown",
+      "official_url": "https://www.amazon.science/scholars",
+      "official_application_url": "https://www.amazon.science/scholars",
+      "source_id": "amazon-scholars",
+      "eligibility_status": "verify",
+      "main_feed_eligible": false,
+      "curation_override": "review",
+      "checked_at": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "translations": {
+        "ko": {
+          "title": "Amazon Scholars · 교수 파트타임·안식년 연구협력 문의",
+          "summary": "전 세계 학자의 파트타임·안식년 협업 관심 표명 창구입니다. 재직 유지와 협업은 채용팀 수요에 따르며 현금 연구비 공모가 아닙니다.",
+          "eligibility": "관련 PhD·현재 학술/연구기관 소속. KAIST 겸직·이해상충·IP·계약 승인은 별도 확인.",
+          "amount": "보수·연구비·기간 미공개; 협의 대상이며 보장 없음",
+          "duration": "채용팀과 협의",
+          "requirements": [
+            "연구 관심사·현재 연구",
+            "관련 홈페이지·CV",
+            "KAIST 겸직·IP·계약 검토"
+          ],
+          "next_action": "공개 연구 CV·관심사를 내부 준비하고 외부 문의는 별도 결정합니다.",
+          "topics": [
+            "machine learning",
+            "agents",
+            "computer vision",
+            "NLP",
+            "optimization",
+            "AI systems"
+          ]
+        },
+        "en": {
+          "title": "Amazon Scholars — faculty part-time/sabbatical collaboration inquiry",
+          "summary": "A worldwide faculty-interest route for part-time/sabbatical collaboration, depending on team needs. It is not a cash research call.",
+          "eligibility": "Relevant PhD and current academic/research affiliation. Check KAIST outside-appointment, conflict, IP and contracting approval.",
+          "amount": "Compensation, funding and duration unpublished; negotiated without guarantee.",
+          "duration": "Discuss with the hiring team.",
+          "requirements": [
+            "Research interests and current work.",
+            "Personal websites and CV.",
+            "KAIST outside-appointment, IP and contract review."
+          ],
+          "next_action": "Prepare a public research CV/interests internally; separately decide whether to contact Amazon.",
+          "topics": [
+            "machine learning",
+            "agents",
+            "computer vision",
+            "NLP",
+            "optimization",
+            "AI systems"
+          ]
+        }
+      },
+      "fit_reasons": {
+        "ko": [
+          "교수의 AI·ML 연구를 유지하며 기업 기술 문제와 접점을 찾는 직접 협력 경로입니다.",
+          "연구비 공모와 구분하고 겸직·IP·팀 매칭 조건을 확인해야 합니다."
+        ],
+        "en": [
+          "A direct faculty collaboration route around AI/ML while retaining an academic role.",
+          "Distinguish it from grant funding;verify outside-appointment,IP and team conditions."
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://www.amazon.science/scholars",
+          "label": "실제 브라우저에서 전 세계 대상·파트타임/안식년·CV/연구관심 문의·응답 미보장 확인",
+          "checked_at": "2026-12-03",
+          "method": "normal_browser_navigation"
+        }
+      ],
+      "application_verification": {
+        "normal_browser_verified": true,
+        "current_application_verified": false,
+        "faculty_interest_route_verified": true,
+        "route_type": "official_email_interest",
+        "checked_at": "2026-12-03",
+        "final_url": "https://www.amazon.science/scholars",
+        "submitted": false,
+        "limitation": "일반 관심 표명 경로이며 연구비 공모·보장된 채용·공식 지원서로 검증하지 않음."
+      }
+    },
+    {
+      "country": "해외",
+      "eligibility_status": "verify",
+      "deadline_timezone": null,
+      "main_feed_eligible": false,
+      "curation_override": "review",
+      "automatic_assignment_allowed": false,
+      "checked_at": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "id": "google-antigravity-researcher-access-waitlist",
+      "sponsor": "Google / Google DeepMind",
+      "category": "연구 도구 지원",
+      "opportunity_type": "grant",
+      "official_url": "https://antigravity.google/use-cases/science",
+      "source_id": "google-antigravity-researcher-access",
+      "status": "monitoring",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "translations": {
+        "ko": {
+          "title": "Google Antigravity 연구자 지원 · 초기 1만 명 정원 소진·대기열",
+          "summary": "연구자에게 최상위 Antigravity 사용 등급을 6개월 무료 제공하는 선발형 도구 지원이다. 실제 신청서의 11월 30일 갱신 공지는 42,000건 이상 지원과 초기 1만 명 전원 배정을 알리며, 12월 1일 이후 신청은 추가 정원이 생길 때만 검토하는 대기열로 받는다. 현재 즉시 제공되는 연구비·GPU 지원으로 표시하지 않는다.",
+          "amount": "선발 시 개인 Antigravity 최상위 사용 등급 6개월; 현금·GPU 장비·기관 구독 아님. 정액 환산액·사용량 수치 미공개. 현재 대기열.",
+          "eligibility": "대학·학위수여기관·비영리 연구기관·국립연구소에 현재 소속된 연구자의 비상업적 연구. PI·교수·박사후연구원·연구원·박사·석사 역할을 양식에서 확인했다. 소속 증빙 및 ORCID 또는 Scholar가 필요하며 선정·한국 기관 최종 승인 보장 없음.",
+          "requirements": [
+            "실제로 사용할 Google 계정과 기관 서비스 이용 허용 여부 확인",
+            "기관 이메일·공개 연구실/직위 페이지와 ORCID 또는 Google Scholar",
+            "연구분야·방법·최근 AI 사용 경험",
+            "향후 6–12개월 연구문제·접근·산출물 3–4문장, 최소 300자",
+            "정확하고 비밀·독점 정보가 없는 답변; 선택적 오픈소스 유지보수 기여 링크",
+            "추가 정원 발생 시 대기열 검토라는 조건 확인"
+          ],
+          "next_action": "대기열 등록의 효용을 검토하고, 즉시 사용할 계산자원은 기존 TPU Research Cloud·Gemini Academic 경로와 분리한다. 등록 전 기관·개인 계정 및 공개 가능한 연구 요약을 준비하되 자동 제출하지 않는다.",
+          "topics": [
+            "과학 연구 에이전트",
+            "멀티에이전트",
+            "코딩·검증",
+            "비상업 연구",
+            "연구 도구"
+          ]
+        },
+        "en": {
+          "title": "Google Antigravity Researcher Access · initial 10,000 seats filled; waitlist",
+          "summary": "Selected researchers receive six months at the highest individual Antigravity usage tier. The actual form was updated November 30: over 42,000 applications, all initial 10,000 seats allocated, and submissions from December 1 placed on a waitlist only if more capacity opens. This is not presently guaranteed funding or GPU access.",
+          "amount": "Six months of the highest individual Antigravity usage tier if selected; not cash, GPU hardware or an institutional subscription. No dollar value or numerical quota published; currently waitlisted.",
+          "eligibility": "Non-commercial researchers actively affiliated with universities, degree-granting institutions, nonprofits or national laboratories. The form includes faculty, postdocs/research staff, PhD and master’s students. Institutional evidence and ORCID or Scholar are required; selection and final Korean institutional approval are not guaranteed.",
+          "requirements": [
+            "Verify the intended Google account and institutional permission to use the individual service.",
+            "Institutional email, public affiliation/role page, and ORCID or Google Scholar.",
+            "Research field, methods and recent AI-tool use.",
+            "Three to four nonconfidential sentences, at least 300 characters, on a 6–12-month project.",
+            "Accurate, nonproprietary information; optional evidence of open-source maintainer contributions.",
+            "Acknowledge waitlist-only consideration if capacity opens."
+          ],
+          "next_action": "Assess whether to join the waitlist; keep immediate compute planning separate through existing TRC and Gemini Academic paths. Prepare account/affiliation evidence and a public abstract; do not submit automatically.",
+          "topics": [
+            "Scientific agents",
+            "Multi-agent systems",
+            "Coding and verification",
+            "Non-commercial research",
+            "Research tools"
+          ]
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://antigravity.google/use-cases/science",
+          "label": "공식 도구지원 소개·신청 링크",
+          "checked_at": "2026-12-03",
+          "method": "normal_browser_navigation"
+        },
+        {
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLScSnOMSFSm8zfM9siaXufuqAeR6ZP6R33DTzxjqJObjW61GzQ/viewform?usp=send_form",
+          "label": "실제 양식 11월30일 갱신: 42,000+ 지원, 1만 석 전부 배정, 12월1일 이후 대기열",
+          "checked_at": "2026-12-03",
+          "method": "normal_browser_navigation"
+        },
+        {
+          "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
+          "label": "공식 Google Research의 6개월 연구자 지원 설명",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        }
+      ],
+      "title": "Google Antigravity 연구자 지원 · 초기 1만 명 정원 소진·대기열",
+      "summary": "연구자에게 최상위 Antigravity 사용 등급을 6개월 무료 제공하는 선발형 도구 지원이다. 실제 신청서의 11월 30일 갱신 공지는 42,000건 이상 지원과 초기 1만 명 전원 배정을 알리며, 12월 1일 이후 신청은 추가 정원이 생길 때만 검토하는 대기열로 받는다. 현재 즉시 제공되는 연구비·GPU 지원으로 표시하지 않는다.",
+      "amount": "선발 시 개인 Antigravity 최상위 사용 등급 6개월; 현금·GPU 장비·기관 구독 아님. 정액 환산액·사용량 수치 미공개. 현재 대기열.",
+      "eligibility": "대학·학위수여기관·비영리 연구기관·국립연구소에 현재 소속된 연구자의 비상업적 연구. PI·교수·박사후연구원·연구원·박사·석사 역할을 양식에서 확인했다. 소속 증빙 및 ORCID 또는 Scholar가 필요하며 선정·한국 기관 최종 승인 보장 없음.",
+      "requirements": [
+        "실제로 사용할 Google 계정과 기관 서비스 이용 허용 여부 확인",
+        "기관 이메일·공개 연구실/직위 페이지와 ORCID 또는 Google Scholar",
+        "연구분야·방법·최근 AI 사용 경험",
+        "향후 6–12개월 연구문제·접근·산출물 3–4문장, 최소 300자",
+        "정확하고 비밀·독점 정보가 없는 답변; 선택적 오픈소스 유지보수 기여 링크",
+        "추가 정원 발생 시 대기열 검토라는 조건 확인"
+      ],
+      "next_action": "대기열 등록의 효용을 검토하고, 즉시 사용할 계산자원은 기존 TPU Research Cloud·Gemini Academic 경로와 분리한다. 등록 전 기관·개인 계정 및 공개 가능한 연구 요약을 준비하되 자동 제출하지 않는다.",
+      "topics": [
+        "과학 연구 에이전트",
+        "멀티에이전트",
+        "코딩·검증",
+        "비상업 연구",
+        "연구 도구"
+      ],
+      "fit_reasons": {
+        "ko": [
+          "공개 에이전트·코딩·과학AI 연구를 도구 기반 실험과 재현성 평가에 연결할 수 있다.",
+          "현재는 정원 소진 후 대기열이므로 즉시 확보한 자원이나 연구비로 계산하지 않는다."
+        ],
+        "en": [
+          "Public agent, coding and AI-for-science projects may evaluate these research tools.",
+          "All initial seats are filled, so do not count this as secured resources or research funding."
+        ]
+      },
+      "official_application_url": "https://docs.google.com/forms/d/e/1FAIpQLScSnOMSFSm8zfM9siaXufuqAeR6ZP6R33DTzxjqJObjW61GzQ/viewform?usp=send_form",
+      "support_kind": "tool_access_waitlist",
+      "amount_verified": true,
+      "application_verification": {
+        "normal_browser_verified": true,
+        "current_application_verified": false,
+        "waitlist_only": true,
+        "capacity_full": true,
+        "landing_type": "dedicated_interest_form",
+        "final_url": "https://docs.google.com/forms/d/e/1FAIpQLScSnOMSFSm8zfM9siaXufuqAeR6ZP6R33DTzxjqJObjW61GzQ/viewform?usp=send_form",
+        "submitted": false,
+        "checked_at": "2026-12-03",
+        "limitation": "Explicit November 30 capacity notice verified. IAB displayed disabled inputs; this is not used as evidence of global form closure or actual waitlist submission availability."
+      }
+    },
+    {
+      "country": "해외",
+      "eligibility_status": "verify",
+      "deadline_timezone": null,
+      "main_feed_eligible": false,
+      "curation_override": "review",
+      "automatic_assignment_allowed": false,
+      "checked_at": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "id": "google-research-sponsored-collaboration-lead",
+      "sponsor": "Google Research",
+      "category": "기업 연구협력",
+      "opportunity_type": "grant",
+      "official_url": "https://blog.google/innovation-and-ai/technology/research/partnering-singapore-advance-scientific-discovery/",
+      "source_id": "google-research-sponsored-collaboration",
+      "status": "monitoring",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "translations": {
+        "ko": {
+          "title": "Google Research 직접 연구지원 · 효율적 ML·모델 서빙·AI 안전 협력 경로",
+          "summary": "Google은 2026년 11월 공식 발표에서 NUS의 효율적 ML·모델 서빙·지역언어 연구와 NTU의 AI 안전·멀티에이전트 연구에 직접 지원한 사례를 공개했다. Google 자체 동아시아 대학협력 자료는 일반 Research Grant를 공개 공모가 아닌 Google 연구자 연락을 통한 경로로 설명한다. 현재 KAIST에 열려 있는 공개 신청서나 표준 지원액을 확인한 공고는 아니다.",
+          "amount": "개별 연구지원 협의; 현재 KAIST 대상 표준액·지원기간 미확인. NUS의 USD 500,000 및 NTU 4개 연구의 USD 340,000은 이미 선정된 지원 사례이며 신청자 수혜액이 아니다.",
+          "eligibility": "대학 연구협력 대상과 Google 내부 연구자·대학협력 담당자의 관심·추천 및 기관 계약 검토 필요. 공개 공모 자격·한국 기관 수혜 보장·접수기간은 미확인.",
+          "requirements": [
+            "공개 가능한 연구문제·방법·기존 논문·평가계획을 담은 간결한 개념서",
+            "관련 Google 연구자 또는 대학협력 담당 경로 확인",
+            "지원 유형·예산·기간·산출물·IP·공개 조건을 기관과 협의"
+          ],
+          "next_action": "효율적 추론·모델 서빙 또는 에이전트 안전 주제의 1쪽 개념서를 준비하고 Google 연구자/대학협력 담당을 통한 현재 지원 경로를 확인할 후보로 유지한다. 연락·제안서 제출은 별도 사용자 결정 후 진행한다.",
+          "topics": [
+            "효율적 ML",
+            "모델 서빙",
+            "AI 안전",
+            "멀티에이전트",
+            "연구협력"
+          ]
+        },
+        "en": {
+          "title": "Google Research Direct Support · ML efficiency, serving and AI-safety collaboration lead",
+          "summary": "A November 2026 Google announcement documents direct research support for NUS on ML efficiency/model serving and NTU on AI safety/multi-agent systems. A Google-owned East Asia university-relations flyer describes Research Grants as contact-based rather than open calls. No current public application or standard KAIST award was established.",
+          "amount": "Negotiated research support; amount and duration for KAIST unverified. USD 500,000 at NUS and USD 340,000 across four NTU studies are already-selected examples, not applicant entitlements.",
+          "eligibility": "Requires relevant university collaboration, Google researcher/university-relations interest and institutional review. No verified public intake, Korea entitlement or deadline.",
+          "requirements": [
+            "A concise public concept on the problem, methods, papers and evaluation.",
+            "Identify a relevant Google researcher or university-relations route.",
+            "Clarify instrument, budget, duration, outputs, IP and publication terms with the institution."
+          ],
+          "next_action": "Prepare a one-page public concept on efficient inference/serving or agent safety as a partnership lead; confirm the current channel through a Google researcher or university-relations contact. Any outreach or submission requires a separate user decision.",
+          "topics": [
+            "Efficient ML",
+            "Model serving",
+            "AI safety",
+            "Multi-agent systems",
+            "Research collaboration"
+          ]
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/research/partnering-singapore-advance-scientific-discovery/",
+          "label": "2026-11-03 Google 공식 직접 연구지원 사례",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        },
+        {
+          "url": "https://services.google.com/fh/files/misc/one_pager_flyer_of_google_programs_for_east_asia.pdf",
+          "label": "Google 소유 2024 동아시아 자료: Research Grant는 공개공모가 아닌 Google contact 경로; 현재 접수 증거는 아님",
+          "checked_at": "2026-12-03",
+          "method": "official_public_document_read",
+          "document_year": 2024
+        }
+      ],
+      "title": "Google Research 직접 연구지원 · 효율적 ML·모델 서빙·AI 안전 협력 경로",
+      "summary": "Google은 2026년 11월 공식 발표에서 NUS의 효율적 ML·모델 서빙·지역언어 연구와 NTU의 AI 안전·멀티에이전트 연구에 직접 지원한 사례를 공개했다. Google 자체 동아시아 대학협력 자료는 일반 Research Grant를 공개 공모가 아닌 Google 연구자 연락을 통한 경로로 설명한다. 현재 KAIST에 열려 있는 공개 신청서나 표준 지원액을 확인한 공고는 아니다.",
+      "amount": "개별 연구지원 협의; 현재 KAIST 대상 표준액·지원기간 미확인. NUS의 USD 500,000 및 NTU 4개 연구의 USD 340,000은 이미 선정된 지원 사례이며 신청자 수혜액이 아니다.",
+      "eligibility": "대학 연구협력 대상과 Google 내부 연구자·대학협력 담당자의 관심·추천 및 기관 계약 검토 필요. 공개 공모 자격·한국 기관 수혜 보장·접수기간은 미확인.",
+      "requirements": [
+        "공개 가능한 연구문제·방법·기존 논문·평가계획을 담은 간결한 개념서",
+        "관련 Google 연구자 또는 대학협력 담당 경로 확인",
+        "지원 유형·예산·기간·산출물·IP·공개 조건을 기관과 협의"
+      ],
+      "next_action": "효율적 추론·모델 서빙 또는 에이전트 안전 주제의 1쪽 개념서를 준비하고 Google 연구자/대학협력 담당을 통한 현재 지원 경로를 확인할 후보로 유지한다. 연락·제안서 제출은 별도 사용자 결정 후 진행한다.",
+      "topics": [
+        "효율적 ML",
+        "모델 서빙",
+        "AI 안전",
+        "멀티에이전트",
+        "연구협력"
+      ],
+      "fit_reasons": {
+        "ko": [
+          "현재 Google의 실제 지원 사례가 효율적 ML·서빙 및 신뢰할 수 있는 멀티에이전트라는 연구실 주제와 맞는다.",
+          "공개 CFP가 아닌 관계 기반 협력 후보로 관리하며 기한·지원액·수혜를 확정하지 않는다."
+        ],
+        "en": [
+          "Current Google funding examples align with efficient ML/serving and trustworthy multi-agent research.",
+          "Manage as a contact-based partnership lead without asserting an open CFP, deadline or award."
+        ]
+      },
+      "support_kind": "negotiated_research_support",
+      "application_verification": {
+        "current_application_verified": false,
+        "landing_type": "awarded_collaboration_announcement",
+        "checked_at": "2026-12-03",
+        "submitted": false
+      },
+      "funding": {
+        "kind": "negotiated",
+        "amount": null,
+        "currency": "USD",
+        "example_awards_not_applicant_amounts": true
+      }
+    },
+    {
+      "country": "해외",
+      "eligibility_status": "verify",
+      "deadline_timezone": null,
+      "main_feed_eligible": false,
+      "curation_override": "review",
+      "automatic_assignment_allowed": false,
+      "checked_at": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "id": "google-org-ai-science-capacity-fund-lead",
+      "sponsor": "Google.org",
+      "category": "기업 연구협력",
+      "opportunity_type": "grant",
+      "official_url": "https://blog.google/innovation-and-ai/technology/research/partnering-singapore-advance-scientific-discovery/",
+      "source_id": "google-org-ai-science-capacity",
+      "status": "monitoring",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "translations": {
+        "ko": {
+          "title": "Google.org AI for Science Capacity Fund · 기관 연구역량 협력 후보",
+          "summary": "Google과 수혜 대학의 2026년 11월 공식 발표에서 AI 연구역량·인프라·과학연구 에이전트 지원을 확인했다. NTU는 USD 750,000, 바르샤바대는 USD 1,000,000과 별도 Cloud 크레딧 USD 100,000을 받았다. 이는 기관별 수혜 사례이며 현재 KAIST가 제출할 공개 모집 경로·표준액·자격은 확인하지 못했다.",
+          "amount": "KAIST 신청자 기준 금액·기간 미확인. 이미 선정된 NTU USD 750,000, 바르샤바대 USD 1,000,000 + Cloud credits USD 100,000은 규모 참고 사례.",
+          "eligibility": "기관 차원의 AI-for-science 연구역량·인프라 프로그램을 위한 협력 후보. 한국/KAIST 신규 참여 가능 여부와 초청·추천 절차 확인 필요.",
+          "requirements": [
+            "기관이 운영할 AI-for-science 역량·도구·인프라·교육 계획",
+            "검증된 공개 논문·오픈소스와 과학 분야 협력자",
+            "현재 모집·추천 경로와 간접비·IP·데이터·공개 의무 확인"
+          ],
+          "next_action": "KAIST 기관 차원의 과학AI·연구 에이전트·효율적 컴퓨팅 협력 개념을 정리하고 Google.org/대학협력 경로 확인 대상으로 유지한다. 이미 선정된 해외 대학의 지원액을 우리 랩 예산으로 계산하지 않는다.",
+          "topics": [
+            "과학AI",
+            "연구 에이전트",
+            "효율적 컴퓨팅",
+            "기관 연구역량",
+            "오픈소스"
+          ]
+        },
+        "en": {
+          "title": "Google.org AI for Science Capacity Fund · Institutional partnership lead",
+          "summary": "November 2026 primary announcements establish institutional AI-for-science capacity support: USD 750,000 at NTU and USD 1 million plus USD 100,000 Cloud credits at Warsaw. These are awarded examples. No current public KAIST intake, standard award or eligibility was established.",
+          "amount": "Amount/duration for a KAIST applicant unverified. Existing examples: NTU USD 750,000; Warsaw USD 1 million plus USD 100,000 Cloud credits.",
+          "eligibility": "Institution-level AI-for-science capacity/infrastructure partnership lead. Verify Korea/KAIST access and nomination/invitation procedures.",
+          "requirements": [
+            "An institutional plan for AI-for-science capability, tools, infrastructure and training.",
+            "Verified public papers/open source and scientific collaborators.",
+            "Confirm current route and overhead, IP, data and publication obligations."
+          ],
+          "next_action": "Develop an institutional concept on scientific agents and efficient computing, then verify a Google.org/university-partnership route. Do not treat awarded examples as a KAIST research budget.",
+          "topics": [
+            "AI for science",
+            "Scientific agents",
+            "Efficient computing",
+            "Institutional capacity",
+            "Open source"
+          ]
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/research/partnering-singapore-advance-scientific-discovery/",
+          "label": "Google 공식 2026-11-03 NTU capacity 지원",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        },
+        {
+          "url": "https://en.uw.edu.pl/uw-receives-1m-grant-from-google-org/",
+          "label": "바르샤바대 공식 수혜 공지: 2027–2028 EAI-Sci 및 지원규모",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        }
+      ],
+      "title": "Google.org AI for Science Capacity Fund · 기관 연구역량 협력 후보",
+      "summary": "Google과 수혜 대학의 2026년 11월 공식 발표에서 AI 연구역량·인프라·과학연구 에이전트 지원을 확인했다. NTU는 USD 750,000, 바르샤바대는 USD 1,000,000과 별도 Cloud 크레딧 USD 100,000을 받았다. 이는 기관별 수혜 사례이며 현재 KAIST가 제출할 공개 모집 경로·표준액·자격은 확인하지 못했다.",
+      "amount": "KAIST 신청자 기준 금액·기간 미확인. 이미 선정된 NTU USD 750,000, 바르샤바대 USD 1,000,000 + Cloud credits USD 100,000은 규모 참고 사례.",
+      "eligibility": "기관 차원의 AI-for-science 연구역량·인프라 프로그램을 위한 협력 후보. 한국/KAIST 신규 참여 가능 여부와 초청·추천 절차 확인 필요.",
+      "requirements": [
+        "기관이 운영할 AI-for-science 역량·도구·인프라·교육 계획",
+        "검증된 공개 논문·오픈소스와 과학 분야 협력자",
+        "현재 모집·추천 경로와 간접비·IP·데이터·공개 의무 확인"
+      ],
+      "next_action": "KAIST 기관 차원의 과학AI·연구 에이전트·효율적 컴퓨팅 협력 개념을 정리하고 Google.org/대학협력 경로 확인 대상으로 유지한다. 이미 선정된 해외 대학의 지원액을 우리 랩 예산으로 계산하지 않는다.",
+      "topics": [
+        "과학AI",
+        "연구 에이전트",
+        "효율적 컴퓨팅",
+        "기관 연구역량",
+        "오픈소스"
+      ],
+      "fit_reasons": {
+        "ko": [
+          "과학 연구 에이전트와 효율적 AI 도구를 기관 수준의 공개 연구역량에 연결할 수 있다.",
+          "현재는 공개 신청이 검증되지 않은 기관 협력 후보이며 신규 지원 가능성을 확정하지 않는다."
+        ],
+        "en": [
+          "Scientific agents and efficient AI tools may support institution-wide public research capability.",
+          "This is an unverified-intake partnership lead, not confirmed new funding access."
+        ]
+      },
+      "support_kind": "institutional_capacity_funding",
+      "application_verification": {
+        "current_application_verified": false,
+        "landing_type": "awarded_institutional_partnership",
+        "checked_at": "2026-12-03",
+        "submitted": false
+      }
+    },
+    {
+      "country": "해외",
+      "eligibility_status": "verify",
+      "deadline_timezone": null,
+      "main_feed_eligible": false,
+      "curation_override": "exclude",
+      "automatic_assignment_allowed": false,
+      "checked_at": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "id": "google-phd-fellowship-east-asia-2026",
+      "sponsor": "Google",
+      "category": "학생 연구장학",
+      "opportunity_type": "grant",
+      "official_url": "https://research.google/programs-and-events/phd-fellowship/",
+      "source_id": "google-phd-fellowship",
+      "status": "closed",
+      "deadline": "2026-04-30",
+      "deadline_precision": "date",
+      "translations": {
+        "ko": {
+          "title": "Google PhD Fellowship · 동아시아 · 2026 회차 종료·차기 감시",
+          "summary": "2026 회차는 4월 30일 종료됐고 현재 공식 페이지도 접수 종료로 표시한다. 동아시아 수혜는 1년 USD 10,000이며 박사 학생의 대학 추천이 필요하다. 2027 일정은 공개 확인하지 못해 예정일을 만들지 않는다.",
+          "amount": "동아시아: 1년 USD 10,000, 생활·연구·여행 관련 비용. 미국·캐나다 USD 85,000/년과 혼동하지 않음.",
+          "eligibility": "인증된 연구학위 수여 대학의 박사과정 전일제 학생. 동아시아는 대부분 교과과정을 마치고 충분한 연구기간이 남아 있어야 함. 동등한 산업계 장학 중복·기수혜·Google 임직원 가족 등 제한 확인. 학생 직접 신청 불가.",
+          "requirements": [
+            "대학 추천: 동아시아 대학당 최대 3명",
+            "영문 CV·최대 3쪽 연구계획(참고문헌 제외)·성적표",
+            "학과장 확인 표지·지도교수 1쪽 CV·추천서 2–3개",
+            "연구 영향과 리더십에 관한 각 350단어 에세이 2개"
+          ],
+          "next_action": "2026 접수 종료로 보관하고 2027 공식 공지 및 KAIST 내부 추천 절차를 감시한다. 후보자의 교과 이수·연구기간·산업장학 중복 요건을 차기 공고에서 확인한다.",
+          "topics": [
+            "박사 연구장학",
+            "효율적 ML",
+            "AI 에이전트",
+            "시스템",
+            "멀티모달"
+          ]
+        },
+        "en": {
+          "title": "Google PhD Fellowship · East Asia · 2026 closed; monitor next cycle",
+          "summary": "The official page marks the 2026 round closed, after April 30. East Asia support is USD 10,000 for one year, with university nomination required. No verified 2027 dates are published in this check.",
+          "amount": "East Asia: USD 10,000 for one year toward stipend, research activities and travel. Do not substitute the US/Canada USD 85,000/year amount.",
+          "eligibility": "Full-time PhD students at accredited research-degree universities. East Asia nominees should have completed most coursework and retain sufficient research time. Check comparable industry-award, previous-recipient and Google-employee-family restrictions. No direct student applications.",
+          "requirements": [
+            "University nomination, up to three nominees per East Asian institution.",
+            "English CV, research proposal of up to three pages excluding references, and transcripts.",
+            "Department-chair cover sheet, advisor one-page CV, and two or three recommendation letters.",
+            "Two 350-word essays on research impact and leadership."
+          ],
+          "next_action": "Archive the closed 2026 round and monitor official 2027 and KAIST nomination announcements. Recheck coursework, remaining research time and industry-award restrictions for nominees.",
+          "topics": [
+            "PhD fellowship",
+            "Efficient ML",
+            "AI agents",
+            "Systems",
+            "Multimodal research"
+          ]
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://research.google/programs-and-events/phd-fellowship/",
+          "label": "공식 현재 페이지 확인",
+          "checked_at": "2026-12-03",
+          "method": "official_public_page_read"
+        }
+      ],
+      "title": "Google PhD Fellowship · 동아시아 · 2026 회차 종료·차기 감시",
+      "summary": "2026 회차는 4월 30일 종료됐고 현재 공식 페이지도 접수 종료로 표시한다. 동아시아 수혜는 1년 USD 10,000이며 박사 학생의 대학 추천이 필요하다. 2027 일정은 공개 확인하지 못해 예정일을 만들지 않는다.",
+      "amount": "동아시아: 1년 USD 10,000, 생활·연구·여행 관련 비용. 미국·캐나다 USD 85,000/년과 혼동하지 않음.",
+      "eligibility": "인증된 연구학위 수여 대학의 박사과정 전일제 학생. 동아시아는 대부분 교과과정을 마치고 충분한 연구기간이 남아 있어야 함. 동등한 산업계 장학 중복·기수혜·Google 임직원 가족 등 제한 확인. 학생 직접 신청 불가.",
+      "requirements": [
+        "대학 추천: 동아시아 대학당 최대 3명",
+        "영문 CV·최대 3쪽 연구계획(참고문헌 제외)·성적표",
+        "학과장 확인 표지·지도교수 1쪽 CV·추천서 2–3개",
+        "연구 영향과 리더십에 관한 각 350단어 에세이 2개"
+      ],
+      "next_action": "2026 접수 종료로 보관하고 2027 공식 공지 및 KAIST 내부 추천 절차를 감시한다. 후보자의 교과 이수·연구기간·산업장학 중복 요건을 차기 공고에서 확인한다.",
+      "topics": [
+        "박사 연구장학",
+        "효율적 ML",
+        "AI 에이전트",
+        "시스템",
+        "멀티모달"
+      ],
+      "fit_reasons": {
+        "ko": [
+          "ML·시스템·NLP·에이전트·멀티모달 등 연구실 박사 연구와 맞는 분야를 포함한다.",
+          "현재 회차는 종료됐고 대학 추천이 필요하므로 기본 추천·자동 배정에서 제외한다."
+        ],
+        "en": [
+          "Includes ML, systems, NLP/agents and multimodal areas relevant to lab PhD research.",
+          "The current round is closed and institution-nominated; keep outside default recommendations and automatic allocation."
+        ]
+      },
+      "support_kind": "student_fellowship",
+      "deadline_note": "공식 날짜만 공개 확인. 2027 회차 일정 미확인.",
+      "application_verification": {
+        "current_application_verified": false,
+        "landing_type": "closed_2026_program",
+        "checked_at": "2026-12-03",
+        "submitted": false
+      }
+    },
+    {
+      "id": "ibm-goldstine-postdoc-2027-28",
+      "sponsor": "IBM Research",
+      "country": "해외",
+      "category": "학생 취업",
+      "opportunity_type": "job",
+      "official_url": "https://research.ibm.com/labs/yorktown-heights/goldstine",
+      "official_application_url": "https://academicjobsonline.org/ajo/fellowships/33307",
+      "source_id": "ibm-goldstine-fellowship",
+      "status": "monitoring",
+      "deadline": "2026-12-31",
+      "deadline_precision": "date",
+      "deadline_timezone": null,
+      "eligibility_status": "verify",
+      "main_feed_eligible": false,
+      "curation_override": "review",
+      "automatic_assignment_allowed": false,
+      "current_application_verified": false,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "translations": {
+        "ko": {
+          "title": "IBM Goldstine 2027–28 박사후연구원 · 알고리즘·최적화",
+          "summary": "IBM Research의 알고리즘·최적화·행렬/텐서·양자 계산 박사후연구 기회입니다. 2027년 하반기 시작, 1년 후 합의로 1년 연장이 가능합니다. KAIST 연구실 연구비가 아닌 개인의 상근 연구직입니다. 공식 공고와 AJO 접수 링크를 확인했으나 실제 신청 화면은 미확인입니다.",
+          "eligibility": "2025년 9월 이후 박사학위 취득 또는 2027년 하반기 시작 전 취득 예정자. 미국 근무·취업허가 및 한국 학위 인정은 개인별 확인 필요.",
+          "amount": "급여·지원액은 공식 페이지에 미공개. 연구실 과제 지원금이 아닙니다.",
+          "duration": "2027년 하반기(통상 9월)부터 1년, 합의로 추가 1년 가능.",
+          "requirements": [
+            "전체 CV와 박사학위 논문 초록",
+            "현재·향후 연구를 설명하는 2–3쪽 연구계획서",
+            "지도교수 포함 추천서 3통 이상",
+            "선택: 최근 논문 최대 3편; PDF 권장, 커버레터 불필요"
+          ],
+          "next_action": "박사 취득 예정일과 알고리즘·최적화 적합성을 확인한 뒤 AJO #33307의 실제 접수 상태·근무 조건을 검증합니다.",
+          "deadline_note": "공식 마감 2026-12-31. 마감 시각·시간대 미공개.",
+          "topics": [
+            "알고리즘",
+            "최적화",
+            "행렬·텐서",
+            "양자 계산"
+          ]
+        },
+        "en": {
+          "title": "IBM Goldstine 2027–28 Postdoctoral Fellowship · Algorithms and Optimization",
+          "summary": "A resident IBM Research postdoctoral opportunity in algorithms, optimization, matrix/tensor algebra and quantum computing. Starts in the second half of 2027 for one year, renewable by agreement. This is individual full-time employment, not a KAIST PI research grant. The official call links to AJO; the actual application screen remains unverified.",
+          "eligibility": "PhD received after September 2025 or expected before the second-half-2027 start. Confirm US work authorization and individual degree eligibility.",
+          "amount": "Salary and award amount are not published; not a grant to the lab.",
+          "duration": "One year from the second half of 2027, usually September; optional one-year extension.",
+          "requirements": [
+            "Full CV and dissertation abstract.",
+            "Two-to-three-page statement of current/future research.",
+            "At least three recommendations including the advisor.",
+            "Optional: up to three papers; PDFs preferred; no cover letter."
+          ],
+          "next_action": "Check degree timing, research fit, live AJO #33307 intake and employment conditions.",
+          "deadline_note": "December 31, 2026; time and timezone unpublished.",
+          "topics": [
+            "algorithms",
+            "optimization",
+            "matrix and tensor algebra",
+            "quantum computing"
+          ]
+        }
+      },
+      "fit_reasons": {
+        "ko": [
+          "알고리즘·행렬/텐서·최적화 연구자는 관련 방법론을 검토할 수 있습니다.",
+          "양자 계산 중심이며 일반 LLM 시스템 산학과제나 재학생 인턴과 구분해야 합니다."
+        ],
+        "en": [
+          "Relevant methods for researchers in algorithms, matrix/tensor algebra and optimization.",
+          "Quantum-focused postdoctoral employment, distinct from general LLM grants or student internships."
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://research.ibm.com/labs/yorktown-heights/goldstine",
+          "label": "공식 프로그램 공고·요건",
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "application_verification": {
+        "current_application_verified": false,
+        "checked_at": "2026-12-03",
+        "method": "official_page_and_link_following",
+        "normal_browser_checked": false,
+        "notes": "공식 세부 안내는 확인했으나 실제 해당 공모 신청서의 일반 브라우저 검증이 남았습니다."
+      },
+      "title": "IBM Goldstine 2027–28 박사후연구원 · 알고리즘·최적화",
+      "summary": "IBM Research의 알고리즘·최적화·행렬/텐서·양자 계산 박사후연구 기회입니다. 2027년 하반기 시작, 1년 후 합의로 1년 연장이 가능합니다. KAIST 연구실 연구비가 아닌 개인의 상근 연구직입니다. 공식 공고와 AJO 접수 링크를 확인했으나 실제 신청 화면은 미확인입니다.",
+      "eligibility": "2025년 9월 이후 박사학위 취득 또는 2027년 하반기 시작 전 취득 예정자. 미국 근무·취업허가 및 한국 학위 인정은 개인별 확인 필요.",
+      "amount": "급여·지원액은 공식 페이지에 미공개. 연구실 과제 지원금이 아닙니다.",
+      "duration": "2027년 하반기(통상 9월)부터 1년, 합의로 추가 1년 가능.",
+      "requirements": [
+        "전체 CV와 박사학위 논문 초록",
+        "현재·향후 연구를 설명하는 2–3쪽 연구계획서",
+        "지도교수 포함 추천서 3통 이상",
+        "선택: 최근 논문 최대 3편; PDF 권장, 커버레터 불필요"
+      ],
+      "next_action": "박사 취득 예정일과 알고리즘·최적화 적합성을 확인한 뒤 AJO #33307의 실제 접수 상태·근무 조건을 검증합니다.",
+      "deadline_note": "공식 마감 2026-12-31. 마감 시각·시간대 미공개.",
+      "topics": [
+        "알고리즘",
+        "최적화",
+        "행렬·텐서",
+        "양자 계산"
+      ]
+    },
+    {
+      "id": "imc-phd-fellowship-2027-monitor",
+      "sponsor": "IMC Trading",
+      "country": "해외",
+      "category": "학생 기회",
+      "opportunity_type": "student_program",
+      "official_url": "https://www.imc.com/ap/careers/students-graduates/programs/phd-fellowship",
+      "official_application_url": null,
+      "source_id": "imc-phd-fellowship",
+      "status": "monitoring",
+      "deadline": "2027-03-15",
+      "deadline_precision": "date",
+      "deadline_timezone": null,
+      "eligibility_status": "verify",
+      "main_feed_eligible": false,
+      "curation_override": "review",
+      "automatic_assignment_allowed": false,
+      "current_application_verified": false,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "translations": {
+        "ko": {
+          "title": "IMC PhD Fellowship 2027 · USD 50,000 · 접수 개시 감시",
+          "summary": "전 세계 공인 대학의 AI·ML 등 STEM 박사과정 학생을 위한 연구·학비 지원입니다. 공식 안내는 2026년 12월 개시와 2027년 3월 15일 마감을 예고하지만, 현재 연결 버튼은 펠로십 신청서가 아닌 US PhD Talent Community입니다. 실제 공모 접수 확인 전 기본 추천에서 제외합니다.",
+          "eligibility": "전일제 박사과정이며 학위 완료까지 2년 이내, 수혜 기간 내 전일제 재학 유지. 같은 학년도 타 기업 펠로십 수혜자는 제외. 전 세계 대학 대상이나 국가별 지급·행정 심사 필요.",
+          "amount": "Fellow 1인 USD 50,000, finalist 각 USD 5,000, 대학을 통해 학비·연구비 등으로 지급. 별도 학회 지원; 인턴·채용 보장 아님.",
+          "duration": "2027년 5월 수상 예정; 정확한 수혜기간은 공고 확인.",
+          "requirements": [
+            "전일제 재학·졸업 예정·타 기업 수혜 여부 확인",
+            "연구 질문·접근·진행 상황을 설명하는 연구계획",
+            "최종 후보는 지도교수와 시카고 Research Connect 참석"
+          ],
+          "next_action": "12월 중 공식 펠로십 신청 링크 개시를 감시합니다. Talent Community 등록을 펠로십 지원으로 표시하지 않습니다.",
+          "deadline_note": "예고 마감 2027-03-15, 시각·시간대 미공개. 개시일은 12월 중으로만 공지.",
+          "topics": [
+            "기계학습",
+            "인공지능",
+            "딥러닝",
+            "수학",
+            "학생 연구지원"
+          ]
+        },
+        "en": {
+          "title": "IMC PhD Fellowship 2027 · USD 50,000 · Intake Watch",
+          "summary": "Research/education funding for STEM PhD students, including AI/ML, at accredited universities worldwide. The official page announces a December 2026 opening and March 15, 2027 deadline, but its current button is a US PhD Talent Community form, not the fellowship application. Keep outside the default feed until intake is verified.",
+          "eligibility": "Full-time PhD within two years of completion; remain enrolled throughout the award. No comparable company fellowship in the same academic year. Global universities welcome, subject to country/payment administration.",
+          "amount": "Fellow USD 50,000; finalists USD 5,000 each, administered through universities for education/research. Separate conference support; no guaranteed internship/job.",
+          "duration": "Award planned for May 2027; exact funded period unconfirmed.",
+          "requirements": [
+            "Verify enrollment, completion timing and other company awards.",
+            "Research statement explaining question, approach and progress.",
+            "Finalists and advisors attend Research Connect in Chicago."
+          ],
+          "next_action": "Watch for the actual fellowship form in December. Do not treat Talent Community registration as a fellowship application.",
+          "deadline_note": "Announced March 15, 2027; time/timezone unpublished. Opening specified only as December.",
+          "topics": [
+            "machine learning",
+            "artificial intelligence",
+            "deep learning",
+            "mathematics",
+            "PhD funding"
+          ]
+        }
+      },
+      "fit_reasons": {
+        "ko": [
+          "AI·기계학습 박사 연구를 직접 지원하며 금융 응용을 필수로 요구하지 않습니다.",
+          "졸업까지 2년 이내·기업 장학금 중복 제한 및 실제 접수 개시를 먼저 확인해야 합니다."
+        ],
+        "en": [
+          "Direct support for AI/ML doctoral research; finance applications are not required.",
+          "Confirm degree timing, competing company awards and live fellowship intake first."
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://www.imc.com/ap/careers/students-graduates/programs/phd-fellowship",
+          "label": "공식 프로그램 공고·요건",
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "application_verification": {
+        "current_application_verified": false,
+        "checked_at": "2026-12-03",
+        "method": "official_page_and_link_following",
+        "normal_browser_checked": false,
+        "notes": "공식 세부 안내는 확인했으나 실제 해당 공모 신청서의 일반 브라우저 검증이 남았습니다."
+      },
+      "title": "IMC PhD Fellowship 2027 · USD 50,000 · 접수 개시 감시",
+      "summary": "전 세계 공인 대학의 AI·ML 등 STEM 박사과정 학생을 위한 연구·학비 지원입니다. 공식 안내는 2026년 12월 개시와 2027년 3월 15일 마감을 예고하지만, 현재 연결 버튼은 펠로십 신청서가 아닌 US PhD Talent Community입니다. 실제 공모 접수 확인 전 기본 추천에서 제외합니다.",
+      "eligibility": "전일제 박사과정이며 학위 완료까지 2년 이내, 수혜 기간 내 전일제 재학 유지. 같은 학년도 타 기업 펠로십 수혜자는 제외. 전 세계 대학 대상이나 국가별 지급·행정 심사 필요.",
+      "amount": "Fellow 1인 USD 50,000, finalist 각 USD 5,000, 대학을 통해 학비·연구비 등으로 지급. 별도 학회 지원; 인턴·채용 보장 아님.",
+      "duration": "2027년 5월 수상 예정; 정확한 수혜기간은 공고 확인.",
+      "requirements": [
+        "전일제 재학·졸업 예정·타 기업 수혜 여부 확인",
+        "연구 질문·접근·진행 상황을 설명하는 연구계획",
+        "최종 후보는 지도교수와 시카고 Research Connect 참석"
+      ],
+      "next_action": "12월 중 공식 펠로십 신청 링크 개시를 감시합니다. Talent Community 등록을 펠로십 지원으로 표시하지 않습니다.",
+      "deadline_note": "예고 마감 2027-03-15, 시각·시간대 미공개. 개시일은 12월 중으로만 공지.",
+      "topics": [
+        "기계학습",
+        "인공지능",
+        "딥러닝",
+        "수학",
+        "학생 연구지원"
+      ]
+    },
+    {
+      "country": "해외",
+      "category": "학생 취업",
+      "opportunity_type": "job",
+      "career_level": "유급 연구 펠로십",
+      "support_kind": "paid_research_fellowship",
+      "status": "rolling",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "deadline_timezone": null,
+      "eligibility_status": "verify",
+      "main_feed_eligible": true,
+      "curation_override": "include",
+      "automatic_assignment_allowed": true,
+      "current_application_verified": true,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "application_verification": {
+        "current_application_verified": true,
+        "checked_at": "2026-12-03",
+        "method": "normal_browser_dedicated_greenhouse_application",
+        "normal_browser_checked": true,
+        "notes": "실제 일반 브라우저에서 2027년 1월 코호트 상시 접수, 자격·보수·CV/지원동기 입력란과 제출 버튼을 확인했습니다. 입력·제출은 하지 않았습니다."
+      },
+      "id": "anthropic-ml-systems-rl-fellows-jan2027",
+      "sponsor": "Anthropic",
+      "official_url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
+      "official_application_url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
+      "source_id": "anthropic-fellows-5183051008",
+      "translations": {
+        "ko": {
+          "title": "Anthropic Fellows · ML Systems & Reinforcement Learning · 2027년 1월 코호트",
+          "summary": "4개월 전일제 유급 연구 펠로십으로 ML 시스템·가속기 백엔드·분산 인프라·LLM/RL 연구를 수행합니다. 개별 Greenhouse 공고는 2027년 1월 시작 예정 코호트를 상시 접수하며 실제 CV·지원동기 양식을 제공합니다. 미국·영국·캐나다 체류와 독립적 취업허가가 필요해 해당 학생의 자격을 먼저 확인해야 합니다.",
+          "eligibility": "Python과 강한 기술 배경, 전일제 4개월 연구 가능. 프로그램 기간 미국·영국·캐나다 내 거주 및 해당 국가의 전일제 취업허가 필요. 펠로십 비자 후원 없음. 페이지 하단 정규직 비자 정책은 펠로십에 적용되지 않음.",
+          "amount": "주당 USD 4,615 / GBP 3,440 / CAD 6,470 / EUR 4,110 + 국가별 복리후생. 별도 연산자원 약 USD 15,000/월 및 연구비. 4개월 개인 연구 보수이며 랩 지원금·정규직 보장 아님.",
+          "duration": "4개월 전일제(주 40시간), 2027년 1월 시작 예정. 예외 시작일·기간은 개별 협의.",
+          "requirements": [
+            "CV/이력서, 홈페이지·논문·GitHub 링크(해당 시)",
+            "프로그램 물류·취업허가 요건 충족 확인",
+            "지원 동기(통상200–400단어),선택적 주요 성과",
+            "기술 평가·면접,추후 추천인 요청 가능; 지원자AI사용지침 확인"
+          ],
+          "next_action": "ML 시스템·가속기 백엔드·LLM/RL 연구 학생의 연구 접점을 확인하고, 미국·영국·캐나다 체류·전일제 취업허가와 4개월 참여 가능 여부를 먼저 확인합니다. 한국 원격 참여나 비자 후원을 가정하지 않습니다.",
+          "deadline_note": "상시 심사,고정 마감 미공개.2027년1월 코호트 시작 예정이며 조기충원 가능성은 임의 추정하지 않음.",
+          "topics": [
+            "ML systems",
+            "가속기 백엔드",
+            "분산시스템",
+            "HPC",
+            "LLM",
+            "강화학습"
+          ]
+        },
+        "en": {
+          "title": "Anthropic Fellows · ML Systems & Reinforcement Learning · January 2027 Cohort",
+          "summary": "Four months of paid full-time research on ML systems, accelerator backends, distributed infrastructure and LLM/RL. The dedicated Greenhouse role is accepting rolling applications for a cohort expected in January 2027 and exposes a CV/motivation form. Residence and independent full-time work authorization in the US, UK or Canada must be checked individually.",
+          "eligibility": "Python fluency, strong technical background and full-time availability. Must be in the US, UK or Canada with full-time work authorization during the program; no fellowship visa sponsorship. The full-time-employee visa policy lower on the page does not apply.",
+          "amount": "Weekly USD4,615 / GBP3,440 / CAD6,470 / EUR4,110 plus country-specific benefits. Separate compute funding about USD15,000/month and research expenses. Individual four-month compensation, not a lab grant or guaranteed permanent job.",
+          "duration": "Four months, 40 hours per week; expected January 2027 start. Timing exceptions are considered case by case.",
+          "requirements": [
+            "CV/resume; relevant website,publication and GitHub links.",
+            "Confirm logistics and independent work authorization.",
+            "Motivation response,typically200–400words; optional accomplishments.",
+            "Assessments/interviews; references may be requested; review candidate AI-use guidelines."
+          ],
+          "next_action": "Match students working on ML systems, accelerator backends or LLM/RL, then confirm residence, independent full-time work authorization in the US, UK or Canada, and four-month availability. Do not assume participation from Korea or visa sponsorship.",
+          "deadline_note": "Rolling review,no fixed deadline published; January2027cohortexpected.",
+          "topics": [
+            "ML systems",
+            "accelerator backends",
+            "distributed systems",
+            "HPC",
+            "LLMs",
+            "reinforcement learning"
+          ]
+        }
+      },
+      "fit_reasons": {
+        "ko": [
+          "가속기 워크로드 시뮬레이터·여러 하드웨어 백엔드·분산 HPC가 공고에 직접 명시됩니다.",
+          "효율적 모델 학습·추론과 LLM/RL 환경·파이프라인을 실제 연구 프로젝트로 연결할 수 있습니다.",
+          "취업허가·국가 체류·전일제 가용성은 개인별 확인이 필요하며 한국 원격 참여를 가정하지 않습니다."
+        ],
+        "en": [
+          "The role explicitly lists accelerator-workload simulators, hardware backends and distributed HPC.",
+          "Efficient training/inference and LLM/RL pipelines align with concrete research projects.",
+          "Verify each applicant’s authorization,residence and availability; do not assume remote participation from Korea."
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://www.anthropic.com/careers/jobs",
+          "checked_at": "2026-12-03",
+          "label": "Anthropic official current-role directory"
+        },
+        {
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
+          "checked_at": "2026-12-03",
+          "label": "Dedicated rolling fellowship application form"
+        }
+      ],
+      "title": "Anthropic Fellows · ML Systems & Reinforcement Learning · 2027년 1월 코호트",
+      "summary": "4개월 전일제 유급 연구 펠로십으로 ML 시스템·가속기 백엔드·분산 인프라·LLM/RL 연구를 수행합니다. 개별 Greenhouse 공고는 2027년 1월 시작 예정 코호트를 상시 접수하며 실제 CV·지원동기 양식을 제공합니다. 미국·영국·캐나다 체류와 독립적 취업허가가 필요해 해당 학생의 자격을 먼저 확인해야 합니다.",
+      "eligibility": "Python과 강한 기술 배경, 전일제 4개월 연구 가능. 프로그램 기간 미국·영국·캐나다 내 거주 및 해당 국가의 전일제 취업허가 필요. 펠로십 비자 후원 없음. 페이지 하단 정규직 비자 정책은 펠로십에 적용되지 않음.",
+      "amount": "주당 USD 4,615 / GBP 3,440 / CAD 6,470 / EUR 4,110 + 국가별 복리후생. 별도 연산자원 약 USD 15,000/월 및 연구비. 4개월 개인 연구 보수이며 랩 지원금·정규직 보장 아님.",
+      "duration": "4개월 전일제(주 40시간), 2027년 1월 시작 예정. 예외 시작일·기간은 개별 협의.",
+      "requirements": [
+        "CV/이력서, 홈페이지·논문·GitHub 링크(해당 시)",
+        "프로그램 물류·취업허가 요건 충족 확인",
+        "지원 동기(통상200–400단어),선택적 주요 성과",
+        "기술 평가·면접,추후 추천인 요청 가능; 지원자AI사용지침 확인"
+      ],
+      "next_action": "ML 시스템·가속기 백엔드·LLM/RL 연구 학생의 연구 접점을 확인하고, 미국·영국·캐나다 체류·전일제 취업허가와 4개월 참여 가능 여부를 먼저 확인합니다. 한국 원격 참여나 비자 후원을 가정하지 않습니다.",
+      "deadline_note": "상시 심사,고정 마감 미공개.2027년1월 코호트 시작 예정이며 조기충원 가능성은 임의 추정하지 않음.",
+      "topics": [
+        "ML systems",
+        "가속기 백엔드",
+        "분산시스템",
+        "HPC",
+        "LLM",
+        "강화학습"
+      ]
+    },
+    {
+      "country": "해외",
+      "category": "학생 취업",
+      "opportunity_type": "job",
+      "career_level": "유급 연구 펠로십",
+      "support_kind": "paid_research_fellowship",
+      "status": "rolling",
+      "deadline": null,
+      "deadline_precision": "unknown",
+      "deadline_timezone": null,
+      "eligibility_status": "verify",
+      "main_feed_eligible": false,
+      "curation_override": "review",
+      "automatic_assignment_allowed": false,
+      "current_application_verified": true,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "application_verification": {
+        "current_application_verified": true,
+        "checked_at": "2026-12-03",
+        "method": "official_careers_link_followed_to_dedicated_greenhouse_form",
+        "normal_browser_checked": false,
+        "notes": "공식 careers 목록의 개별 역할을 따라 실제 신청 필드·제출 버튼 확인. 별도 일반 브라우저 검증은 root가 수행해야 합니다."
+      },
+      "id": "anthropic-institute-econ-policy-fellows-jan2027",
+      "sponsor": "Anthropic",
+      "official_url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008",
+      "official_application_url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008",
+      "source_id": "anthropic-fellows-5183053008",
+      "translations": {
+        "ko": {
+          "title": "Anthropic Institute Fellows · Economics & Policy · 2027년1월 코호트",
+          "summary": "AI의 노동시장·미래업무·사회 영향과 모델평가를 연구하는 4개월 전일제 유급 펠로십입니다. 개별 Greenhouse 신청 양식이 상시 접수 중이며 2027년1월 시작을 예상합니다. 전일제 연구와 미국·영국·캐나다 체류·취업허가가 필요하므로 검토함에서 학생별 자격을 확인합니다.",
+          "eligibility": "Python·실증 연구 역량,경제·정책 연구 관심,전일제4개월 가능.미국·영국·캐나다 내 체류 및 독립적 전일제 취업허가 필요,펠로십 비자후원 없음.",
+          "amount": "주당 USD4,615 / GBP3,440 / CAD6,470 / EUR4,110 + 국가별 혜택; 연산·연구비 별도(이 트랙의 수치 미공개).",
+          "duration": "4개월 전일제,2027년1월 시작예정;예외는개별협의.",
+          "requirements": [
+            "CV와 연구·기술 전문성을 보여주는 writing sample",
+            "관심 멘토와 지원 동기(통상200–400단어)",
+            "프로그램 취업허가·물류 요건 및 지원자AI사용정책 확인",
+            "평가·면접,추천인 요청 가능"
+          ],
+          "next_action": "인간-AI협업·업무 재설계·평가 연구 관심과 실증방법 역량이 있는 후보의 가용성·취업허가를 확인합니다.",
+          "deadline_note": "상시 심사,고정마감미공개;2027년1월 코호트예정.",
+          "topics": [
+            "인간-AI협업",
+            "AI와노동시장",
+            "AI평가",
+            "AI정책",
+            "실증연구"
+          ]
+        },
+        "en": {
+          "title": "Anthropic Institute Fellows · Economics & Policy · January2027Cohort",
+          "summary": "Four months of paid full-time research on AI’s labor-market,social,future-of-work and evaluation impacts. The dedicated Greenhouse form is accepting rolling applications for an expected January2027start. Keep for individual review of methods,residence and work authorization.",
+          "eligibility": "Python,empirical-research skills,economics/policy interest and full-timeavailability. Residence and independent full-time work authorization in the US,UK orCanada; no fellowship visa sponsorship.",
+          "amount": "WeeklyUSD4,615/GBP3,440/CAD6,470/EUR4,110 plus country-specific benefits; separate compute/research support without a published amount for this track.",
+          "duration": "Fourmonths full-time,expectedJanuary2027start; exceptionsbyagreement.",
+          "requirements": [
+            "CV and writing sample showing research/technical expertise.",
+            "Preferred mentors and motivation,typically200–400words.",
+            "Confirm logistics,workauthorization and candidateAIpolicy.",
+            "Assessments/interviews; references may be requested."
+          ],
+          "next_action": "Review candidates with human-AIcollaboration,evaluation or empirical-future-of-work interests for methods,availability and authorization.",
+          "deadline_note": "Rollingreview; no fixed deadline published; expectedJanuary2027cohort.",
+          "topics": [
+            "human-AIcollaboration",
+            "AIandlabormarkets",
+            "AIevaluation",
+            "AIpolicy",
+            "empiricalresearch"
+          ]
+        }
+      },
+      "fit_reasons": {
+        "ko": [
+          "AI가 기술 형성·업무·노동시장에 미치는 영향과 연구실 에이전트 평가의 응용 접점을 검토할 수 있습니다.",
+          "기술적 AI 연구비가 아니라 경제·정책 중심 전일제 연구직이며 해당방법론과 근무자격 확인이 필요합니다."
+        ],
+        "en": [
+          "AI’s effects on skills,work and labor markets can connect to applied agent evaluation.",
+          "This is economics/policy full-time employment, not a technical AI grant; verify methods and employment eligibility."
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://www.anthropic.com/careers/jobs",
+          "checked_at": "2026-12-03",
+          "label": "官方 currentroles list"
+        },
+        {
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008",
+          "checked_at": "2026-12-03",
+          "label": "Dedicated rolling fellowship application form"
+        }
+      ],
+      "title": "Anthropic Institute Fellows · Economics & Policy · 2027년1월 코호트",
+      "summary": "AI의 노동시장·미래업무·사회 영향과 모델평가를 연구하는 4개월 전일제 유급 펠로십입니다. 개별 Greenhouse 신청 양식이 상시 접수 중이며 2027년1월 시작을 예상합니다. 전일제 연구와 미국·영국·캐나다 체류·취업허가가 필요하므로 검토함에서 학생별 자격을 확인합니다.",
+      "eligibility": "Python·실증 연구 역량,경제·정책 연구 관심,전일제4개월 가능.미국·영국·캐나다 내 체류 및 독립적 전일제 취업허가 필요,펠로십 비자후원 없음.",
+      "amount": "주당 USD4,615 / GBP3,440 / CAD6,470 / EUR4,110 + 국가별 혜택; 연산·연구비 별도(이 트랙의 수치 미공개).",
+      "duration": "4개월 전일제,2027년1월 시작예정;예외는개별협의.",
+      "requirements": [
+        "CV와 연구·기술 전문성을 보여주는 writing sample",
+        "관심 멘토와 지원 동기(통상200–400단어)",
+        "프로그램 취업허가·물류 요건 및 지원자AI사용정책 확인",
+        "평가·면접,추천인 요청 가능"
+      ],
+      "next_action": "인간-AI협업·업무 재설계·평가 연구 관심과 실증방법 역량이 있는 후보의 가용성·취업허가를 확인합니다.",
+      "deadline_note": "상시 심사,고정마감미공개;2027년1월 코호트예정.",
+      "topics": [
+        "인간-AI협업",
+        "AI와노동시장",
+        "AI평가",
+        "AI정책",
+        "실증연구"
+      ]
     }
   ],
   "sources": [
@@ -8821,7 +10362,7 @@
       "name": "Amazon Research Awards",
       "url": "https://www.amazon.science/research-awards/call-for-proposals",
       "country": "해외",
-      "category": "기업 산학",
+      "category": "기업 산학·학생 기회",
       "topics": [
         "agents",
         "ML",
@@ -8829,41 +10370,45 @@
         "systems"
       ],
       "access_status": "verified",
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-03",
       "check_frequency": "daily",
-      "notes": "Fall 2026 11월 11일 마감. 현행 Closed를 우선, 새 회차 감시.",
+      "notes": "Fall2026 9개 주제11월11일23:59Pacific 종료.2027 신규 접수 미확인.",
       "collection_method": "official_web_search_and_fetch",
       "enabled": true,
-      "method": "official_terminal_call_page_read",
+      "method": "official_page_read",
       "last_checked": "2026-12-03",
       "status": "monitoring",
       "last_attempt": "2026-12-03",
-      "last_verified_at": "2026-12-03T00:46:08+09:00"
+      "last_verified_at": "2026-12-03T00:46:08+09:00",
+      "source_kind": "official_program",
+      "notes_en": "The nine-topic Fall 2026 call closed on November 11 at 23:59 Pacific. No new 2027 intake was verified."
     },
     {
       "id": "aws-research-credit",
       "name": "AWS Cloud Credit for Research",
       "url": "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/",
       "country": "해외",
-      "category": "기업 산학",
+      "category": "기업 산학·학생 기회",
       "topics": [
         "cloud",
         "ML",
         "open source"
       ],
       "access_status": "verified",
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-03",
       "check_frequency": "daily",
-      "notes": "실제 신청폼 활성·한국 선택 확인. Free Tier 계정 제외와 크레딧 만료 후 과금 조건.",
+      "notes": "교수·연구직 요청 상한 미공표, 학생5000달러와 분리. 크레딧이며 심사·서비스·과금 조건 확인.",
       "collection_method": "official_web_search_and_fetch",
       "enabled": true,
-      "method": "official_terminal_call_page_read",
+      "method": "official_page_read",
       "last_checked": "2026-12-03",
-      "status": "active",
+      "status": "verified",
       "last_attempt": "2026-12-03",
       "last_verified_at": "2026-12-03T00:46:08+09:00",
       "normal_browser_checked": true,
-      "application_url": "https://pages.awscloud.com/aws-cloud-credit-for-research.html"
+      "application_url": "https://pages.awscloud.com/aws-cloud-credit-for-research.html",
+      "source_kind": "official_program",
+      "notes_en": "Faculty/staff requests have no published maximum; the separate student cap is USD 5,000. Credits are subject to review, service availability and billing conditions."
     },
     {
       "id": "google-gara",
@@ -8890,10 +10435,10 @@
     },
     {
       "id": "google-faculty",
-      "name": "Google Faculty Programs",
-      "url": "https://research.google/programs-and-events/faculty-programs/",
+      "name": "Google Faculty Research Programs",
+      "url": "https://research.google/programs-and-events/faculty-engagement/",
       "country": "해외",
-      "category": "기업 연구지원",
+      "category": "기업·학술 연구지원",
       "topics": [
         "ML",
         "AI",
@@ -8905,10 +10450,11 @@
       "notes": "Research Scholar 이전 URL은 통합 페이지로 이동. 예전 FAQ의 박사 7년 이내 조건을 선임 PI에 적용할 때 검증 필요.",
       "collection_method": "official_web_search_and_fetch",
       "enabled": true,
-      "method": "official_web_search_and_fetch",
-      "last_checked": "2026-12-02",
-      "status": "monitoring",
-      "last_attempt": "2026-12-02"
+      "method": "official_public_page_read",
+      "last_checked": "2026-12-03",
+      "status": "verified",
+      "last_attempt": "2026-12-03",
+      "source_kind": "official_program"
     },
     {
       "id": "microsoft-academic",
@@ -9471,16 +11017,20 @@
     {
       "id": "amazon-careers-science",
       "name": "Amazon Jobs · Applied Science",
-      "url": "https://www.amazon.jobs/en/job-category/machine-learning-science",
+      "url": "https://www.amazon.jobs/en/search?base_query=Applied+Intern&invalid_location=false",
       "country": "해외",
-      "category": "학생 인턴·취업",
+      "category": "기업 산학·학생 기회",
       "status": "verified",
-      "method": "official_web_search_and_fetch",
-      "last_checked": "2026-12-02",
-      "last_attempt": "2026-12-02",
+      "method": "normal_browser_navigation",
+      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-03",
       "check_frequency": "daily",
       "enabled": true,
-      "notes": "구체 job ID·Apply now·학위·현지 이전/근무기간을 확인. 연환산 급여를 실제 인턴 총보수로 보지 않음."
+      "notes": "미국 석사·이스라엘 석사·Luxembourg 박사·미국RL박사4개 구체Apply now 확인. 학위·근무지·비자 분리.",
+      "source_kind": "official_program",
+      "checked_at": "2026-12-03",
+      "access_status": "verified",
+      "notes_en": "Verified four specific active applications in the normal browser: US Masters, Israel Masters, Luxembourg PhD, and US RL/Optimization PhD. Keep degree, location and visa requirements separate."
     },
     {
       "id": "naver-careers",
@@ -10486,18 +12036,19 @@
     },
     {
       "id": "google-cloud-research-credits",
-      "name": "Google Cloud for Research",
+      "name": "Google Cloud for Researchers · USD 5000 · GPAR 미국 한정",
       "url": "https://cloud.google.com/edu/researchers",
       "check_frequency": "daily",
-      "category": "기업 산학",
+      "category": "기업·학술 연구지원",
       "country": "해외",
       "enabled": true,
       "last_attempt": "2026-12-03",
       "last_checked": "2026-12-03",
       "last_verified_at": "2026-12-03T00:46:08+09:00",
-      "method": "official_terminal_call_page_read",
+      "method": "official_public_page_read",
       "notes": "연구 크레딧 5천달러는 소액 검토. GPAR 미국 한정 조건 유지.",
-      "status": "monitoring"
+      "status": "verified",
+      "source_kind": "official_program"
     },
     {
       "id": "deepmind-multiagent-safety",
@@ -11257,6 +12808,411 @@
       "last_checked": "2026-12-03",
       "notes": "현재 15개 주제·12/10 23:59 Beijing, 원칙상 개별≥CNY8만/1년. 중국 국내 대학·연구기관 대상이므로 KAIST 추천에서 제외.",
       "notes_en": "Current15topics; due10December23:59Beijing, normally≥CNY80,000/project for one year. Restricted to domestic Chinese institutions, so excluded from KAIST recommendations."
+    },
+    {
+      "id": "amazon-scholars",
+      "name": "Amazon Scholars · Faculty Collaboration",
+      "url": "https://www.amazon.science/scholars",
+      "country": "해외",
+      "category": "기업 산학·학생 기회",
+      "source_kind": "official_program",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "checked_at": "2026-12-03",
+      "status": "verified",
+      "access_status": "verified",
+      "method": "normal_browser_navigation",
+      "notes": "전 세계 학자의CV·연구관심·홈페이지를 받는 파트타임/안식년 관심표명. 금액·매칭·응답 미보장.",
+      "notes_en": "Worldwide faculty may express interest with a CV, research interests and websites for part-time or sabbatical collaboration. Compensation, team match and response are not guaranteed."
+    },
+    {
+      "id": "amazon-nova-ai-challenge",
+      "name": "Amazon Nova AI Challenge · Rules",
+      "url": "https://www.amazon.science/nova-ai-challenge/rules",
+      "country": "해외",
+      "category": "기업 산학·학생 기회",
+      "source_kind": "official_program",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "checked_at": "2026-12-03",
+      "status": "monitoring",
+      "access_status": "verified",
+      "method": "official_page_read",
+      "notes": "2026학생팀 지원2025-12-07 종료.2027 신규 접수 미확인.",
+      "notes_en": "Applications for the 2026 student-team round closed on December 7, 2025. No new 2027 intake was verified."
+    },
+    {
+      "id": "aws-trainium-frontier",
+      "name": "AWS Trainium Frontier Competition",
+      "url": "https://www.amazon.science/news/aws-trainium-frontier-competition-co-design-models-and-kernels-on-purpose-built-ai-chips",
+      "country": "해외",
+      "category": "기업 산학·학생 기회",
+      "source_kind": "official_program",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "checked_at": "2026-12-03",
+      "status": "monitoring",
+      "access_status": "verified",
+      "method": "official_page_read",
+      "notes": "등록2026-09-30,Phase2 11월4일 종료.12월6–12일은 기존 결선팀 발표.",
+      "notes_en": "Registration ended September 30, 2026 and Phase 2 ended November 4. December 6–12 presentations are for existing finalists."
+    },
+    {
+      "id": "amazon-ai-phd-fellowship",
+      "name": "Amazon AI PhD Fellowship · Partner Universities",
+      "url": "https://www.amazon.science/news/amazon-launches-68-million-ai-phd-fellowship-program",
+      "country": "해외",
+      "category": "기업 산학·학생 기회",
+      "source_kind": "official_program",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "checked_at": "2026-12-03",
+      "status": "monitoring",
+      "access_status": "verified",
+      "method": "official_page_read",
+      "notes": "미국9협력대학 선발,KAIST없음. 총액68M은 개인지원액아님.",
+      "notes_en": "Fellows are selected by nine US partner universities; KAIST is absent. USD 68 million is program scale, not an individual award."
+    },
+    {
+      "id": "amazon-build-trainium",
+      "name": "Build on Trainium · Agentic Kernels/Frameworks",
+      "url": "https://www.amazon.science/research-awards/call-for-proposals/build-on-trainium-agentic-recursive-improvement-of-kernels-and-frameworks-call-for-proposals-fall-2026",
+      "country": "해외",
+      "category": "기업 산학·학생 기회",
+      "source_kind": "official_program",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "checked_at": "2026-12-03",
+      "status": "monitoring",
+      "access_status": "verified",
+      "method": "official_page_read",
+      "notes": "서빙·커널·KV캐시·분산 최적화 접점 높지만11월11일 종료.2027년2월은 결과통지,새접수아님.",
+      "notes_en": "Strong fit to serving, kernels, KV cache and distributed optimization, but the Fall 2026 intake closed November 11. February 2027 is decision timing, not a new call."
+    },
+    {
+      "id": "google-antigravity-researcher-access",
+      "name": "Google Antigravity Researcher Access · 실제 대기열 양식",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScSnOMSFSm8zfM9siaXufuqAeR6ZP6R33DTzxjqJObjW61GzQ/viewform?usp=send_form",
+      "source_kind": "official_program",
+      "country": "해외",
+      "category": "기업·학술 연구지원",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "status": "verified",
+      "method": "official_public_page_read"
+    },
+    {
+      "id": "google-research-sponsored-collaboration",
+      "name": "Google Research · 직접 대학 연구지원 공지",
+      "url": "https://blog.google/innovation-and-ai/technology/research/partnering-singapore-advance-scientific-discovery/",
+      "source_kind": "official_program",
+      "country": "해외",
+      "category": "기업·학술 연구지원",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "status": "verified",
+      "method": "official_public_page_read"
+    },
+    {
+      "id": "google-org-ai-science-capacity",
+      "name": "Google.org AI for Science Capacity Fund · 기관 수혜·차기 경로",
+      "url": "https://en.uw.edu.pl/uw-receives-1m-grant-from-google-org/",
+      "source_kind": "official_program",
+      "country": "해외",
+      "category": "기업·학술 연구지원",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "status": "verified",
+      "method": "official_public_page_read"
+    },
+    {
+      "id": "google-phd-fellowship",
+      "name": "Google PhD Fellowship · 공식 접수·지역별 요건",
+      "url": "https://research.google/programs-and-events/phd-fellowship/",
+      "source_kind": "official_program",
+      "country": "해외",
+      "category": "기업·학술 연구지원",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "status": "verified",
+      "method": "official_public_page_read"
+    },
+    {
+      "id": "google-air",
+      "name": "Google Award for Inclusion Research · 현재 접수 종료",
+      "url": "https://research.google/programs-and-events/award-for-inclusion-research-program/",
+      "source_kind": "official_program",
+      "country": "해외",
+      "category": "기업·학술 연구지원",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "status": "verified",
+      "method": "official_public_page_read"
+    },
+    {
+      "id": "google-cloud-research-innovators",
+      "name": "Google Cloud Research Innovators · 2024 cohort closed",
+      "url": "https://cloud.google.com/edu/researchers/innovators",
+      "source_kind": "official_program",
+      "country": "해외",
+      "category": "기업·학술 연구지원",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "status": "verified",
+      "method": "official_public_page_read"
+    },
+    {
+      "id": "google-org-ai-science-impact",
+      "name": "Google.org AI for Science Impact Challenge · 수혜기관 공지",
+      "url": "https://www.google.org/impact-challenges/ai-science/",
+      "source_kind": "official_program",
+      "country": "해외",
+      "category": "기업·학술 연구지원",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "status": "verified",
+      "method": "official_public_page_read"
+    },
+    {
+      "id": "google-org-genai-accelerator",
+      "name": "Google.org Generative AI Accelerator · 2025 수혜기관",
+      "url": "https://impactchallenge.withgoogle.com/genaiaccelerator",
+      "source_kind": "official_program",
+      "country": "해외",
+      "category": "기업·학술 연구지원",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "status": "verified",
+      "method": "official_public_page_read"
+    },
+    {
+      "id": "google-cybersecurity-clinics",
+      "name": "Google Cybersecurity Clinics Fund · 미국 기관 수혜",
+      "url": "https://cyberclinics.withgoogle.com/",
+      "source_kind": "official_program",
+      "country": "해외",
+      "category": "기업·학술 연구지원",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "status": "verified",
+      "method": "official_public_page_read"
+    },
+    {
+      "id": "ibm-goldstine-fellowship",
+      "name": "IBM Goldstine 박사후연구 펠로십",
+      "name_en": "IBM Goldstine Postdoctoral Fellowship",
+      "url": "https://research.ibm.com/labs/yorktown-heights/goldstine",
+      "kind": "official",
+      "source_kind": "official_call",
+      "status": "verified",
+      "enabled": true,
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "notes": "2027–28 공고·2026-12-31 마감 확인. AJO 실제 폼은 접근 오류로 미검증.",
+      "check_frequency": "daily"
+    },
+    {
+      "id": "imc-phd-fellowship",
+      "name": "IMC PhD Fellowship",
+      "name_en": "IMC PhD Fellowship",
+      "url": "https://www.imc.com/ap/careers/students-graduates/programs/phd-fellowship",
+      "kind": "official",
+      "source_kind": "official_program",
+      "status": "verified",
+      "enabled": true,
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "notes": "2027 공모 예고, 전 세계 지원 가능 FAQ 확인. 현재 버튼은 US Talent Community이며 실제 펠로십 폼이 아님.",
+      "check_frequency": "daily"
+    },
+    {
+      "id": "anthropic-claude-corps",
+      "name": "Anthropic Claude Corps · 미국 취업허가 한정",
+      "name_en": "Anthropic Claude Corps · US Work Authorization Required",
+      "url": "https://www.anthropic.com/claude-corps/fellow",
+      "kind": "official",
+      "source_kind": "official_program",
+      "status": "verified",
+      "enabled": true,
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "notes": "2027 Cohort3 실제 Greenhouse4402649009 확인. 85kUSD/12개월,2027-02-28마감. F1 CPT/OPT/STEMOPT와 employer-sponsored 허가 불가; 전일제 재학 지원 비권장. 일반 랩 연구비·인턴으로 추천하지 않음.",
+      "check_frequency": "weekly"
+    },
+    {
+      "id": "anthropic-fellows-5183051008",
+      "name": "Anthropic Fellows · ML Systems & Reinforcement Learning · 2027년 1월 코호트",
+      "name_en": "Anthropic Fellows · ML Systems & Reinforcement Learning · January 2027 Cohort",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
+      "kind": "official",
+      "source_kind": "official_call",
+      "status": "verified",
+      "enabled": true,
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "notes": "실제 일반 브라우저에서 ML Systems & RL 2027년 1월 코호트 상시 접수 및 빈 신청서 확인. US/UK/Canada 취업허가와 현지 체류 필수; 펠로십 비자 후원 없음.",
+      "check_frequency": "daily",
+      "method": "normal_browser_dedicated_greenhouse_application",
+      "normal_browser_checked": true
+    },
+    {
+      "id": "anthropic-fellows-5183053008",
+      "name": "Anthropic Institute Fellows · Economics & Policy · 2027년1월 코호트",
+      "name_en": "Anthropic Institute Fellows · Economics & Policy · January2027Cohort",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008",
+      "kind": "official",
+      "source_kind": "official_call",
+      "status": "verified",
+      "enabled": true,
+      "last_attempt": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "notes": "실제 개별Greenhouse현재신청필드확인.미국·영국·캐나다독립취업허가/체류필요;일반브라우저검증root대기.",
+      "check_frequency": "daily"
+    },
+    {
+      "id": "cu-boulder-tech-research-awards",
+      "name": "CU Boulder · 빅테크 연구지원 목록",
+      "url": "https://www.colorado.edu/ocg/prepare-submit-proposals/tech-company-academic-research-awards",
+      "source_kind": "aggregator",
+      "country": "해외",
+      "category": "기업·학술 연구지원",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "status": "monitoring",
+      "notes": "대학 연구처의 Amazon·Google·Meta·Microsoft·NVIDIA·Sony 프로그램 목록. 각 회사의 현재 원문으로 재검증하며 CU Boulder 내부 규정을 KAIST 규정으로 사용하지 않습니다.",
+      "last_checked": "2026-12-03",
+      "discovery_tier": 1
+    },
+    {
+      "id": "cs-picks-grants",
+      "name": "CS Picks · 컴퓨터과학 연구비·펠로십 목록",
+      "url": "https://cspicks.roars.dev/grants.html",
+      "source_kind": "aggregator",
+      "country": "해외",
+      "category": "기업·학술 연구지원",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "status": "monitoring",
+      "notes": "후보 발견용 목록. 프로그램 상태·자격·금액은 공식 원문에서 검증합니다. 과거 프로그램도 포함합니다.",
+      "last_checked": "2026-12-03",
+      "discovery_tier": 1
+    },
+    {
+      "id": "cohere-catalyst-grants",
+      "name": "Cohere Catalyst Grants · 현재 공지 구독만 제공",
+      "url": "https://cohere.com/research/grants",
+      "source_kind": "official_program",
+      "country": "해외",
+      "category": "기업·학술 연구지원",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "status": "monitoring",
+      "notes": "검색 캐시는 rolling/Open을 표시하지만 실제 일반 브라우저의 공식 페이지는 Sign up for program updates와 과거 수혜 사례만 제공합니다. 활성 연구비 신청으로 표시하지 않습니다.",
+      "last_checked": "2026-12-03",
+      "method": "normal_browser_navigation",
+      "normal_browser_checked": true
+    },
+    {
+      "id": "perplexity-research-fellowship",
+      "name": "Perplexity Research Fellowship · 직접 작성 조건",
+      "url": "https://jobs.ashbyhq.com/perplexity/ab076e26-adf1-414f-a006-7b1bdc9247c8/",
+      "source_kind": "official_career",
+      "country": "해외",
+      "category": "기업·학술 연구지원",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "status": "monitoring",
+      "notes": "실제 빈 신청서 확인. 개인 전일제 연구 고용이며 연구실 과제비가 아닙니다. 지원 답변은 타인·AI 도움 없는 직접 작성을 요구하며 재학생은 1년 이상 휴학 증명이 필요합니다. 자동 지원서 작성 대상에 넣지 않습니다.",
+      "last_checked": "2026-12-03",
+      "method": "normal_browser_navigation",
+      "normal_browser_checked": true
+    },
+    {
+      "id": "bytedance-seed-edge",
+      "name": "ByteDance Seed Edge · 장기 AI 연구 채용",
+      "url": "https://seed.bytedance.com/en/seed-edge",
+      "source_kind": "official_program",
+      "country": "해외",
+      "category": "기업·학술 연구지원",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "status": "monitoring",
+      "notes": "장기 연구팀·인력 채용 경로이며 공개 대학 PI 연구비 공모가 아닙니다. 별도 Seed STEM Fellows의 2026-09-30 마감과 혼동하지 않습니다.",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "snap-research",
+      "name": "Snap Research · 현재 펠로십 원문 확인 필요",
+      "url": "https://research.snap.com/",
+      "source_kind": "official_program",
+      "country": "해외",
+      "category": "기업·학술 연구지원",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "status": "monitoring",
+      "notes": "공식 연구 홈페이지의 공개 텍스트는 연구 소개만 확인됐습니다. 외부 목록의 USD10,000 펠로십을 현재 접수로 확정하지 않습니다."
+    },
+    {
+      "id": "spotify-research",
+      "name": "Spotify Research · 연구·채용",
+      "url": "https://research.atspotify.com/",
+      "source_kind": "official_program",
+      "country": "해외",
+      "category": "기업·학술 연구지원",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "status": "monitoring",
+      "notes": "공식 연구 소개·논문·채용 연결을 확인했습니다. 공개 PI 현금 공모와 학술 신청 창구는 확인하지 못했습니다.",
+      "last_checked": "2026-12-03"
+    },
+    {
+      "id": "databricks-research",
+      "name": "Databricks Research · 연구·채용",
+      "url": "https://www.databricks.com/research",
+      "source_kind": "official_program",
+      "country": "해외",
+      "category": "기업·학술 연구지원",
+      "enabled": true,
+      "check_frequency": "daily",
+      "last_attempt": "2026-12-03",
+      "status": "monitoring",
+      "notes": "분산시스템·ML·연구팀 소개와 채용 경로입니다. 공개 현금 연구비 또는 무료 연산 지원 공모로 표시하지 않습니다.",
+      "last_checked": "2026-12-03"
     }
   ],
   "runs": [],
