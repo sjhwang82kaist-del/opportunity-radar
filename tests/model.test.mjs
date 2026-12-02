@@ -26,3 +26,17 @@ test('all initial researched records meet the ingestion contract',()=>{for(const
 test('malformed records and unsafe URLs cannot poison the dashboard',()=>{
  for(const patch of [{topics:{}},{title:{}},{sponsor:[]},{requirements:[{}]},{official_url:'javascript:alert(1)'},{deadline:'2026-12-07T18:00:00'}])assert.throws(()=>validateOpportunity({...seed.opportunities[0],...patch}));
 });
+
+test('unverified or redirected calls cannot start preparation even when an old form is verified',async()=>{
+ const {assertPreparationAvailable}=await import('../lib/radar-model.ts');
+ const historical={status:'monitoring',proposal_format:{status:'verified',sections:[{title:'Old application'}]}};
+ assert.throws(()=>assertPreparationAvailable(historical,new Date('2026-12-02T01:00:00Z')),/current application route/);
+ assert.throws(()=>assertPreparationAvailable({status:'rolling',application_verification:{current_application_verified:false}}),/current application route/);
+});
+
+test('closed and restricted calls are blocked while verified active statuses remain available',async()=>{
+ const {assertPreparationAvailable}=await import('../lib/radar-model.ts');
+ const at=new Date('2026-12-02T01:00:00Z');
+ for(const record of [{status:'closed'},{status:'open',deadline:'2026-12-01',deadline_timezone:'Asia/Seoul'},{status:'open',eligibility_status:'ineligible'}])assert.throws(()=>assertPreparationAvailable(record,at));
+ for(const status of ['open','rolling','upcoming'])assert.doesNotThrow(()=>assertPreparationAvailable({status},at));
+});
