@@ -99,6 +99,13 @@ export function enrichOpportunity(o:any,papers:any[],students:any[],assignments:
  else if(type==='internship'||type==='job')reasons.push(`공식 직무의 ${asText(o.topics?.slice(0,3))||'AI 연구'} 분야가 연구실의 논문·학생 연구와 겹칩니다. 학위·근무지·취업허가는 학생별 확인이 필요합니다.`);
  else reasons.push(`${o.sponsor} 공고의 지원 목적과 공개 연구방향을 바탕으로 연구목표·평가계획을 구성할 수 있습니다.`);
  if(!reasons.length)reasons.push('공식 공고의 연구주제와 연구실의 공개 논문 사이의 접점을 추가 검토합니다.');
- const enhanced={...o,opportunity_type:type,related_papers:related,student_candidates:candidates,assignment,match_reasons:reasons.slice(0,4),public_match_reasons:reasons.slice(0,4),translations:{...o.translations,ko:{...o.translations?.ko,match_reasons:reasons.slice(0,4)},en:{...en,match_reasons:reasons_en.slice(0,4)}}};
+ // Preserve the collector's reviewed bilingual explanation; broad paper keywords
+ // are only a fallback and can otherwise obscure the specific RFP connection.
+ const reviewedKo=o.fit_reasons?.ko,reviewedEn=o.fit_reasons?.en;
+ const validReasons=(value:any):value is string[]=>Array.isArray(value)&&value.length>0&&value.every((item:any)=>typeof item==='string'&&item.trim().length>0);
+ const hasReviewedReasons=validReasons(reviewedKo)&&validReasons(reviewedEn);
+ const displayKo=(hasReviewedReasons?reviewedKo:reasons).slice(0,4);
+ const displayEn=(hasReviewedReasons?reviewedEn:reasons_en).slice(0,4);
+ const enhanced={...o,opportunity_type:type,related_papers:related,student_candidates:candidates,assignment,match_reasons:displayKo,public_match_reasons:displayKo,translations:{...o.translations,ko:{...o.translations?.ko,match_reasons:displayKo},en:{...en,match_reasons:displayEn}}};
  return {...enhanced,curation:curate(enhanced)};
 }
