@@ -12,7 +12,7 @@ KAIST MLAI 연구실을 위한 공개 조회와 소유자 관리를 분리한 Si
 
 ## 출처 및 연구 매칭
 
-`lib/seed.json`은 2026-12-02 최초 조사 스냅샷입니다. 국내 국가과제, 국내외 기업 산학, 국제 공동연구, 컴퓨팅·크레딧 지원을 구분합니다. 현재 제출 마감과 기관 승인 마감을 분리합니다. 시각이 없는 날짜에 임의의 마감 시각을 붙이지 않습니다. 연구 매칭 프로필은 `lib/radar-profile.ts`이며 KAIST 공식 프로필·MLAI 논문과 사용자 대화의 연구 관심사를 반영합니다. 점수는 설명 가능한 주제 우선순위이며 자격/선정확률이 아닙니다.
+`lib/seed.json`은 2026-12-03 검증 조사 스냅샷입니다. 국내 국가과제, 국내외 기업 산학, 국제 공동연구, 컴퓨팅·크레딧 지원을 구분합니다. 현재 제출 마감과 기관 승인 마감을 분리합니다. 시각이 없는 날짜에 임의의 마감 시각을 붙이지 않습니다. 연구 매칭 프로필은 `lib/radar-profile.ts`이며 KAIST 공식 프로필·MLAI 논문과 사용자 대화의 연구 관심사를 반영합니다. 점수는 설명 가능한 주제 우선순위이며 자격/선정확률이 아닙니다.
 
 ## 메일
 
@@ -65,7 +65,7 @@ POST `/api/prepare`는 공식 원문·첨부 링크를 찾고 접근 가능한 �
 KO / EN language support
 
 - The header toggle keeps the chosen language in browser storage. Notice titles, summaries, eligibility, requirements, support amounts, next actions, and research-fit explanations have Korean and English versions.
-- New notice ingestion requires both `translations.ko` and `translations.en`; dates, amounts, restrictions, and verification status must agree. Existing 39 notices and 42 current student profiles include both languages.
+- New notice ingestion requires both `translations.ko` and `translations.en`; dates, amounts, restrictions, and verification status must agree. Seed notices and the 42 current student profiles include both languages.
 - Missing translations are visibly marked as pending. Current students’ public research profiles and publications use the public whitelist in either language; private career recommendations, internal notes, and preparation drafts remain manager-only. Public translation fields use an explicit whitelist.
 
 
@@ -91,11 +91,13 @@ The public Students view contains current members’ public research profiles an
 
 - 운영 사이트: https://kaist-lab-grant-radar.sungju.chatgpt.site
 - 공개 저장소: https://github.com/sjhwang82kaist-del/opportunity-radar
-- 이 디렉터리는 공개용 단일 커밋 이력을 새로 만듭니다. 기존 비공개 Git 이력과 런타임 DB·메일·내부 배정·초안·수집 파일은 포함하지 않습니다.
+- 공개 저장소는 기존 비공개 Git 이력과 분리된 이력으로 유지합니다. 기존 비공개 Git 이력과 런타임 DB·메일·내부 배정·초안·수집 파일은 포함하지 않습니다.
 
+
+2026-12-03 공개 스냅샷에는 공고 72건, 감시 소스 169개, 기업 공식 채널 123개를 포함합니다. 접수 상태·기회 유형·지원 제한을 구분하며 모든 항목을 현재 신청 가능 공고로 간주하지 않습니다.
 
 ## 공개 seed와 배정 검증
 
-공개 seed에는 현재 학생 42명의 공개 연구 소개·홈페이지·학술 프로필 링크와 공개 논문 서지 218편만 담습니다. 신원 신뢰도, 배정 가능 여부, 자동 배정 후보 판정, 가용성, 내부 검증 근거와 동문 프로필은 공개 seed에서 제거했습니다. 기업 감시 채널 67개도 공개 공식 채널 필드만 포함합니다.
+공개 seed에는 현재 학생 42명의 공개 연구 소개·홈페이지·학술 프로필 링크와 공개 논문 서지 218편만 담습니다. 신원 신뢰도, 배정 가능 여부, 자동 배정 후보 판정, 가용성, 내부 검증 근거와 동문 프로필은 공개 seed에서 제거했습니다. 기업 감시 채널 123개도 공개 공식 채널 필드만 포함합니다.
 
 새로 복제한 설치본은 검증된 비공개 intelligence를 관리자가 수집·검토해 ingest하기 전까지 학생을 자동 배정하지 않습니다. 공개 seed에는 assignment_eligible 또는 auto_task_assignment_candidate를 설정하지 않습니다. 실제 운영 DB의 검증·내부 배정·메일·제안서 데이터는 이 저장소에 포함하지 않습니다.
