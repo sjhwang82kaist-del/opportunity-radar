@@ -4,7 +4,7 @@ import {careerLocationAllowed,scopeCareerWorkspace} from '../lib/career-policy.t
 import {curate,studentCandidates} from '../lib/intelligence-model.ts';
 import {preparationBlocker} from '../lib/radar-model.ts';
 import {visibleState} from '../lib/radar-access.ts';
-const role={id:'role',opportunity_type:'internship',status:'open',relevance_score:98,summary:'AI research',title:'AI research intern',topics:['LLM'],category:'인턴',amount:'Paid',eligibility_status:'verify',application_verification:{current_application_verified:true}};
+const role={id:'role',opportunity_type:'internship',status:'open',deadline:'2027-12-31',call_verification:{kind:'dated_call',verified:true,source_url:'https://example.org/call',checked_at:'2026-12-03',application_deadline:'2027-12-31'},relevance_score:98,summary:'AI research',title:'AI research intern',topics:['LLM'],category:'인턴',amount:'Paid',eligibility_status:'verify',application_verification:{current_application_verified:true}};
 test('US internship positions survive while Israel, Luxembourg, UK and Korean positions are excluded even with include overrides',()=>{
  assert.equal(careerLocationAllowed({...role,location:'Seattle, WA, United States'}),true);
  for(const location of ['Haifa, Israel','Luxembourg','Cambridge, UK','성남, 대한민국']){const o={...role,location,curation_override:'include'};assert.equal(careerLocationAllowed(o),false);assert.equal(curate(o).visibility,'archive');assert.ok(preparationBlocker(o));assert.deepEqual(studentCandidates(o,[],[]),[]);}
