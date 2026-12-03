@@ -932,3 +932,7 @@ svg { stroke-width: 1.75; flex-shrink: 0; }
 }
 
 .priority-badge { display: inline-flex; align-items: center; color: #111; background: #eef0f3; border: 1px solid #c9ced7; border-radius: 5px; padding: 4px 7px; font-size: .8125rem; font-weight: 700; }
+
+/* Keep the verified-call scope visible on small screens as well. */
+.notice-scope { margin: -2px 0 18px; color: var(--text, #16181d); font-size: 14px; font-weight: 500; line-height: 1.5; }
+.view-controls { flex-wrap: wrap; }
