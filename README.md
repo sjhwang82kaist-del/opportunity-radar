@@ -35,7 +35,7 @@ KAIST MLAI 연구실을 위한 공개 조회와 소유자 관리를 분리한 Si
 
 - `npm run dev`: portable localhost 미리보기
 - `npm run db:generate`: Drizzle schema 마이그레이션 생성
-- `node --test tests/model.test.mjs`: 날짜·변경 감지·입력 검증 테스트
+- `node --experimental-strip-types --test tests/*.test.mjs`: 실제 모집 공고·날짜·접근권한·준비 작업·입력 검증 테스트
 - `node node_modules/typescript/bin/tsc --noEmit`: 타입 검사
 - Sites plugin의 site-workflow로 source push, build, archive, save_site_version / deploy_site_version (공개 사이트)
 
@@ -47,7 +47,9 @@ KAIST MLAI 연구실을 위한 공개 조회와 소유자 관리를 분리한 Si
 
 ## 연구·학생·기회 확장
 
-공식 통합 공고원을 먼저 읽고 원 기관 공고·첨부로 확인합니다. 기업별 감시 매트릭스는 통합 목록에 없는 산학 지원과 초청형 공모를 보완합니다. 기본 추천은 curation.main만 노출하며 개인기초연구, 마감·미확인 공모, 소액·저적합 기회는 내부 검토함으로 분리합니다. 연구과제·GPU/TPU/클라우드·인턴·채용은 별도 유형입니다.
+공식 통합 공고원을 먼저 읽고 원 기관 공고·첨부로 확인합니다. 기업별 감시 매트릭스는 통합 목록에 없는 산학 지원과 초청형 공모를 보완합니다. 공고 목록에는 공식 원문과 접수 회차가 검증된 2026년 12월·2027년 공고 및 현재 신청 가능한 상시 접수만 포함합니다. 문의폼·협약·수행 중 연구·과거 회차는 수집 이력과 소스에 보존하며 공고 목록·캘린더·메일 알림·새 준비 작업에서는 제외합니다. 검증된 공고 가운데 개인기초연구·소액·저적합 기회는 기본 추천에서 제외합니다. 연구과제·GPU/TPU/클라우드·인턴·채용은 별도 유형입니다.
+
+`lib/notice-policy.ts`의 `actualNoticeAllowed`는 `call_verification`의 원문 URL·검증일·회차 종류를 요구합니다. `dated_call`은 실제 2026년 12월·2027년 접수 일정 또는 검증된 2027년 회차를 확인하며, 과거 마감에 2027이라는 이름만 붙인 항목은 허용하지 않습니다. `rolling_application`은 45일 이내 재확인이 필요합니다. 마감 경과·현재 접수 미확인·비공고 표시는 다른 검증 정보가 있더라도 제외합니다. `scopeActualNotices`는 해당 공고의 배정·준비·제안서 연결도 화면 응답에서 함께 제한하며 저장된 원본 기록은 삭제하지 않습니다.
 
 학생 DB는 공식 명단의 현재/동문을 구분하고 본인 홈페이지·Google Scholar·DBLP의 신원과 검증된 특정 논문을 근거로 정리합니다. 동명이인 이름만으로 논문을 연결하지 않습니다. 연구과제 자동 초기 배정은 현재 MS/PhD, 확인된 신원·논문 근거를 충족하는 학생만 사용하며 가용시간·참여의사·취업 자격을 추정하지 않습니다. 학생에게 연락하거나 채용 지원을 제출하지 않습니다.
 
@@ -94,7 +96,11 @@ The public Students view contains current members’ public research profiles an
 - 공개 저장소는 기존 비공개 Git 이력과 분리된 이력으로 유지합니다. 기존 비공개 Git 이력과 런타임 DB·메일·내부 배정·초안·수집 파일은 포함하지 않습니다.
 
 
-2026-12-03 공개 스냅샷에는 공고 90건, 감시 소스 214개, 기업 공식 채널 151개를 포함합니다. 접수 상태·기회 유형·지원 제한을 구분하며 모든 항목을 현재 신청 가능 공고로 간주하지 않습니다.
+2026-12-03 공개 seed에는 과거 회차·기업 연구 채널을 포함한 수집 기록 95건, 감시 소스 230개, 기업 공식 채널 151개가 담겨 있습니다. **95건 전체가 현재 신청 가능한 공고라는 뜻은 아닙니다.**
+
+동일 날짜의 공개 seed를 실제 공고 정책과 미국 근무지 정책으로 계산하면 유효 목록은 42건(회차 공고 23건, 검증된 상시 접수 19건)입니다. 여기에 연구 적합성·지원 제한을 적용한 공개 기본 추천은 28건이며, 화면의 기본 기간 필터에서는 2026년 12월·2027년 대상 22건을 표시합니다. 상시 접수 포함 토글로 나머지 검증된 상시 접수를 볼 수 있습니다. 이 숫자는 공개 seed의 해당일 계산 결과이며 운영 DB의 누적 기록·개인별 자격 판정·선정 가능성을 뜻하지 않습니다. 시간이 지나면 마감과 검증 유효기간에 따라 표시 건수가 달라집니다.
+
+The public seed retains 95 collected records, including historical rounds and research channels. At the 2026-12-03 snapshot, the actual-call and US-career policies retain 42 active or announced opportunities: 23 dated rounds and 19 verified rolling applications. Research-fit curation yields 28 public recommendations; the default December 2026 / 2027 period view shows 22. Inquiry forms, MOUs, existing projects, and expired rounds are retained as history or sources rather than presented as current calls. Rolling intake verification expires after 45 days, so these counts can change without adding a new record.
 
 ## 공개 seed와 배정 검증
 
