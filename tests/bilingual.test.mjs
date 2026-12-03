@@ -28,7 +28,7 @@ test('switching language preserves the same notice identity, eligibility status,
  assert.equal(o.title,'공고');
 });
 test('public translated next actions are sanitized and cannot carry internal notes',()=>{
- const s=publicState({opportunities:[{id:'call',title:'Official call',translations:{en:{title:'Official call',summary:'Public facts',next_action:'PRIVATE_STRATEGY',private_note:'INTERNAL_SECRET'}}}],sources:[],profile:{topics:[]},settings:{}});
+ const s=publicState({opportunities:[{id:'call',title:'Official call',status:'open',deadline:'2027-12-31',call_verification:{kind:'dated_call',verified:true,source_url:'https://example.org/call',checked_at:'2026-12-03',application_deadline:'2027-12-31'},translations:{en:{title:'Official call',summary:'Public facts',next_action:'PRIVATE_STRATEGY',private_note:'INTERNAL_SECRET'}}}],sources:[],profile:{topics:[]},settings:{}});
  assert.equal(JSON.stringify(s).includes('PRIVATE_STRATEGY'),false);assert.equal(JSON.stringify(s).includes('INTERNAL_SECRET'),false);
  assert.match(s.opportunities[0].translations.en.next_action,/official notice/);
 });
