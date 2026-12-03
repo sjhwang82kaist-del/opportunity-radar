@@ -1,4 +1,5 @@
-import {isExpired,assertPreparationAvailable} from "./radar-model";
+import {actualNoticeAllowed} from './notice-policy';
+import {isExpired,assertPreparationAvailable,preparationBlocker} from "./radar-model";
 import {careerPolicyBlocker} from './career-policy';
 import {safeMaterialUrl,cleanText,extractMaterialLinks,materialResponseIssue,prioritizeMaterialLinks} from "./material-model";
 import {env} from 'cloudflare:workers';
@@ -41,7 +42,7 @@ export async function ingestIntelligence(batch:any){
 }
 export async function assignStudents(body:any){
  await initializeIntelligence();const o=await get('opportunities',body.opportunity_id);if(!o)throw new Error('공고 없음');
- const locationBlocker=careerPolicyBlocker(o);if(locationBlocker)throw new Error(locationBlocker.ko+' / '+locationBlocker.en);
+ const locationBlocker=careerPolicyBlocker(o);if(locationBlocker)throw new Error(locationBlocker.ko+' / '+locationBlocker.en);assertPreparationAvailable(o);
  if(!Array.isArray(body.student_ids)||body.student_ids.length>4)throw new Error('학생은 최대 4명');const students:any[]=[];
  for(const id of body.student_ids){const s=await get('students',id);if(!s||s.status!=='current'||s.assignment_eligible!==true)throw new Error('현재 학생이며 신원·연구 근거가 확인된 후보만 배정할 수 있습니다.');students.push({id:s.id,name:s.name,program:s.program});}
  if(!['assigned','suggested'].includes(body.mode))throw new Error('배정 상태 확인 필요');
@@ -49,7 +50,7 @@ export async function assignStudents(body:any){
  await put('assignments',assignment.id,assignment);return {assignment};
 }
 export async function autoAssign(){
- const data=await intelligenceState();const opps=(await all('opportunities')).map(o=>enrichOpportunity(rankOpportunity(isExpired(o)?{...o,status:'closed'}:o),data.papers,data.students,data.assignments));const assigned:any[]=[];const load:Record<string,number>={};for(const a of data.assignments)for(const id of a.student_ids||[])load[id]=(load[id]||0)+1;
+ const data=await intelligenceState();const opps=(await all('opportunities')).filter(o=>actualNoticeAllowed(o)).map(o=>enrichOpportunity(rankOpportunity(isExpired(o)?{...o,status:'closed'}:o),data.papers,data.students,data.assignments));const assigned:any[]=[];const load:Record<string,number>={};const currentIds=new Set(opps.map(o=>o.id));for(const a of data.assignments.filter(a=>currentIds.has(a.opportunity_id)))for(const id of a.student_ids||[])load[id]=(load[id]||0)+1;
  for(const o of opps.filter(o=>o.curation.visibility==='main').sort((a,b)=>b.curation.priority_score-a.curation.priority_score)){
   if(data.assignments.some(a=>a.opportunity_id===o.id))continue;
   const candidates=o.student_candidates.filter((c:any)=>c.score>=(['internship','job'].includes(o.opportunity_type)?28:34)&&c.paper_ids.length>0&&data.students.some((s:any)=>s.id===c.student_id&&s.auto_task_assignment_candidate===true&&/^(PhD|MS)$/.test(s.program))).sort((a:any,b:any)=>(a.score-(load[a.student_id]||0)*13)-(b.score-(load[b.student_id]||0)*13)).reverse();const best=candidates.find((c:any)=>(load[c.student_id]||0)<3);if(!best)continue;
@@ -104,11 +105,12 @@ export async function pausePreparation(body:any){
  await savePreparation(prep,next);return {preparation:localizePreparation(next),paused:true};
 }
 export async function getPreparationQueue(){
- await initializeIntelligence();const preparations=await all('preparations');
- return {jobs:preparations.filter((p:any)=>preparationQueueEligible(p)).sort((a:any,b:any)=>String(a.requested_at||a.created_at).localeCompare(String(b.requested_at||b.created_at))).map((p:any)=>({id:p.id,opportunity_id:p.opportunity_id,title:p.title,job_request_id:p.job_request_id,progress:p.progress,requested_at:p.requested_at,created_at:p.created_at,updated_at:p.updated_at,worker_lease_expires_at:p.worker_lease_expires_at,attempts:preparationAttempts(p),retry_after:p.retry_after}))};
+ await initializeIntelligence();const [preparations,opportunities]=await Promise.all([all('preparations'),all('opportunities')]);const availableIds=new Set(opportunities.filter(o=>!preparationBlocker(o)).map(o=>o.id));
+ return {jobs:preparations.filter((p:any)=>availableIds.has(p.opportunity_id)&&preparationQueueEligible(p)).sort((a:any,b:any)=>String(a.requested_at||a.created_at).localeCompare(String(b.requested_at||b.created_at))).map((p:any)=>({id:p.id,opportunity_id:p.opportunity_id,title:p.title,job_request_id:p.job_request_id,progress:p.progress,requested_at:p.requested_at,created_at:p.created_at,updated_at:p.updated_at,worker_lease_expires_at:p.worker_lease_expires_at,attempts:preparationAttempts(p),retry_after:p.retry_after}))};
 }
 export async function claimPreparation(body:any){
  await initializeIntelligence();if(typeof body.worker_id!=='string'||!body.worker_id.trim()||body.worker_id.length>160)throw new Error('worker_id 필요');
+ assertPreparationAvailable(await get('opportunities',body.opportunity_id));
  let prep=await get('preparations',body.opportunity_id);if(!prep)throw new Error('준비 요청 없음');
  if(body.job_request_id&&body.job_request_id!==prep.job_request_id)throw new Error('대체된 준비 요청 / Superseded preparation request');
  if(preparationLeaseActive(prep)){
