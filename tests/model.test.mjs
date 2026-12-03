@@ -37,6 +37,10 @@ test('unverified or redirected calls cannot start preparation even when an old f
 test('closed and restricted calls are blocked while verified active statuses remain available',async()=>{
  const {assertPreparationAvailable}=await import('../lib/radar-model.ts');
  const at=new Date('2026-12-02T01:00:00Z');
- for(const record of [{status:'closed'},{status:'open',deadline:'2026-12-01',deadline_timezone:'Asia/Seoul'},{status:'open',eligibility_status:'ineligible'}])assert.throws(()=>assertPreparationAvailable(record,at));
- for(const status of ['open','rolling','upcoming'])assert.doesNotThrow(()=>assertPreparationAvailable({status},at));
+ const verifiedCall={status:'open',deadline:'2027-12-31',call_verification:{kind:'dated_call',verified:true,source_url:'https://example.org/call',checked_at:'2026-12-02',application_deadline:'2027-12-31'}};
+ for(const patch of [{status:'closed'},{deadline:'2026-12-01',deadline_timezone:'Asia/Seoul'},{eligibility_status:'ineligible'}])assert.throws(()=>assertPreparationAvailable({...verifiedCall,...patch},at));
+ for(const status of ['open','upcoming'])assert.doesNotThrow(()=>assertPreparationAvailable({...verifiedCall,status},at));
+ const rolling={status:'rolling',call_verification:{kind:'rolling_application',verified:true,source_url:'https://example.org/apply',checked_at:at.toISOString()}};
+ assert.doesNotThrow(()=>assertPreparationAvailable(rolling,at));
+ for(const status of ['open','rolling','upcoming'])assert.throws(()=>assertPreparationAvailable({status},at),/actual December 2026 \/ 2027 call/);
 });
