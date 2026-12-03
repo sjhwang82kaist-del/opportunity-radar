@@ -1,3 +1,4 @@
+import {scopeActualNotices} from './notice-policy.ts';
 import {scopeCareerWorkspace} from './career-policy.ts';
 import {publicTranslations} from './opportunity-i18n.ts';
 // These headers are authenticated and injected by Sites dispatch.
@@ -11,7 +12,7 @@ export function ownerRequired() {
   return Response.json({error:"소유자 로그인이 필요합니다."},{status:403,headers:{"Cache-Control":"no-store"}});
 }
 
-const opportunityFields=["id","title","sponsor","country","category","official_url","source_id","status","status_note","deadline","deadline_timezone","deadline_precision","deadline_note","institution_deadline","summary","topics","amount","eligibility","requirements","eligibility_status","evidence","government_funding","private_contribution","consortium","pi_restrictions","family_id","call_code","opening_date","duration","relevance_score","first_seen","last_seen","opportunity_type","support_kind","location","work_country_codes","career_level","degree_requirements","work_authorization","official_application_url","curation"];
+const opportunityFields=["id","title","sponsor","country","category","official_url","source_id","status","status_note","deadline","deadline_timezone","deadline_precision","deadline_note","institution_deadline","summary","topics","amount","eligibility","requirements","eligibility_status","evidence","government_funding","private_contribution","consortium","pi_restrictions","family_id","call_code","opening_date","duration","relevance_score","first_seen","last_seen","opportunity_type","support_kind","location","work_country_codes","career_level","degree_requirements","work_authorization","official_application_url","listing_kind","call_verification","curation"];
 const sourceFields=["id","name","url","country","category","method","status","last_checked","last_attempt"];
 const pick=(value:any,fields:string[])=>Object.fromEntries(fields.filter(k=>value[k]!==undefined).map(k=>[k,value[k]]));
 const strings=(row:any,fields:string[])=>Object.fromEntries(fields.filter(k=>typeof row?.[k]==='string').map(k=>[k,row[k]]));
@@ -29,11 +30,12 @@ function publicAssignment(o:any){
  const a=o.assignment;return {...pick(a,['id','opportunity_id','mode']),students:(a.students||[]).map((s:any)=>strings(s,['id','name','program'])),student_ids:(a.student_ids||[]).filter((id:any)=>typeof id==='string')};
 }
 export function publicState(s:any) {
-  s=scopeCareerWorkspace(s);
+  s=scopeActualNotices(scopeCareerWorkspace(s));
   const topics=(s.profile?.topics||[]).map((t:any)=>({id:t.id,label:t.label}));
   return {
     access:{is_owner:false,mode:"public"},
     opportunities:s.opportunities.filter((o:any)=>o.visibility!=='private'&&o.origin!=='mail'&&(!o.curation||o.curation.visibility==='main')).map((o:any)=>({...pick(o,opportunityFields),
+      call_verification:o.call_verification?pick(o.call_verification,["kind","verified","source_url","checked_at","call_year","application_deadline"]):undefined,
       evidence:(o.evidence||[]).map((e:any)=>pick(e,["url","label","checked_at"])),
       related_papers:(o.related_papers||[]).map((p:any)=>pick(p,["id","title","authors","year","venue","url","paper_url","topics","match_reason","match_reason_en"])),
       translations:Object.fromEntries(Object.entries(publicTranslations(o.translations)).map(([lang,row]:[string,any])=>[lang,{...row,next_action:lang==='en'?'Check applicant eligibility, required documents, and the institution’s internal deadline in the official notice.':'공식 공고에서 신청자격·필수서류·기관 내부 마감을 확인하세요.'}])),
@@ -49,4 +51,4 @@ export function publicState(s:any) {
     server_time:s.server_time
   };
 }
-export function visibleState(s:any,isOwner:boolean) { const scoped=scopeCareerWorkspace(s);return isOwner?{...scoped,access:{is_owner:true,mode:"owner"}}:publicState(scoped); }
+export function visibleState(s:any,isOwner:boolean) { const scoped=scopeActualNotices(scopeCareerWorkspace(s));return isOwner?{...scoped,access:{is_owner:true,mode:"owner"}}:publicState(scoped); }
